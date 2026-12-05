@@ -14,6 +14,15 @@
     </div>
     <h1>THE DAILY SYNTHESIS</h1>
     <p id="editor-brief" class="editor-brief"></p>
+
+    <!-- Category Filter Tabs -->
+    <nav id="category-tabs" class="category-tabs" aria-label="News Categories">
+      <button class="tab-btn active" data-category="All">All</button>
+      <button class="tab-btn" data-category="World">World</button>
+      <button class="tab-btn" data-category="India">India</button>
+      <button class="tab-btn" data-category="Technology">Technology</button>
+      <button class="tab-btn" data-category="Economy">Economy</button>
+    </nav>
   </header>
 
   <main>
@@ -25,8 +34,10 @@
   </main>
 
   <script>
-    const PAGE_SIZE = 6; // Fixed initial number of articles shown
+    const PAGE_SIZE = 6; // Fixed initial number of articles per tab
     let allStories = [];
+    let filteredStories = [];
+    let activeCategory = "All";
     let visibleCount = 0;
 
     async function initNewspaper() {
@@ -38,15 +49,48 @@
         document.getElementById("editor-brief").textContent = data.editor_brief || "";
         allStories = data.stories || [];
 
-        renderNextBatch();
+        applyCategoryFilter("All");
       } catch (err) {
-        document.getElementById("news-grid").innerHTML = "<p>Unable to load today's edition. Trigger the GitHub Action to populate data/news.json.</p>";
+        document.getElementById("news-grid").innerHTML = "<p>Unable to load today's edition.</p>";
       }
+    }
+
+    function matchesCategory(storyCategory, selectedTab) {
+      if (selectedTab === "All") return true;
+      const normalized = (storyCategory || "").trim().toLowerCase();
+      const target = selectedTab.toLowerCase();
+      if (target === "technology") {
+        return normalized === "technology" || normalized === "tech";
+      }
+      return normalized === target;
+    }
+
+    function applyCategoryFilter(category) {
+      activeCategory = category;
+      visibleCount = 0;
+
+      // 1. Update active tab button styling
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.category === category);
+      });
+
+      // 2. Filter stories and reset the grid
+      filteredStories = allStories.filter(story => matchesCategory(story.category, category));
+      const grid = document.getElementById("news-grid");
+      grid.innerHTML = "";
+
+      if (filteredStories.length === 0) {
+        grid.innerHTML = `<p class="empty-state">No stories in <strong>${category}</strong> for today's edition.</p>`;
+        updateControls();
+        return;
+      }
+
+      renderNextBatch();
     }
 
     function renderNextBatch() {
       const grid = document.getElementById("news-grid");
-      const nextSlice = allStories.slice(visibleCount, visibleCount + PAGE_SIZE);
+      const nextSlice = filteredStories.slice(visibleCount, visibleCount + PAGE_SIZE);
 
       nextSlice.forEach(story => {
         const card = document.createElement("article");
@@ -87,12 +131,26 @@
     function updateControls() {
       const btn = document.getElementById("show-more-btn");
       const counter = document.getElementById("counter-text");
-      counter.textContent = `Showing ${visibleCount} of ${allStories.length} stories`;
 
-      if (visibleCount >= allStories.length) {
+      if (filteredStories.length === 0) {
         btn.style.display = "none";
+        counter.textContent = "";
+        return;
       }
+
+      const label = activeCategory === "All" ? "stories" : `${activeCategory} stories`;
+      counter.textContent = `Showing ${visibleCount} of ${filteredStories.length} ${label}`;
+
+      // Show button only if more stories remain in the current category
+      btn.style.display = visibleCount >= filteredStories.length ? "none" : "inline-block";
     }
+
+    // Attach click listeners to category tabs
+    document.getElementById("category-tabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      applyCategoryFilter(btn.dataset.category);
+    });
 
     document.getElementById("show-more-btn").addEventListener("click", renderNextBatch);
     initNewspaper();
