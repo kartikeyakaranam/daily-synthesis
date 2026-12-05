@@ -10,12 +10,14 @@
   <header class="masthead">
     <div class="meta-bar">
       <span id="edition-date">Loading edition...</span>
-      <span>MULTI-SOURCE COMPARATIVE EDITION</span>
+      <div class="header-actions">
+        <button id="refresh-btn" class="action-chip" title="Pull latest midday updates">↻ Refresh Edition</button>
+        <button id="settings-btn" class="action-chip" title="Configure GitHub token for live triggers">⚙ Setup Live Trigger</button>
+      </div>
     </div>
     <h1>THE DAILY SYNTHESIS</h1>
     <p id="editor-brief" class="editor-brief"></p>
 
-    <!-- Category Filter Tabs -->
     <nav id="category-tabs" class="category-tabs" aria-label="News Categories">
       <button class="tab-btn active" data-category="All">All</button>
       <button class="tab-btn" data-category="World">World</button>
@@ -25,67 +27,110 @@
     </nav>
   </header>
 
+  <div id="status-banner" class="status-banner" hidden></div>
+
   <main>
     <div id="news-grid" class="news-grid"></div>
     <div class="pagination-controls">
       <button id="show-more-btn" class="show-more-btn">Show More Stories</button>
+      <button id="search-more-btn" class="search-more-btn">🔍 Search Web for More News</button>
       <p id="counter-text" class="counter-text"></p>
     </div>
   </main>
 
+  <!-- Modal for storing GitHub Fine-Grained PAT locally in browser -->
+  <dialog id="token-modal" class="token-modal">
+    <form method="dialog" id="token-form">
+      <h3>Enable Live Refresh & Web Search</h3>
+      <p class="modal-desc">
+        Because this site runs on free static hosting, triggering a live midday refresh or web search calls your GitHub Actions workflow directly from your browser. Your token is saved only in your browser's <code>localStorage</code>.
+      </p>
+      <label>
+        GitHub Repository (<code>owner/repo</code>)
+        <input type="text" id="repo-input" placeholder="e.g., kartikeyakaranam/daily-synthesis" required />
+      </label>
+      <label>
+        Fine-Grained Personal Access Token (Actions: Read & Write)
+        <input type="password" id="pat-input" placeholder="github_pat_..." required />
+      </label>
+      <div class="modal-actions">
+        <button type="button" id="clear-token-btn" class="secondary-btn">Clear Saved</button>
+        <button type="submit" class="primary-btn">Save & Close</button>
+      </div>
+    </form>
+  </dialog>
+
   <script>
-    const PAGE_SIZE = 6; // Fixed initial number of articles per tab
+    const PAGE_SIZE = 6;
+    const CATEGORY_ORDER = { World: 1, India: 2, Technology: 3, Economy: 4 };
+
     let allStories = [];
     let filteredStories = [];
     let activeCategory = "All";
     let visibleCount = 0;
 
-    async function initNewspaper() {
+    // Client-side enforcement of Category -> Importance -> Time sort
+    function sortStories(stories) {
+      return [...stories].sort((a, b) => {
+        const catA = CATEGORY_ORDER[a.category] ?? 99;
+        const catB = CATEGORY_ORDER[b.category] ?? 99;
+        if (catA !== catB) return catA - catB;
+
+        const impA = Number(a.importance_score ?? 50);
+        const impB = Number(b.importance_score ?? 50);
+        if (impB !== impA) return impB - impA;
+
+        const timeA = Date.parse(a.published_at || 0) || 0;
+        const timeB = Date.parse(b.published_at || 0) || 0;
+        return timeB - timeA;
+      });
+    }
+
+    async function loadEdition(bustCache = true) {
       try {
-        const res = await fetch(`./data/news.json?t=${new Date().toISOString().slice(0, 10)}`);
+        const url = bustCache ? `./data/news.json?t=${Date.now()}` : `./data/news.json`;
+        const res = await fetch(url);
         const data = await res.json();
 
         document.getElementById("edition-date").textContent = data.generated_at || "Today's Edition";
         document.getElementById("editor-brief").textContent = data.editor_brief || "";
-        allStories = data.stories || [];
+        allStories = sortStories(data.stories || []);
 
-        applyCategoryFilter("All");
+        applyCategoryFilter(activeCategory);
       } catch (err) {
         document.getElementById("news-grid").innerHTML = "<p>Unable to load today's edition.</p>";
       }
-    }
-
-    function matchesCategory(storyCategory, selectedTab) {
-      if (selectedTab === "All") return true;
-      const normalized = (storyCategory || "").trim().toLowerCase();
-      const target = selectedTab.toLowerCase();
-      if (target === "technology") {
-        return normalized === "technology" || normalized === "tech";
-      }
-      return normalized === target;
     }
 
     function applyCategoryFilter(category) {
       activeCategory = category;
       visibleCount = 0;
 
-      // 1. Update active tab button styling
       document.querySelectorAll(".tab-btn").forEach(btn => {
         btn.classList.toggle("active", btn.dataset.category === category);
       });
 
-      // 2. Filter stories and reset the grid
-      filteredStories = allStories.filter(story => matchesCategory(story.category, category));
+      filteredStories = category === "All"
+        ? allStories
+        : allStories.filter(s => (s.category || "").toLowerCase() === category.toLowerCase());
+
       const grid = document.getElementById("news-grid");
       grid.innerHTML = "";
 
       if (filteredStories.length === 0) {
-        grid.innerHTML = `<p class="empty-state">No stories in <strong>${category}</strong> for today's edition.</p>`;
+        grid.innerHTML = `<p class="empty-state">No stories in <strong>${category}</strong> yet. Try <strong>Search Web for More News</strong> below.</p>`;
         updateControls();
         return;
       }
 
       renderNextBatch();
+    }
+
+    function formatTime(isoStr) {
+      if (!isoStr) return "";
+      const d = new Date(isoStr);
+      if (isNaN(d.getTime())) return "";
+      return d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
     }
 
     function renderNextBatch() {
@@ -96,7 +141,7 @@
         const card = document.createElement("article");
         card.className = "story-card";
 
-        const sourcesHtml = story.sources.map(src => `
+        const sourcesHtml = (story.sources || []).map(src => `
           <div class="source-item">
             <div class="source-header">
               <strong>${src.outlet}</strong>
@@ -106,8 +151,14 @@
           </div>
         `).join("");
 
+        const timeLabel = formatTime(story.published_at);
+        const relevanceLabel = story.importance_score ? `Priority ${story.importance_score}/100` : "";
+
         card.innerHTML = `
-          <span class="category-tag">${story.category}</span>
+          <div class="card-meta-row">
+            <span class="category-tag">${story.category}</span>
+            <span class="story-metrics">${[relevanceLabel, timeLabel].filter(Boolean).join(" • ")}</span>
+          </div>
           <h2>${story.topic_headline}</h2>
           <p class="neutral-summary">${story.neutral_summary}</p>
           
@@ -129,31 +180,111 @@
     }
 
     function updateControls() {
-      const btn = document.getElementById("show-more-btn");
+      const showMoreBtn = document.getElementById("show-more-btn");
       const counter = document.getElementById("counter-text");
 
       if (filteredStories.length === 0) {
-        btn.style.display = "none";
+        showMoreBtn.style.display = "none";
         counter.textContent = "";
         return;
       }
 
       const label = activeCategory === "All" ? "stories" : `${activeCategory} stories`;
       counter.textContent = `Showing ${visibleCount} of ${filteredStories.length} ${label}`;
-
-      // Show button only if more stories remain in the current category
-      btn.style.display = visibleCount >= filteredStories.length ? "none" : "inline-block";
+      showMoreBtn.style.display = visibleCount >= filteredStories.length ? "none" : "inline-block";
     }
 
-    // Attach click listeners to category tabs
+    function showBanner(msg, isError = false) {
+      const banner = document.getElementById("status-banner");
+      banner.textContent = msg;
+      banner.className = isError ? "status-banner error" : "status-banner";
+      banner.hidden = false;
+    }
+
+    async function triggerWorkflow(mode) {
+      const repo = localStorage.getItem("ds_github_repo");
+      const pat = localStorage.getItem("ds_github_pat");
+
+      if (!repo || !pat) {
+        document.getElementById("token-modal").showModal();
+        return;
+      }
+
+      const label = mode === "search_more"
+        ? "Searching the web via Gemini 4 Hydrogen for new stories..."
+        : "Fetching latest midday RSS updates...";
+      showBanner(`${label} This takes ~35–50 seconds; the page will auto-reload when ready.`);
+
+      const previousTimestamp = document.getElementById("edition-date").textContent;
+
+      try {
+        const res = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/daily_update.yml/dispatches`, {
+          method: "POST",
+          headers: {
+            "Accept": "application/vnd.github+json",
+            "Authorization": `Bearer ${pat}`,
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({ ref: "main", inputs: { mode } })
+        });
+
+        if (!res.ok) {
+          throw new Error(`GitHub API returned ${res.status}. Verify your repo name and PAT permissions.`);
+        }
+
+        // Poll data/news.json every 10s (up to 90s) until new timestamp lands on GitHub Pages
+        let attempts = 0;
+        const poll = setInterval(async () => {
+          attempts++;
+          const check = await fetch(`./data/news.json?t=${Date.now()}`);
+          const data = await check.json();
+          if (data.generated_at && data.generated_at !== previousTimestamp) {
+            clearInterval(poll);
+            showBanner("Edition updated with fresh stories!");
+            await loadEdition(true);
+            setTimeout(() => { document.getElementById("status-banner").hidden = true; }, 5000);
+          } else if (attempts >= 10) {
+            clearInterval(poll);
+            showBanner("Workflow dispatched! GitHub Pages may take another 20 seconds—click Refresh Edition shortly.");
+          }
+        }, 10000);
+      } catch (err) {
+        showBanner(err.message, true);
+      }
+    }
+
+    // Event listeners
     document.getElementById("category-tabs").addEventListener("click", (e) => {
       const btn = e.target.closest(".tab-btn");
-      if (!btn) return;
-      applyCategoryFilter(btn.dataset.category);
+      if (btn) applyCategoryFilter(btn.dataset.category);
     });
 
     document.getElementById("show-more-btn").addEventListener("click", renderNextBatch);
-    initNewspaper();
+    document.getElementById("refresh-btn").addEventListener("click", () => triggerWorkflow("refresh"));
+    document.getElementById("search-more-btn").addEventListener("click", () => triggerWorkflow("search_more"));
+
+    const modal = document.getElementById("token-modal");
+    document.getElementById("settings-btn").addEventListener("click", () => {
+      document.getElementById("repo-input").value = localStorage.getItem("ds_github_repo") || "";
+      document.getElementById("pat-input").value = localStorage.getItem("ds_github_pat") || "";
+      modal.showModal();
+    });
+
+    document.getElementById("token-form").addEventListener("submit", () => {
+      localStorage.setItem("ds_github_repo", document.getElementById("repo-input").value.trim());
+      localStorage.setItem("ds_github_pat", document.getElementById("pat-input").value.trim());
+      showBanner("GitHub trigger credentials saved in your browser.");
+      setTimeout(() => { document.getElementById("status-banner").hidden = true; }, 3500);
+    });
+
+    document.getElementById("clear-token-btn").addEventListener("click", () => {
+      localStorage.removeItem("ds_github_repo");
+      localStorage.removeItem("ds_github_pat");
+      modal.close();
+      showBanner("Saved credentials cleared.");
+    });
+
+    loadEdition(true);
   </script>
 </body>
 </html>
