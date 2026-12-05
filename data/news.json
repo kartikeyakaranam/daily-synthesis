@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 05, 2026 • 09:50 UTC",
+  "generated_at": "December 05, 2026 • 16:29 UTC",
   "last_mode": "refresh",
-  "editor_brief": "Midday developments are led by a deadly militant attack and hostage crisis at Pakistan's Reko Diq mine alongside escalating humanitarian and conflict pressures in Gaza and Kyiv. Meanwhile, Washington sees a White House personnel shake-up and an imminent military execution, while India's opposition protests a shortened parliamentary session and the tech sector navigates AI governance and new infrastructure rules.",
+  "editor_brief": "Fresh midday developments center on urgent warnings from intelligence and tech figures over unchecked artificial intelligence, alongside high-stakes diplomatic messaging from Iran and Qatar at the Doha Forum. Elsewhere, major constitutional and political shifts are unfolding as India's Supreme Court sets a Constitution Bench for election commissioner appointments, Venezuela's Edmundo Gonzalez returns from exile, and Brazil's top court weighs a sentencing law affecting Jair Bolsonaro.",
   "stories": [
     {
       "topic_headline": "Sample World Story: International Climate Finance Talks Enter Final Round",
@@ -70,6 +70,34 @@
       ]
     },
     {
+      "topic_headline": "Iran and Qatar Call for Diplomacy at Doha Forum Amid Regional Strikes on US Bases",
+      "category": "World",
+      "importance_score": 86,
+      "published_at": "2026-12-05T15:33:49Z",
+      "neutral_summary": "Speaking at the Doha Forum, Iranian Foreign Minister Abbas Araghchi asserted that US war objectives have failed and urged a negotiated settlement, while defending Tehran's strikes on US regional bases as self-defense because Iran cannot reach US soil. Separately at the forum, Qatar's prime minister argued that pursuing diplomacy requires courage rather than weakness and called for sustained dialogue to resolve regional conflicts.",
+      "coverage_comparison": "Al Jazeera provides the sole coverage in this feed, pairing Araghchi's assertive defense of regional retaliatory strikes with Qatar's broader diplomatic appeal for de-escalation; no US or Israeli official responses are included in these reports.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Iran can't hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+          "angle": "Highlights Araghchi's explicit explanation of Iran's regional targeting strategy against US installations.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Iran's Araghchi says US war goals have failed, urges negotiated solution",
+          "angle": "Emphasizes Tehran's framing of its military actions as self-defense alongside its call for negotiations.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Qatar's PM says diplomacy requires courage not weakness at Doha Forum",
+          "angle": "Focuses on Doha's positioning as a regional mediator advocating dialogue over military escalation.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Flooding and Disease Warnings Escalate Humanitarian Crisis in Gaza Displacement Camps",
       "category": "World",
       "importance_score": 82,
@@ -82,6 +110,28 @@
           "headline": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
           "angle": "Centers on resident frustration over the blockade alongside WHO warnings of a flooding-driven meningitis outbreak.",
           "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Houthi Attacks on Saudi Red Sea Port and Coalition Strikes Continue as Bab al-Mandeb Traffic Rises",
+      "category": "World",
+      "importance_score": 80,
+      "published_at": "2026-12-05T14:15:48Z",
+      "neutral_summary": "Yemen's Houthi forces launched drones toward a Saudi Red Sea port while the Saudi-led coalition carried out airstrikes on Sanaa, with the coalition reporting it intercepted multiple incoming drones. Despite the ongoing hostilities in Yemen, commercial shipping transit through the Bab al-Mandeb strait has reached its highest volume since December 2023.",
+      "coverage_comparison": "Al Jazeera covers both the immediate military exchanges and the broader maritime trade paradox, noting that shipping traffic is rebounding even as cross-border strikes persist.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+          "angle": "Analyzes the surge in commercial shipping through the strategic strait despite ongoing conflict risks.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Yemen's Houthis attack Saudi Arabia's Red Sea port as coalition bombs Sanaa",
+          "angle": "Reports the latest tit-for-tat drone interceptions and coalition airstrikes between Houthi forces and Saudi Arabia.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss"
         }
       ]
     },
@@ -104,6 +154,22 @@
           "headline": "Trump names UN envoy Mike Waltz as White House press secretary",
           "angle": "Focuses on the January 1 start date and high turnover in the White House press office.",
           "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Venezuelan Election Winner Edmundo Gonzalez Returns After Two Years in Exile",
+      "category": "World",
+      "importance_score": 79,
+      "published_at": "2026-12-04T06:32:22Z",
+      "neutral_summary": "Edmundo Gonzalez, the retired diplomat widely recognized as the winner of Venezuela's most recent presidential election, has returned to the country after spending more than two years in exile in Spain. He had originally fled Venezuela to avoid arrest following the disputed vote.",
+      "coverage_comparison": "NPR World is the only outlet in this batch covering Gonzalez's return, framing it primarily around his status as the internationally recognized election winner and the length of his exile.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "Edmundo Gonzalez, Venezuela's election winner, returns from exile in Spain",
+          "angle": "Focuses on the significance of Gonzalez's homecoming more than two years after leaving to evade arrest.",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
         }
       ]
     },
@@ -152,6 +218,22 @@
       ]
     },
     {
+      "topic_headline": "Brazil's Supreme Court Reviews Law That Could Cut Jair Bolsonaro's Prison Sentence",
+      "category": "World",
+      "importance_score": 76,
+      "published_at": "2026-12-05T14:54:31Z",
+      "neutral_summary": "Brazil's Supreme Court is evaluating legislation that could shorten the prison sentences of individuals convicted in connection with the January 2023 attacks on government institutions. The measure could directly reduce the sentence of former President Jair Bolsonaro.",
+      "coverage_comparison": "Al Jazeera provides the sole report on the judicial review, highlighting the potential legal impact on Bolsonaro without detailing the legislative arguments from supporters or opponents of the bill.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro's sentence",
+          "angle": "Centers on how the pending Supreme Court review of the sentencing law could benefit the former president.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Russian Missile Attack on Kyiv Kills Two and Wounds Eleven",
       "category": "World",
       "importance_score": 76,
@@ -184,6 +266,22 @@
       ]
     },
     {
+      "topic_headline": "Head of Nobel Peace Prize Committee Denied Second Term in Unusual Move",
+      "category": "World",
+      "importance_score": 74,
+      "published_at": "2026-12-04T07:12:34Z",
+      "neutral_summary": "In a rare departure from precedent, the head of the Nobel Peace Prize committee will not be granted a second term. The decision follows public criticism from US President Donald Trump, who has alleged that the prize is politically biased and tied to the Norwegian government.",
+      "coverage_comparison": "NPR World is the sole outlet covering the ouster, linking the committee leadership change directly to Trump's longstanding pursuit of the award and his recent criticisms of its independence.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "Head of Nobel Peace Prize committee won't get second term in rare move",
+          "angle": "Connects the rare non-renewal of the committee chair to political pressure and President Trump's criticism of the Nobel process.",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted"
+        }
+      ]
+    },
+    {
       "topic_headline": "Anti-Government Leaflet Drop Over Havana Condemned by Cuban Leadership",
       "category": "World",
       "importance_score": 72,
@@ -206,6 +304,28 @@
       ]
     },
     {
+      "topic_headline": "Trump Grants Posthumous Pardon to Jazz Singer Billie Holiday in Batch of Over 60 Pardons",
+      "category": "World",
+      "importance_score": 71,
+      "published_at": "2026-12-05T13:24:16Z",
+      "neutral_summary": "US President Donald Trump has issued a batch of more than 60 pardons, including a posthumous pardon for jazz icon Billie Holiday nearly 80 years after her narcotics conviction. The clemency list also includes a posthumous pardon for heavyweight boxing champion Joe Louis.",
+      "coverage_comparison": "BBC World focuses specifically on the historical significance of Billie Holiday's nearly 80-year-old narcotics conviction, while Al Jazeera situates her pardon within the broader context of more than 60 clemency actions and explores the political rationale behind them.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Why has Trump granted a posthumous pardon to Billie Holiday?",
+          "angle": "Places Holiday's pardon inside a wider wave of over 60 clemency grants and examines the motivations behind the move.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "Trump posthumously pardons jazz legend Billie Holiday",
+          "angle": "Provides a concise report centered on Holiday's cultural legacy and her decades-old narcotics conviction.",
+          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Sample India Story: National Digital Public Infrastructure Expands Cross-Border Settlement Pilots",
       "category": "India",
       "importance_score": 88,
@@ -224,6 +344,22 @@
           "headline": "India's real-time payments rail opens new corridors for fintechs",
           "angle": "Examines merchant adoption and cross-border API integration.",
           "url": "https://techcrunch.com"
+        }
+      ]
+    },
+    {
+      "topic_headline": "India's Supreme Court Forms Five-Judge Bench to Hear Challenges to Election Commissioner Appointment Law",
+      "category": "India",
+      "importance_score": 82,
+      "published_at": "2026-12-05T16:05:35Z",
+      "neutral_summary": "India's Supreme Court has constituted a five-judge Constitution Bench to hear petitions starting December 8 challenging the 2023 law governing the appointment of the Chief Election Commissioner and Election Commissioners. The referral follows a September deadlock on a two-judge bench, where Justice Datta argued that replacing the Chief Justice of India with a Union Minister on the selection panel effectively gives the government a veto.",
+      "coverage_comparison": "The Hindu is the sole outlet reporting this development, offering detailed legal context on the prior judicial split and the constitutional stakes surrounding executive influence over the Election Commission.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Over a decade on, Supreme Court constitutes second Constitution Bench on CEC appointments",
+          "angle": "Examines the institutional and constitutional implications of the 2023 law and the split decision that prompted the larger bench.",
+          "url": "https://www.thehindu.com/news/national/five-judge-supreme-court-bench-to-hear-on-december-8-pleas-challenging-2023-law-on-cec-ec-appointments/article71780119.ece"
         }
       ]
     },
@@ -302,6 +438,28 @@
           "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
           "angle": "Connects the congressional probe to Nvidia's delayed quarterly filing and internal leadership criticism.",
           "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Intelligence Chief and Tech Investor Warn Governments Must Act Now to Contain AI Risks",
+      "category": "Technology",
+      "importance_score": 85,
+      "published_at": "2026-12-05T15:01:59Z",
+      "neutral_summary": "MI6 chief Blaise Metreweli and billionaire Anthropic investor Jaan Tallinn have issued separate warnings urging immediate government intervention to curb the dangers of artificial intelligence. Metreweli emphasized that only coordinated global action can contain the emerging threats, while Tallinn warned that failing to keep AI under human control could pose an existential risk within a few years.",
+      "coverage_comparison": "Al Jazeera focuses on the national security and multilateral governance perspective raised by the UK intelligence chief, whereas BBC World highlights the stark existential timeline presented by a prominent tech investor.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "UK spy chief urges leaders to 'act now' to contain risks posed by AI",
+          "angle": "Frames AI containment as an urgent geopolitical and security imperative requiring coordinated global leadership.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "Keep AI under human control or risk extinction, Anthropic investor warns",
+          "angle": "Leads with a dramatic warning from an industry insider about potential human extinction if governments fail to regulate AI.",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
