@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 05, 2026 \u2022 06:00 IST (Starter Sample)",
-  "last_mode": "daily",
-  "editor_brief": "Welcome to the upgraded Daily Synthesis with Category -> Priority -> Time sorting, midday refresh, and live Google Search expansion.",
+  "generated_at": "December 05, 2026 • 07:08 UTC",
+  "last_mode": "refresh",
+  "editor_brief": "Intensifying scrutiny over Nvidia CEO Jensen Huang's congressional testimony and a US F-16 fighter jet crash near the Strait of Hormuz dominate global headlines today. Meanwhile, major semiconductor investments in the US, legislative debates over India's Delimitation Bill, and a deadly highway tunnel fire in China round out key developments across technology, economy, and world affairs.",
   "stories": [
     {
       "topic_headline": "Sample World Story: International Climate Finance Talks Enter Final Round",
@@ -26,6 +26,88 @@
       ]
     },
     {
+      "topic_headline": "US F-16 Fighter Jet Crashes Near Strait of Hormuz; Pilot Safely Rescued",
+      "category": "World",
+      "importance_score": 88,
+      "published_at": "2026-12-05T04:16:28Z",
+      "neutral_summary": "A US Air Force F-16 fighter jet went down off the coast of Oman near the Strait of Hormuz, though the pilot was safely rescued and is reportedly in good condition. President Donald Trump stated that the cause of the incident remains unknown as officials investigate whether it resulted from enemy fire or a technical malfunction.",
+      "coverage_comparison": "Both BBC World and Al Jazeera rely on President Trump's confirmation of the pilot's rescue and the uncertainty surrounding the crash. Al Jazeera situates the crash within its broader live coverage of the ongoing regional conflict involving Iran and Houthi strikes, while BBC World treats the incident as a standalone breaking report.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "angle": "Focuses on Trump's remarks confirming the pilot's condition and the lack of clarity on how the jet went down.",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+          "angle": "Specifies the aircraft as an F-16 crashing off Oman's coast and notes an active probe into potential enemy fire or malfunction.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Highway Tunnel Fire in China Kills 26; Truck Driver Arrested",
+      "category": "World",
+      "importance_score": 78,
+      "published_at": "2026-12-05T06:05:38Z",
+      "neutral_summary": "A fire broke out inside a highway tunnel in China's southern Fujian province after a truck caught fire and flames spread to other vehicles, killing 26 people according to state media. Authorities have arrested the truck driver in connection with the fatal incident.",
+      "coverage_comparison": "Both BBC World and Al Jazeera rely on Chinese state media for casualty figures and location details, with Al Jazeera additionally reporting the arrest of the truck driver and specifying Fujian province.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Highway tunnel fire in China kills 26, state media reports",
+          "angle": "Reports the 26 fatalities from a lorry fire in a southern Chinese highway tunnel based on state media.",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+          "angle": "Adds detail on the truck driver's arrest and identifies Fujian province as the site of the blaze.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Former US National Security Adviser John Bolton Jailed for Six Months Over Classified Material",
+      "category": "World",
+      "importance_score": 76,
+      "published_at": "2026-12-05T03:48:08Z",
+      "neutral_summary": "John Bolton, who served as national security adviser during Donald Trump's presidency, has been sentenced to six months in prison for mishandling classified information. The conviction stems from sharing diary entries detailing high-level briefings and meetings with his family.",
+      "coverage_comparison": "Reported by BBC World, the story centers on the legal consequences for the former senior US official and the specific nature of the classified diary entries shared.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "angle": "Details the six-month prison sentence handed to Bolton for sharing sensitive briefing notes with family members.",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Anti-Government Leaflet Drop Over Havana Condemned by Cuban Leadership",
+      "category": "World",
+      "importance_score": 72,
+      "published_at": "2026-12-05T03:04:37Z",
+      "neutral_summary": "Small aircraft flew over Havana and dropped leaflets calling for free elections and free speech in Cuba. Cuban President Miguel Díaz-Canel and the government denounced the flights as an airspace violation and anti-government provocation.",
+      "coverage_comparison": "NPR World emphasizes the pro-democracy demands on the leaflets and Díaz-Canel's political denunciation, while Al Jazeera focuses on video filmed by the pilot and Havana's characterization of the event as an airspace violation stunt.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "Planes drop leaflets over Havana calling for free Cuban elections",
+          "angle": "Highlights the political message of free elections and speech alongside President Díaz-Canel's condemnation.",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+          "angle": "Focuses on the pilot's footage of the operation and Cuba's official protest over the airspace violation.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Sample India Story: National Digital Public Infrastructure Expands Cross-Border Settlement Pilots",
       "category": "India",
       "importance_score": 88,
@@ -44,6 +126,100 @@
           "headline": "India's real-time payments rail opens new corridors for fintechs",
           "angle": "Examines merchant adoption and cross-border API integration.",
           "url": "https://techcrunch.com"
+        }
+      ]
+    },
+    {
+      "topic_headline": "India's Delimitation Bill Sparks Political and Constitutional Scrutiny",
+      "category": "India",
+      "importance_score": 82,
+      "published_at": "2026-12-05T06:54:00Z",
+      "neutral_summary": "India's Delimitation Bill and plans for parliamentary expansion have drawn sharp debate over regional representation and political alignment. While opposition leader Asaduddin Owaisi questioned why INDIA bloc partners supported the legislation, legal analysts are examining whether pending disqualification proceedings could affect the bill's constitutional standing.",
+      "coverage_comparison": "The Hindu provides granular domestic political and constitutional analysis, examining party-level dissent and Article 100 protections. In contrast, NPR World frames the broader parliamentary expansion for an international audience through the lens of potential gerrymandering and electoral advantages for Prime Minister Modi's strongholds.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Why did INDIA bloc partners vote for Delimitation Bills, asks Owaisi",
+          "angle": "Highlights internal opposition fissures as AIMIM criticizes INDIA bloc members for backing the bills.",
+          "url": "https://www.thehindu.com/news/national/telangana/why-did-india-bloc-partners-vote-for-delimitation-bill-asks-owaisi/article71778114.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "headline": "Will future disqualification nullify the Delimitation Bill? | Explained",
+          "angle": "Analyzes constitutional safeguards under Article 100 and whether alleged defections could invalidate the vote.",
+          "url": "https://www.thehindu.com/news/national/will-future-disqualification-nullify-the-delimitationbill-explained/article71780160.ece"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+          "angle": "Frames the delimitation process around north-south representation imbalances and critics' fears of partisan advantage.",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Nvidia CEO Jensen Huang Faces Backlash and SEC Scrutiny Over Chip-Smuggling Testimony",
+      "category": "Technology",
+      "importance_score": 95,
+      "published_at": "2026-12-05T03:48:59Z",
+      "neutral_summary": "Newly released transcripts from nearly 12 hours of closed-door congressional testimony show Nvidia CEO Jensen Huang repeatedly stated he did not recall or know details regarding alleged chip smuggling to China. Amid bipartisan criticism and calls for subpoenas of Nvidia's board, the company also cited issues with internal leadership tone in a new SEC filing explaining its delayed quarterly report.",
+      "coverage_comparison": "BBC World and Al Jazeera highlight the exact frequency of Huang's evasive responses and accusations of willful blindness, whereas NPR focuses on political fallout involving Commerce Secretary Howard Lutnick and potential board subpoenas. TechCrunch provides deeper corporate context, linking the testimony to an SEC filing and Democratic calls for criminal prosecution.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "angle": "Quantifies Huang's repeated memory lapses during nearly 12 hours of questioning from newly released transcripts.",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "In closed-door testimony, Nvidia’s Hung said ‘I don’t know’ 122 times",
+          "angle": "Emphasizes the House Foreign Affairs Committee chair's accusation of 'wilful blindness' on Huang's part.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+          "angle": "Frames the investigation around potential Trump administration complicity, citing warnings allegedly ignored by the Commerce Secretary.",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
+        },
+        {
+          "outlet": "TechCrunch",
+          "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "angle": "Connects the congressional probe to Nvidia's delayed quarterly filing and internal leadership criticism.",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "TSMC Commits Additional $100 Billion to Arizona Semiconductor Plant",
+      "category": "Economy",
+      "importance_score": 80,
+      "published_at": "2026-12-04T22:07:35Z",
+      "neutral_summary": "Taiwanese chipmaker TSMC is investing an additional $100 billion into its new semiconductor manufacturing facility in Arizona. The massive capital expansion reflects sustained global demand for advanced chips.",
+      "coverage_comparison": "Covered solely by TechCrunch in this batch, the report takes an industry-focused angle emphasizing surging demand for AI and computing silicon driving US-based manufacturing.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "angle": "Attributes the massive $100 billion expansion directly to insatiable global demand for semiconductor supply.",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "India Clarifies Tax Treaty Rules for Global Startup Investors After Tiger Global Ruling",
+      "category": "Economy",
+      "importance_score": 74,
+      "published_at": "2026-12-04T20:51:06Z",
+      "neutral_summary": "Following months of industry lobbying after a setback involving Tiger Global, India has issued clearer tax guidelines for overseas startup investors. The new framework outlines how foreign investors can claim tax treaty benefits when investing in Indian companies.",
+      "coverage_comparison": "TechCrunch frames the policy update as a welcome regulatory clarification for venture capital and private equity firms navigating cross-border investments in India.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+          "angle": "Highlights the relief for international venture investors following months of uncertainty over tax treaty eligibility.",
+          "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
         }
       ]
     }
