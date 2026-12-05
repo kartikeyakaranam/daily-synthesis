@@ -1,46 +1,324 @@
 {
-  "generated_at": "Sample Edition \u2022 Ready for First GitHub Action Run",
-  "editor_brief": "Welcome to The Daily Synthesis. Run the 'Daily Newspaper Update' workflow in your GitHub Actions tab to replace these sample stories with live multi-source comparisons.",
+  "editor_brief": "Today's global coverage is dominated by escalating scrutiny over Nvidia CEO Jensen Huang's congressional testimony regarding chip smuggling to China and the rescue of a US F-16 pilot following a crash near the Strait of Hormuz amid broader Middle East tensions. Elsewhere, major developments span diplomatic friction between Western capitals and Moscow, deadly incidents in China and Ukraine, and shifting political dynamics in Venezuela, Cuba, and India.",
   "stories": [
     {
-      "topic_headline": "Sample Story: Global Clean Energy Investment Reaches New Annual Milestone",
-      "category": "World",
-      "neutral_summary": "New international energy data indicates annual global investment in solar, wind, and grid storage has surpassed fossil fuel capital expenditure for the second consecutive year, driven largely by utility-scale deployments across Asia and Europe.",
-      "coverage_comparison": "BBC World emphasizes consumer electricity price stability in Europe, whereas TechCrunch focuses on battery supply chain startups and grid-scale software automation.",
+      "topic_headline": "Nvidia CEO Jensen Huang Faces Escalating Scrutiny After Congressional Testimony on Chip Smuggling",
+      "category": "Technology",
+      "neutral_summary": "Newly released closed-door testimony transcripts show Nvidia CEO Jensen Huang repeatedly stated he did not recall or did not know details more than 200 times during nearly 12 hours of congressional questioning over alleged chip smuggling to China. Following the hearings, senators called for subpoenas of Nvidia's board and criticized Commerce Secretary Howard Lutnick, while Nvidia cited 'tone at the top' issues in an SEC filing delaying its quarterly report and President Donald Trump publicly defended Huang.",
+      "coverage_comparison": "BBC World balances details of Huang's evasive transcript with President Trump's subsequent defense of the executive, whereas NPR World focuses on Democratic lawmakers implicating Commerce Secretary Howard Lutnick and pushing for board subpoenas. Al Jazeera frames the transcript around accusations of willful blindness, while TechCrunch connects the political fallout directly to Nvidia's corporate governance and delayed SEC filing.",
       "sources": [
         {
           "outlet": "BBC World",
-          "headline": "Renewable power spending widens lead over fossil fuels",
-          "angle": "Highlights policy incentives and household energy bill impacts across major economies.",
-          "url": "https://www.bbc.com/news"
+          "headline": "Huang said 'I do not recall' 138 times in closed-door testimony",
+          "angle": "Highlights the exact frequency of Huang's non-committal responses across nearly 12 hours of newly released congressional transcripts.",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "The biggest revelations of Jensen Huang's week in Washington",
+          "angle": "Synthesizes the key takeaways from Huang's marathon public and private appearances before lawmakers.",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "angle": "Emphasizes President Trump's backing of Huang and his characterization of advanced chips as a vital national weapon.",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+          "angle": "Focuses on Sen. Chris Van Hollen's allegation that Commerce Secretary Howard Lutnick ignored warnings about Nvidia chip smuggling to China.",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+          "angle": "Reports that dissatisfied senators are escalating their investigation by pursuing subpoenas of Nvidia's board members.",
+          "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Nvidia CEO accused of 'willful blindness' after transcript released",
+          "angle": "Frames the released testimony around lawmakers' accusations that Huang deliberately avoided accountability.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss"
         },
         {
           "outlet": "TechCrunch",
-          "headline": "Grid-scale storage startups ride wave of record clean energy capex",
-          "angle": "Focuses on venture funding and battery manufacturing bottlenecks.",
-          "url": "https://techcrunch.com"
+          "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "angle": "Connects the congressional probe to internal governance disclosures in Nvidia's delayed quarterly financial filing.",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        },
+        {
+          "outlet": "TechCrunch",
+          "headline": "Jensen Huang's testimony has made Nvidia's mess a lot bigger",
+          "angle": "Assesses how Huang's appearance on Capitol Hill backfired and deepened the company's regulatory crisis.",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
         }
       ]
     },
     {
-      "topic_headline": "Sample Story: Central Banks Signal Data-Dependent Approach Amid Mixed Inflation Readings",
-      "category": "Economy",
-      "neutral_summary": "Monetary policymakers across major economies indicated that upcoming rate decisions will remain tightly tied to monthly services inflation and wage growth figures rather than a fixed timetable.",
-      "coverage_comparison": "NPR underscores employment resilience and consumer spending, while Al Jazeera highlights currency pressure and borrowing costs in emerging markets.",
+      "topic_headline": "US F-16 Pilot Rescued After Fighter Jet Goes Down Near Strait of Hormuz",
+      "category": "World",
+      "neutral_summary": "A US Air Force F-16 fighter jet went down off the coast of Oman near the Strait of Hormuz, and the pilot was safely rescued. President Donald Trump stated the pilot is in good condition while authorities investigate whether the crash was caused by enemy fire or a technical malfunction.",
+      "coverage_comparison": "BBC World delivers a concise report centered on the pilot's rescue and President Trump's statement that the cause remains unknown. Al Jazeera provides broader regional context across three formats, specifying the crash location off Oman and integrating it into ongoing live coverage of the wider Iran conflict and Houthi strikes.",
       "sources": [
         {
-          "outlet": "NPR World",
-          "headline": "Central bankers hold steady as services inflation cools unevenly",
-          "angle": "Frames the decision around domestic labor market strength and mortgage rates.",
-          "url": "https://www.npr.org"
+          "outlet": "BBC World",
+          "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "angle": "Focuses on Trump's confirmation of the pilot's safe condition and the lack of clarity over how the jet went down.",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
         },
         {
           "outlet": "Al Jazeera",
-          "headline": "Global South economies brace for prolonged higher borrowing rates",
-          "angle": "Examines sovereign debt servicing costs and currency exchange volatility.",
-          "url": "https://www.aljazeera.com"
+          "headline": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+          "angle": "Presents video coverage of Trump confirming the rescue off the coast of Oman.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Trump says pilot of F-16 jet downed near Strait of Hormuz 'in good shape'",
+          "angle": "Notes that investigators are examining whether enemy fire or a mechanical failure caused the crash.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+          "angle": "Places the F-16 incident within live updates on escalating hostilities across the Persian Gulf and Arabian Peninsula.",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Planes Drop Anti-Government Leaflets Over Havana Calling for Political Freedoms",
+      "category": "World",
+      "neutral_summary": "Small aircraft dropped leaflets over Cuba's capital, Havana, urging free elections and freedom of expression in an incident filmed by a pilot. Cuban President Miguel Diaz-Canel and the government condemned the flights as an airspace violation and an anti-government provocation.",
+      "coverage_comparison": "NPR World emphasizes the involvement of two small planes, the specific democratic demands on the leaflets, and President Diaz-Canel's denunciation. Al Jazeera centers its video report on footage filmed by the pilot and Cuba's framing of the incident as an airspace violation.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "Planes drop leaflets over Havana calling for free Cuban elections",
+          "angle": "Details the demands for free speech and elections alongside Cuban President Miguel Diaz-Canel's rebuke.",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+          "angle": "Highlights the pilot's onboard footage and Havana's condemnation of the unauthorized flight.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Former Trump National Security Adviser John Bolton Sentenced to Six Months in Prison",
+      "category": "World",
+      "neutral_summary": "Former White House national security adviser John Bolton has been sentenced to six months in jail for mishandling classified information. The conviction stemmed from Bolton sharing diary entries containing details of high-level briefings and meetings with his family.",
+      "coverage_comparison": "Standalone coverage from BBC World, which outlines the length of the sentence and specifies the nature of the shared diary entries.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "angle": "Reports the six-month prison sentence imposed on Bolton for sharing classified briefing notes with relatives.",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Five Killed in Explosion at Russian Nuclear Weapons Research Facility",
+      "category": "World",
+      "neutral_summary": "An explosion at a Russian nuclear weapons development and research center killed five people, according to officials. Emergency authorities stated there is no ongoing threat to the public following the blast.",
+      "coverage_comparison": "Standalone report by BBC World focusing on the death toll at the sensitive facility and official assurances regarding public safety.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Five killed in explosion at Russian nuclear centre, officials say",
+          "angle": "Notes the five fatalities while quoting emergency officials that the incident poses no wider hazard.",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "UK and France Condemn Russian Claims of Leaked Burnham-Macron Phone Call",
+      "category": "World",
+      "neutral_summary": "The British and French governments jointly criticized Moscow after Russia alleged a leaked phone call between their leaders and summoned their ambassadors. Both London and Paris described Russia's actions and claims as a new low in diplomatic relations.",
+      "coverage_comparison": "Standalone report by BBC World emphasizing the unified diplomatic pushback from London and Paris against Moscow's ambassadorial summons and leak allegations.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+          "angle": "Centers on the joint Anglo-French condemnation of Moscow's leak claims and diplomatic retaliation.",
+          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Highway Tunnel Fire in China's Fujian Province Kills 26 People",
+      "category": "World",
+      "neutral_summary": "A fire inside a traffic tunnel in China's Fujian province killed 26 people after a truck caught fire around midnight. According to Chinese state media, the flames rapidly spread to other vehicles trapped inside the tunnel.",
+      "coverage_comparison": "Standalone breaking report by Al Jazeera citing Chinese state media on the casualty count and how the midnight truck fire spread.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Fire breaks out in Chinese traffic tunnel, kills 26",
+          "angle": "Reports the high death toll and early timeline of the tunnel blaze as relayed by state media.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Russian Missile Strike on Kyiv Kills Two and Wounds At Least 11",
+      "category": "World",
+      "neutral_summary": "A Russian missile attack on the Ukrainian capital of Kyiv killed two people and injured at least 11 others. The strike follows several consecutive days of deadly Russian bombardments targeting the city.",
+      "coverage_comparison": "Standalone report by Al Jazeera situating the latest casualties within a multi-day wave of attacks on Kyiv.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+          "angle": "Highlights the immediate casualty toll amid sustained Russian strikes on Ukraine's capital.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Armed Fighters Take Foreign Hostages at Barrick Mine in Pakistan",
+      "category": "World",
+      "neutral_summary": "Armed assailants have taken foreign nationals hostage at Barrick's copper-gold mine in Pakistan. Australia's Department of Foreign Affairs confirmed that two Australian citizens are among those abducted.",
+      "coverage_comparison": "Standalone report by Al Jazeera focusing on the security breach at the Barrick mining site and confirmation of the Australian hostages.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Armed fighters take foreign hostages at Pakistan's Barrick copper-gold mine",
+          "angle": "Emphasizes the abduction of foreign workers, including two Australians, at the major mining operation.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Man Hospitalized After Shooting by ICE Officer in San Antonio, Texas",
+      "category": "World",
+      "neutral_summary": "A man is being treated in a hospital after being shot by a US Immigration and Customs Enforcement (ICE) officer in San Antonio, Texas. The shooting comes amid heightened enforcement operations across the United States under the Trump administration's mass deportation campaign.",
+      "coverage_comparison": "Standalone report by Al Jazeera linking the San Antonio shooting to a broader pattern of recent incidents involving ICE enforcement operations.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Man in hospital after being shot by ICE officer in Texas",
+          "angle": "Frames the Texas shooting as part of a wider series of violent encounters during mass deportation operations.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Moscow Demands Release of Russian TV Journalist Held in US ICE Custody",
+      "category": "World",
+      "neutral_summary": "Russia's Foreign Ministry has demanded that the United States immediately release Russian television journalist Mikhail Akinchenko from Immigration and Customs Enforcement custody. A ministry spokesperson warned that Moscow will act on the principle of reciprocity if Washington does not free him.",
+      "coverage_comparison": "Standalone report by NPR World quoting Moscow's explicit threat of retaliatory reciprocity over the journalist's detention.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "Moscow demands the release of a Russian TV journalist in ICE custody",
+          "angle": "Highlights Russia's warning of reciprocal action unless US authorities release the detained reporter.",
+          "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Head of Nobel Peace Prize Committee Denied Second Term in Rare Ouster",
+      "category": "World",
+      "neutral_summary": "In an unusual move, the head of the Nobel Peace Prize committee will not be granted a second term. The decision follows public assertions by US President Donald Trump, who has long sought the award, that the prize is politically motivated and linked to the Norwegian government.",
+      "coverage_comparison": "Standalone report by NPR World examining the rarity of the ouster and connecting it to political pressure and Trump's criticisms of the committee.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "Head of Nobel Peace Prize committee won't get second term in rare move",
+          "angle": "Contextualizes the committee shakeup against President Trump's repeated allegations of political bias in Oslo.",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Venezuelan Election Winner Edmundo Gonzalez Returns Home From Exile in Spain",
+      "category": "World",
+      "neutral_summary": "Edmundo Gonzalez, the retired diplomat widely recognized internationally as the winner of Venezuela's last presidential election, returned to Venezuela on Thursday. His return ends more than two years of exile in Spain, where he fled to avoid arrest.",
+      "coverage_comparison": "Standalone report by NPR World chronicling Gonzalez's return after two years abroad and reiterating his status as the widely recognized election victor.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "Edmundo Gonzalez, Venezuela's election winner, returns from exile in Spain",
+          "angle": "Marks the end of Gonzalez's two-year exile and underscores international recognition of his election victory.",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+        }
+      ]
+    },
+    {
+      "topic_headline": "India's Proposed Parliament Expansion Faces Scrutiny Over Regional Representation",
+      "category": "India",
+      "neutral_summary": "Plans to expand India's parliament through the delimitation process have drawn scrutiny over potential impacts on the balance of representation between northern and southern states. Critics warn the changes could disproportionately benefit Prime Minister Narendra Modi's political strongholds, though the government maintains the process will be fair.",
+      "coverage_comparison": "Standalone analysis by NPR World focusing on opposition fears of gerrymandering and north-south political imbalances.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+          "angle": "Examines concerns that seat redistribution could disadvantage southern states and bolster Modi's ruling party.",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains"
+        }
+      ]
+    },
+    {
+      "topic_headline": "TSMC Commits Additional $100 Billion to Arizona Semiconductor Plant",
+      "category": "Technology",
+      "neutral_summary": "Semiconductor giant TSMC is investing an additional $100 billion into its new chip manufacturing facility in Arizona. The massive capital expansion reflects sustained global demand for advanced semiconductor fabrication capacity.",
+      "coverage_comparison": "Standalone report by TechCrunch highlighting the scale of TSMC's latest US investment amid surging demand for chips.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "angle": "Links TSMC's massive $100 billion expansion in Arizona directly to relentless industry appetite for semiconductors.",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "India Clarifies Tax Treaty Rules for Global Startup Investors After Tiger Global Case",
+      "category": "Economy",
+      "neutral_summary": "Following months of industry lobbying after a setback involving Tiger Global, India has issued clearer tax guidelines for overseas investors. The updated framework clarifies the conditions under which foreign funds can claim tax treaty benefits on Indian investments.",
+      "coverage_comparison": "Standalone report by TechCrunch framing the regulatory clarification as a direct response to venture capital lobbying after the Tiger Global dispute.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+          "angle": "Focuses on how New Delhi's policy clarification restores predictability for foreign venture and startup investors.",
+          "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "High Alert Declared in Kerala's Alappuzha After Child Dies of Suspected Amoebic Meningoencephalitis",
+      "category": "India",
+      "neutral_summary": "Health authorities in Alappuzha, Kerala, have issued a high alert following the death of an 11-year-old boy from suspected amoebic meningoencephalitis. Officials noted that the child had reportedly been swimming in public water bodies prior to falling ill.",
+      "coverage_comparison": "Standalone public health report by The Hindu detailing the local alert in Alappuzha and the suspected link to public water exposure.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "High alert in Keralam's Alappuzha as 11-year-old dies of suspected amoebic meningoencephalitis",
+          "angle": "Reports the precautionary alert triggered in Kerala after the rare fatal infection.",
+          "url": "https://www.thehindu.com/news/national/kerala/high-alert-in-keralams-alappuzha-as-11-year-old-dies-of-suspected-amoebic-meningoencephalitis/article71780004.ece"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Prime Minister Modi Attends 61st National Police Chiefs Conference in Tirupati",
+      "category": "India",
+      "neutral_summary": "Indian Prime Minister Narendra Modi is attending the 61st All India Conference of Directors General and Inspectors General of Police in Tirupati. The three-day security summit, inaugurated by Union Home Minister Amit Shah, is centered on the theme of self-reliant strength, security, and justice.",
+      "coverage_comparison": "Standalone domestic report by The Hindu covering the leadership attendance and official theme of the three-day policing conference.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "PM Modi attends DGPs conference in Tirupati",
+          "angle": "Details Modi's participation and Amit Shah's inauguration of the national police leadership summit.",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/prime-minister-narendra-modi-in-tirupati-on-december-5-2026/article71780035.ece"
         }
       ]
     }
-  ]
+  ],
+  "generated_at": "December 05, 2026 • 06:21 UTC"
 }
