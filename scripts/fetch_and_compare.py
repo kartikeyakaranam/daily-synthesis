@@ -5,6 +5,8 @@ import feedparser
 from google import genai
 from google.genai import types
 from pydantic import BaseModel, Field
+from typing import Literal
+from pydantic import BaseModel, Field
 
 # Diverse RSS feeds so Gemini 4 Hydrogen can cluster & compare coverage of the same event
 RSS_FEEDS = {
@@ -23,11 +25,12 @@ class SourcePerspective(BaseModel):
 
 class ClusteredStory(BaseModel):
     topic_headline: str = Field(description="Neutral, objective newspaper headline summarizing the event")
-    category: str = Field(description="e.g., World, India, Technology, Economy, Science")
+    category: Literal["World", "India", "Technology", "Economy"] = Field(
+        description="Pick the single best-fitting section from: World, India, Technology, Economy"
+    )
     neutral_summary: str = Field(description="2-3 sentence factual synthesis combining all sources")
     coverage_comparison: str = Field(description="Concise comparison noting differences in tone, focus, or missing details across the outlets")
     sources: list[SourcePerspective]
-
 class DailyEdition(BaseModel):
     editor_brief: str = Field(description="A 2-sentence morning overview of today's biggest themes")
     stories: list[ClusteredStory]
