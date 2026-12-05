@@ -12,7 +12,6 @@
       <span id="edition-date">Loading edition...</span>
       <div class="header-actions">
         <button id="refresh-btn" class="action-chip" title="Pull latest midday updates">↻ Refresh Edition</button>
-        <button id="settings-btn" class="action-chip" title="Configure GitHub token for live triggers">⚙ Setup Live Trigger</button>
       </div>
     </div>
     <h1>THE DAILY SYNTHESIS</h1>
@@ -38,28 +37,6 @@
     </div>
   </main>
 
-  <!-- Modal for storing GitHub Fine-Grained PAT locally in browser -->
-  <dialog id="token-modal" class="token-modal">
-    <form method="dialog" id="token-form">
-      <h3>Enable Live Refresh & Web Search</h3>
-      <p class="modal-desc">
-        Because this site runs on free static hosting, triggering a live midday refresh or web search calls your GitHub Actions workflow directly from your browser. Your token is saved only in your browser's <code>localStorage</code>.
-      </p>
-      <label>
-        GitHub Repository (<code>owner/repo</code>)
-        <input type="text" id="repo-input" placeholder="e.g., kartikeyakaranam/daily-synthesis" required />
-      </label>
-      <label>
-        Fine-Grained Personal Access Token (Actions: Read & Write)
-        <input type="password" id="pat-input" placeholder="github_pat_..." required />
-      </label>
-      <div class="modal-actions">
-        <button type="button" id="clear-token-btn" class="secondary-btn">Clear Saved</button>
-        <button type="submit" class="primary-btn">Save & Close</button>
-      </div>
-    </form>
-  </dialog>
-
   <script>
     const PAGE_SIZE = 6;
     const CATEGORY_ORDER = { World: 1, India: 2, Technology: 3, Economy: 4 };
@@ -69,7 +46,6 @@
     let activeCategory = "All";
     let visibleCount = 0;
 
-    // Client-side enforcement of Category -> Importance -> Time sort
     function sortStories(stories) {
       return [...stories].sort((a, b) => {
         const catA = CATEGORY_ORDER[a.category] ?? 99;
@@ -202,37 +178,24 @@
     }
 
     async function triggerWorkflow(mode) {
-      const repo = localStorage.getItem("ds_github_repo");
-      const pat = localStorage.getItem("ds_github_pat");
-
-      if (!repo || !pat) {
-        document.getElementById("token-modal").showModal();
-        return;
-      }
-
       const label = mode === "search_more"
         ? "Searching the web via Gemini 4 Hydrogen for new stories..."
         : "Fetching latest midday RSS updates...";
-      showBanner(`${label} This takes ~35–50 seconds; the page will auto-reload when ready.`);
+      showBanner(`${label} This takes ~40–60 seconds; the page will auto-reload when ready.`);
 
       const previousTimestamp = document.getElementById("edition-date").textContent;
 
       try {
-        const res = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/daily_update.yml/dispatches`, {
+        const res = await fetch("/api/trigger", {
           method: "POST",
-          headers: {
-            "Accept": "application/vnd.github+json",
-            "Authorization": `Bearer ${pat}`,
-            "Content-Type": "application/json"
-          },
-          body: JSON.stringify({ ref: "main", inputs: { mode } })
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ mode })
         });
 
         if (!res.ok) {
-          throw new Error(`GitHub API returned ${res.status}. Verify your repo name and PAT permissions.`);
+          throw new Error(`Update service returned ${res.status}. Please try again shortly.`);
         }
 
-        // Poll data/news.json every 10s (up to 90s) until new timestamp lands on GitHub Pages
         let attempts = 0;
         const poll = setInterval(async () => {
           attempts++;
@@ -243,9 +206,9 @@
             showBanner("Edition updated with fresh stories!");
             await loadEdition(true);
             setTimeout(() => { document.getElementById("status-banner").hidden = true; }, 5000);
-          } else if (attempts >= 10) {
+          } else if (attempts >= 12) {
             clearInterval(poll);
-            showBanner("Workflow dispatched! GitHub Pages may take another 20 seconds—click Refresh Edition shortly.");
+            showBanner("Update completed! Reload the page in a few seconds if new stories haven't appeared yet.");
           }
         }, 10000);
       } catch (err) {
@@ -253,7 +216,6 @@
       }
     }
 
-    // Event listeners
     document.getElementById("category-tabs").addEventListener("click", (e) => {
       const btn = e.target.closest(".tab-btn");
       if (btn) applyCategoryFilter(btn.dataset.category);
@@ -262,27 +224,6 @@
     document.getElementById("show-more-btn").addEventListener("click", renderNextBatch);
     document.getElementById("refresh-btn").addEventListener("click", () => triggerWorkflow("refresh"));
     document.getElementById("search-more-btn").addEventListener("click", () => triggerWorkflow("search_more"));
-
-    const modal = document.getElementById("token-modal");
-    document.getElementById("settings-btn").addEventListener("click", () => {
-      document.getElementById("repo-input").value = localStorage.getItem("ds_github_repo") || "";
-      document.getElementById("pat-input").value = localStorage.getItem("ds_github_pat") || "";
-      modal.showModal();
-    });
-
-    document.getElementById("token-form").addEventListener("submit", () => {
-      localStorage.setItem("ds_github_repo", document.getElementById("repo-input").value.trim());
-      localStorage.setItem("ds_github_pat", document.getElementById("pat-input").value.trim());
-      showBanner("GitHub trigger credentials saved in your browser.");
-      setTimeout(() => { document.getElementById("status-banner").hidden = true; }, 3500);
-    });
-
-    document.getElementById("clear-token-btn").addEventListener("click", () => {
-      localStorage.removeItem("ds_github_repo");
-      localStorage.removeItem("ds_github_pat");
-      modal.close();
-      showBanner("Saved credentials cleared.");
-    });
 
     loadEdition(true);
   </script>
