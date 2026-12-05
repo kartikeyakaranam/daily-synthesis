@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 05, 2026 • 07:08 UTC",
+  "generated_at": "December 05, 2026 • 09:50 UTC",
   "last_mode": "refresh",
-  "editor_brief": "Intensifying scrutiny over Nvidia CEO Jensen Huang's congressional testimony and a US F-16 fighter jet crash near the Strait of Hormuz dominate global headlines today. Meanwhile, major semiconductor investments in the US, legislative debates over India's Delimitation Bill, and a deadly highway tunnel fire in China round out key developments across technology, economy, and world affairs.",
+  "editor_brief": "Midday developments are led by a deadly militant attack and hostage crisis at Pakistan's Reko Diq mine alongside escalating humanitarian and conflict pressures in Gaza and Kyiv. Meanwhile, Washington sees a White House personnel shake-up and an imminent military execution, while India's opposition protests a shortened parliamentary session and the tech sector navigates AI governance and new infrastructure rules.",
   "stories": [
     {
       "topic_headline": "Sample World Story: International Climate Finance Talks Enter Final Round",
@@ -22,6 +22,28 @@
           "headline": "Developing nations demand debt-free climate resilience grants",
           "angle": "Centers on equitable financing and loss-and-damage mechanisms.",
           "url": "https://www.aljazeera.com"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Five Killed and Foreigners Seized in Militant Attack on Pakistan's Reko Diq Mine",
+      "category": "World",
+      "importance_score": 88,
+      "published_at": "2026-12-05T08:27:25Z",
+      "neutral_summary": "Militants attacked the Reko Diq copper and gold mining project in Pakistan's Balochistan province, killing five people and taking multiple hostages. Reports indicate that both foreign nationals—including Australians and South Africans—and at least 30 miners were seized during the assault.",
+      "coverage_comparison": "BBC World highlights the fatalities and the nationalities of the foreign hostages, whereas Al Jazeera attributes the attack to Baloch separatists and emphasizes the larger reported figure of at least 30 miners taken captive.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "angle": "Focuses on the death toll and the specific nationalities of the foreign workers abducted at the site.",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
+          "angle": "Identifies the perpetrators as Baloch separatists and reports that at least 30 miners were taken hostage.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss"
         }
       ]
     },
@@ -48,6 +70,66 @@
       ]
     },
     {
+      "topic_headline": "Flooding and Disease Warnings Escalate Humanitarian Crisis in Gaza Displacement Camps",
+      "category": "World",
+      "importance_score": 82,
+      "published_at": "2026-12-05T09:27:29Z",
+      "neutral_summary": "Severe overnight storms have flooded twelve displacement camps across Gaza, worsening living conditions for displaced residents. The World Health Organization has warned that the standing floodwaters are driving a dangerous outbreak of meningitis.",
+      "coverage_comparison": "Single-outlet report from Al Jazeera that pairs on-the-ground voices criticizing the ongoing siege with urgent public health warnings from the WHO.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
+          "angle": "Centers on resident frustration over the blockade alongside WHO warnings of a flooding-driven meningitis outbreak.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Trump Appoints UN Envoy Mike Waltz as New White House Press Secretary",
+      "category": "World",
+      "importance_score": 80,
+      "published_at": "2026-12-05T06:59:57Z",
+      "neutral_summary": "US President Donald Trump has named UN Ambassador Mike Waltz as the next White House press secretary. Waltz, who previously departed as National Security Advisor following a Signal group chat controversy, is slated to begin the role on January 1 as the third press secretary of Trump's second term.",
+      "coverage_comparison": "BBC World emphasizes Waltz's past exit as National Security Advisor over mistakenly adding a journalist to a sensitive Signal chat, while Al Jazeera focuses on his transition timeline and status as the third press secretary of the second term.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+          "angle": "Recalls Waltz's earlier departure as National Security Advisor following the Signal chat incident.",
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Trump names UN envoy Mike Waltz as White House press secretary",
+          "angle": "Focuses on the January 1 start date and high turnover in the White House press office.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "US Supreme Court Refuses to Halt Rare Military Firing Squad Execution of Fort Hood Attacker",
+      "category": "World",
+      "importance_score": 78,
+      "published_at": "2026-12-05T08:54:40Z",
+      "neutral_summary": "The US Supreme Court declined to block the scheduled Saturday execution of Nidal Hasan, who killed 13 unarmed soldiers at Fort Hood in 2009. The sentence will mark the first US military execution by firing squad since 1945.",
+      "coverage_comparison": "BBC World pairs a legal update on the Supreme Court's refusal to intervene with a broader feature examining the psychological toll on Americans who have previously witnessed firing squad executions.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
+          "angle": "Reports the Supreme Court's rejection of Hasan's last-minute bid to stay the execution.",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+          "angle": "Explores the historical rarity of military firing squads and firsthand accounts of witnesses.",
+          "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Highway Tunnel Fire in China Kills 26; Truck Driver Arrested",
       "category": "World",
       "importance_score": 78,
@@ -66,6 +148,22 @@
           "headline": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
           "angle": "Adds detail on the truck driver's arrest and identifies Fujian province as the site of the blaze.",
           "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Russian Missile Attack on Kyiv Kills Two and Wounds Eleven",
+      "category": "World",
+      "importance_score": 76,
+      "published_at": "2026-12-05T05:28:55Z",
+      "neutral_summary": "A Russian missile strike on Ukraine's capital, Kyiv, killed two people and injured at least 11 others. The assault follows several consecutive days of deadly Russian aerial strikes targeting the city.",
+      "coverage_comparison": "Single-outlet report from Al Jazeera situating the latest casualties within a sustained multi-day wave of Russian strikes on Kyiv.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+          "angle": "Provides casualty figures and notes the attack continues days of heavy bombardment on the Ukrainian capital.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
         }
       ]
     },
@@ -158,6 +256,22 @@
       ]
     },
     {
+      "topic_headline": "Indian Opposition Slams Shortened Ten-Day Parliamentary Winter Session",
+      "category": "India",
+      "importance_score": 72,
+      "published_at": "2026-12-05T09:21:25Z",
+      "neutral_summary": "Opposition parties in India criticized the government's scheduling of a shortened Winter Session of Parliament from December 21 to December 30, arguing that the legislature is being rendered increasingly irrelevant. Parliamentary Affairs Minister Kiren Rijiju stated that the schedule was set with the Christmas holiday in mind.",
+      "coverage_comparison": "Single-outlet report from The Hindu balancing opposition accusations of democratic erosion against the government's explanation citing holiday considerations.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Opposition slams short Winter Session, says Parliament being made increasingly ‘irrelevant’",
+          "angle": "Highlights opposition backlash over the compressed 10-day calendar alongside Minister Kiren Rijiju's holiday rationale.",
+          "url": "https://www.thehindu.com/news/national/opposition-slams-short-winter-session-says-parliament-being-made-increasingly-irrelevant/article71780301.ece"
+        }
+      ]
+    },
+    {
       "topic_headline": "Nvidia CEO Jensen Huang Faces Backlash and SEC Scrutiny Over Chip-Smuggling Testimony",
       "category": "Technology",
       "importance_score": 95,
@@ -192,6 +306,44 @@
       ]
     },
     {
+      "topic_headline": "OpenAI Faces Scrutiny Over Evaluator Restrictions as Annualized Revenue Hovers at $50B",
+      "category": "Technology",
+      "importance_score": 84,
+      "published_at": "2026-12-05T00:14:47Z",
+      "neutral_summary": "OpenAI's annualized revenue has reportedly plateaued around $50 billion for the quarter amid billing issues with two new frontier models, even as advertising revenue shows signs of growth. Separately, an Apollo Research executive criticized the company for restricting independent safety evaluators participating in its lab-hosting pilot.",
+      "coverage_comparison": "TechCrunch covers OpenAI's dual pressures across two separate reports, contrasting its massive $50 billion revenue scale and billing hiccups with growing friction over external safety oversight.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "angle": "Examines OpenAI's stagnant quarterly revenue growth, model billing glitches, and improving ad business.",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        },
+        {
+          "outlet": "TechCrunch",
+          "headline": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "angle": "Highlights complaints from external safety researchers regarding limits placed on their evaluation pilot.",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Bipartisan US Permitting Bill Reshapes Rules for Data Centers and Startups",
+      "category": "Technology",
+      "importance_score": 70,
+      "published_at": "2026-12-04T14:14:01Z",
+      "neutral_summary": "The newly enacted Bipartisan American Affordability and Jobs Act introduces major changes to the federal permitting process for data centers and technology startups. The legislation is expected to significantly alter how AI and computing infrastructure projects are approved and built in the United States.",
+      "coverage_comparison": "Single-outlet analysis from TechCrunch focusing on the practical regulatory and development shifts facing data center operators and venture-backed startups.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "Data centers and startups face big changes with new permitting bill",
+          "angle": "Breaks down how the Bipartisan American Affordability and Jobs Act will impact data center permitting and startup growth.",
+          "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"
+        }
+      ]
+    },
+    {
       "topic_headline": "TSMC Commits Additional $100 Billion to Arizona Semiconductor Plant",
       "category": "Economy",
       "importance_score": 80,
@@ -220,6 +372,22 @@
           "headline": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
           "angle": "Highlights the relief for international venture investors following months of uncertainty over tax treaty eligibility.",
           "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "T. Rowe Price Raises $880 Million to Invest in Late-Stage Tech Startups",
+      "category": "Economy",
+      "importance_score": 68,
+      "published_at": "2026-12-04T00:38:56Z",
+      "neutral_summary": "Asset manager T. Rowe Price has raised approximately $880 million for a new fund dedicated to buying stakes in major late-stage private companies. The capital will target high-profile startups such as Anthropic and Databricks ahead of potential public listings.",
+      "coverage_comparison": "Single-outlet report from TechCrunch emphasizing how traditional mutual fund managers are increasingly deploying dedicated private capital into pre-IPO AI and data giants.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "T. Rowe Price raises $880M for late-stage startups",
+          "angle": "Highlights the 89-year-old firm's push into pre-IPO stakes in companies like Anthropic and Databricks.",
+          "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
         }
       ]
     }
