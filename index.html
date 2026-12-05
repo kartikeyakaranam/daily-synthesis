@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Daily Synthesis</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="meta-bar">
+      <span id="edition-date">Loading edition...</span>
+      <span>MULTI-SOURCE COMPARATIVE EDITION</span>
+    </div>
+    <h1>THE DAILY SYNTHESIS</h1>
+    <p id="editor-brief" class="editor-brief"></p>
+  </header>
+
+  <main>
+    <div id="news-grid" class="news-grid"></div>
+    <div class="pagination-controls">
+      <button id="show-more-btn" class="show-more-btn">Show More Stories</button>
+      <p id="counter-text" class="counter-text"></p>
+    </div>
+  </main>
+
+  <script>
+    const PAGE_SIZE = 6; // Fixed initial number of articles shown
+    let allStories = [];
+    let visibleCount = 0;
+
+    async function initNewspaper() {
+      try {
+        const res = await fetch(`./data/news.json?t=${new Date().toISOString().slice(0, 10)}`);
+        const data = await res.json();
+
+        document.getElementById("edition-date").textContent = data.generated_at || "Today's Edition";
+        document.getElementById("editor-brief").textContent = data.editor_brief || "";
+        allStories = data.stories || [];
+
+        renderNextBatch();
+      } catch (err) {
+        document.getElementById("news-grid").innerHTML = "<p>Unable to load today's edition. Trigger the GitHub Action to populate data/news.json.</p>";
+      }
+    }
+
+    function renderNextBatch() {
+      const grid = document.getElementById("news-grid");
+      const nextSlice = allStories.slice(visibleCount, visibleCount + PAGE_SIZE);
+
+      nextSlice.forEach(story => {
+        const card = document.createElement("article");
+        card.className = "story-card";
+
+        const sourcesHtml = story.sources.map(src => `
+          <div class="source-item">
+            <div class="source-header">
+              <strong>${src.outlet}</strong>
+              <a href="${src.url}" target="_blank" rel="noopener">Read original ↗</a>
+            </div>
+            <p class="source-angle">${src.angle}</p>
+          </div>
+        `).join("");
+
+        card.innerHTML = `
+          <span class="category-tag">${story.category}</span>
+          <h2>${story.topic_headline}</h2>
+          <p class="neutral-summary">${story.neutral_summary}</p>
+          
+          <div class="comparison-box">
+            <strong>Coverage Comparison:</strong>
+            <p>${story.coverage_comparison}</p>
+          </div>
+
+          <details class="sources-drawer" open>
+            <summary>Compare ${story.sources.length} Source${story.sources.length > 1 ? 's' : ''}</summary>
+            <div class="sources-list">${sourcesHtml}</div>
+          </details>
+        `;
+        grid.appendChild(card);
+      });
+
+      visibleCount += nextSlice.length;
+      updateControls();
+    }
+
+    function updateControls() {
+      const btn = document.getElementById("show-more-btn");
+      const counter = document.getElementById("counter-text");
+      counter.textContent = `Showing ${visibleCount} of ${allStories.length} stories`;
+
+      if (visibleCount >= allStories.length) {
+        btn.style.display = "none";
+      }
+    }
+
+    document.getElementById("show-more-btn").addEventListener("click", renderNextBatch);
+    initNewspaper();
+  </script>
+</body>
+</html>

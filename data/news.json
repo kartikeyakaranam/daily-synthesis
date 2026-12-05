@@ -1,0 +1,46 @@
+{
+  "generated_at": "Sample Edition \u2022 Ready for First GitHub Action Run",
+  "editor_brief": "Welcome to The Daily Synthesis. Run the 'Daily Newspaper Update' workflow in your GitHub Actions tab to replace these sample stories with live multi-source comparisons.",
+  "stories": [
+    {
+      "topic_headline": "Sample Story: Global Clean Energy Investment Reaches New Annual Milestone",
+      "category": "World",
+      "neutral_summary": "New international energy data indicates annual global investment in solar, wind, and grid storage has surpassed fossil fuel capital expenditure for the second consecutive year, driven largely by utility-scale deployments across Asia and Europe.",
+      "coverage_comparison": "BBC World emphasizes consumer electricity price stability in Europe, whereas TechCrunch focuses on battery supply chain startups and grid-scale software automation.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Renewable power spending widens lead over fossil fuels",
+          "angle": "Highlights policy incentives and household energy bill impacts across major economies.",
+          "url": "https://www.bbc.com/news"
+        },
+        {
+          "outlet": "TechCrunch",
+          "headline": "Grid-scale storage startups ride wave of record clean energy capex",
+          "angle": "Focuses on venture funding and battery manufacturing bottlenecks.",
+          "url": "https://techcrunch.com"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Sample Story: Central Banks Signal Data-Dependent Approach Amid Mixed Inflation Readings",
+      "category": "Economy",
+      "neutral_summary": "Monetary policymakers across major economies indicated that upcoming rate decisions will remain tightly tied to monthly services inflation and wage growth figures rather than a fixed timetable.",
+      "coverage_comparison": "NPR underscores employment resilience and consumer spending, while Al Jazeera highlights currency pressure and borrowing costs in emerging markets.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "Central bankers hold steady as services inflation cools unevenly",
+          "angle": "Frames the decision around domestic labor market strength and mortgage rates.",
+          "url": "https://www.npr.org"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Global South economies brace for prolonged higher borrowing rates",
+          "angle": "Examines sovereign debt servicing costs and currency exchange volatility.",
+          "url": "https://www.aljazeera.com"
+        }
+      ]
+    }
+  ]
+}
