@@ -2,9 +2,21 @@ name: Daily Newspaper Update
 
 on:
   schedule:
-    # Runs every day at 00:30 UTC (6:00 AM IST)
+    # Morning edition at 00:30 UTC (6:00 AM IST)
     - cron: '30 0 * * *'
-  workflow_dispatch: # Allows manual trigger anytime from GitHub Actions tab
+    # Midday refresh at 07:30 UTC (1:00 PM IST)
+    - cron: '30 7 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Update mode: daily (full reset), refresh (midday RSS), or search_more (live web search)'
+        required: true
+        default: 'refresh'
+        type: choice
+        options:
+          - daily
+          - refresh
+          - search_more
 
 permissions:
   contents: write
@@ -15,19 +27,20 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
       - name: Install dependencies
         run: pip install -r scripts/requirements.txt
 
-      - name: Fetch RSS & Compare with Gemini 4 Hydrogen
+      - name: Run Newspaper Pipeline (${{ inputs.mode || (github.event.schedule == '30 7 * * *' && 'refresh' || 'daily') }})
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          RUN_MODE: ${{ inputs.mode || (github.event.schedule == '30 7 * * *' && 'refresh' || 'daily') }}
         run: python scripts/fetch_and_compare.py
 
       - name: Commit and push updated news.json
@@ -35,4 +48,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/news.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update daily edition" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update newspaper edition (${RUN_MODE:-auto})" && git push)
