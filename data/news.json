@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 05, 2026 • 16:29 UTC",
+  "generated_at": "December 06, 2026 • 03:37 UTC",
   "last_mode": "refresh",
-  "editor_brief": "Fresh midday developments center on urgent warnings from intelligence and tech figures over unchecked artificial intelligence, alongside high-stakes diplomatic messaging from Iran and Qatar at the Doha Forum. Elsewhere, major constitutional and political shifts are unfolding as India's Supreme Court sets a Constitution Bench for election commissioner appointments, Venezuela's Edmundo Gonzalez returns from exile, and Brazil's top court weighs a sentencing law affecting Jair Bolsonaro.",
+  "editor_brief": "Fresh developments in the Middle East dominate today's update, with five oil tankers catching fire in the Strait of Hormuz and violent Hezbollah protests erupting in Beirut alongside a new political push. Meanwhile, the US carried out its first military firing-squad execution since 1961, and tech giants addressed emerging AI-related security and monetization challenges.",
   "stories": [
     {
       "topic_headline": "Sample World Story: International Climate Finance Talks Enter Final Round",
@@ -94,6 +94,72 @@
           "headline": "Qatar's PM says diplomacy requires courage not weakness at Doha Forum",
           "angle": "Focuses on Doha's positioning as a regional mediator advocating dialogue over military escalation.",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Five Oil Tankers Catch Fire in Strait of Hormuz Amid Escalating Iran Conflict",
+      "category": "World",
+      "importance_score": 85,
+      "published_at": "2026-12-06T00:00:00Z",
+      "neutral_summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) naval forces reported that five oil tankers caught fire in the Strait of Hormuz. According to Iranian authorities, the vessels were allegedly transporting crude oil illicitly and using unauthorized maritime routes.",
+      "coverage_comparison": "Al Jazeera provides both a dedicated report on the IRGC's claims regarding the five vessels and integrates the maritime incident into its broader live coverage of the ongoing regional conflict.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+          "angle": "Focuses on the IRGC navy's statement alleging the tankers were operating illicitly on unauthorized routes.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+          "angle": "Frames the tanker fires as part of the wider military and political escalation across the region.",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "US Military Executes Fort Hood Gunman Nidal Hasan by Firing Squad",
+      "category": "World",
+      "importance_score": 84,
+      "published_at": "2026-12-06T02:51:02Z",
+      "neutral_summary": "The United States military has executed Fort Hood attacker Nidal Hasan by firing squad following a years-long legal battle. It marks the first execution carried out by the US military since 1961, with US Defense Secretary Pete Hegseth describing the outcome as justice.",
+      "coverage_comparison": "BBC World emphasizes the historical rarity of the firing-squad method and the lengthy legal proceedings, whereas Al Jazeera highlights Defense Secretary Pete Hegseth's public reaction.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "US military executes Fort Hood attacker by firing squad",
+          "angle": "Highlights the historical context of the first US military execution since 1961 and its prolonged legal battle.",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+          "angle": "Centers on US Defense Secretary Pete Hegseth's statement welcoming the execution.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Hezbollah Launches New Political Movement as Violent Protests Injure Lebanese Security Forces",
+      "category": "World",
+      "importance_score": 82,
+      "published_at": "2026-12-06T02:19:56Z",
+      "neutral_summary": "Hezbollah announced it is launching a political movement to defend its existence amid days of escalating demonstrations by its supporters in Lebanon. During clashes in the pro-Hezbollah protests, more than 80 Lebanese soldiers and security personnel were injured, including in a grenade incident.",
+      "coverage_comparison": "BBC World focuses on Hezbollah's political announcement and its implications for Lebanese tensions, while Al Jazeera emphasizes the on-the-ground violence and injuries sustained by Lebanese security forces.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Hezbollah says it is launching political movement to defend its existence",
+          "angle": "Frames the development around Hezbollah's strategic political shift and rising domestic tensions in Lebanon.",
+          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Grenade injures Lebanese security forces during Hezbollah protests",
+          "angle": "Focuses on the security toll of the demonstrations, noting over 80 injured personnel.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss"
         }
       ]
     },
@@ -304,6 +370,22 @@
       ]
     },
     {
+      "topic_headline": "France to Halve Russian Tourist Visas in 2027 and Tighten Diplomatic Travel Rules",
+      "category": "World",
+      "importance_score": 71,
+      "published_at": "2026-12-06T01:31:54Z",
+      "neutral_summary": "France announced plans to reduce the number of tourist visas issued to Russian citizens by 50 percent in 2027. Under the new restrictions, Russian diplomats will also be required to obtain French approval before traveling from France to other Schengen Area countries.",
+      "coverage_comparison": "Al Jazeera reports the announcement straightforwardly, focusing on the dual restrictions targeting both general tourism and diplomatic mobility within Europe.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "France to slash Russian tourist visas by half in 2027",
+          "angle": "Outlines the upcoming 2027 visa cuts alongside tighter Schengen travel rules for Russian diplomats.",
+          "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Trump Grants Posthumous Pardon to Jazz Singer Billie Holiday in Batch of Over 60 Pardons",
       "category": "World",
       "importance_score": 71,
@@ -392,6 +474,22 @@
       ]
     },
     {
+      "topic_headline": "Indian Opposition Urges Delay on FCRA Amendment Bill Until Parliamentary Panel Finishes Review",
+      "category": "India",
+      "importance_score": 72,
+      "published_at": "2026-12-06T01:54:36Z",
+      "neutral_summary": "Congress leader K.C. Venugopal called on the government not to take up the Foreign Contribution Regulation Act (FCRA) Amendment Bill during the current Winter Session. He argued that the Joint Parliamentary Committee, formed in September, needs sufficient time to consult all stakeholders before submitting its report.",
+      "coverage_comparison": "The Hindu covers the story from a parliamentary procedure perspective, detailing the opposition's insistence on thorough committee scrutiny.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Don’t consider FCRA Amendment Bill during Winter Session, allow JPC to finish its work: Venugopal",
+          "angle": "Details the Congress party's procedural objection to rushing the bill before stakeholder consultations are complete.",
+          "url": "https://www.thehindu.com/news/national/dont-consider-fcra-amendment-bill-during-winter-session-allow-jpc-to-finish-its-work-venugopal/article71781346.ece"
+        }
+      ]
+    },
+    {
       "topic_headline": "Indian Opposition Slams Shortened Ten-Day Parliamentary Winter Session",
       "category": "India",
       "importance_score": 72,
@@ -404,6 +502,22 @@
           "headline": "Opposition slams short Winter Session, says Parliament being made increasingly ‘irrelevant’",
           "angle": "Highlights opposition backlash over the compressed 10-day calendar alongside Minister Kiren Rijiju's holiday rationale.",
           "url": "https://www.thehindu.com/news/national/opposition-slams-short-winter-session-says-parliament-being-made-increasingly-irrelevant/article71780301.ece"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Study Finds 2025 Mahakumbh Activities Significantly Lowered Prayagraj River Water Quality",
+      "category": "India",
+      "importance_score": 68,
+      "published_at": "2026-12-06T01:18:52Z",
+      "neutral_summary": "A new study has found that activities during the 2025 Mahakumbh festival led to a notable decline in river water quality in Prayagraj. Water Quality Index scores worsened sharply across the Ganga, Yamuna, and Sangam, with the Ganga's index rising from 44.3 to 228.1.",
+      "coverage_comparison": "The Hindu highlights the specific quantitative findings of the environmental study, underscoring the scale of pollution spikes across all three major waterways.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Mahakumbh activities in 2025 caused dip in water quality in Prayagraj",
+          "angle": "Presents the comparative Water Quality Index data showing severe deterioration in the Ganga, Yamuna, and Sangam.",
+          "url": "https://www.thehindu.com/news/national/mahakumbh-activities-in-2025-caused-dip-in-water-quality-in-prayagraj/article71780488.ece"
         }
       ]
     },
@@ -482,6 +596,54 @@
           "headline": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
           "angle": "Highlights complaints from external safety researchers regarding limits placed on their evaluation pilot.",
           "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "OpenAI and Anthropic Downplay Immediate Risk of New Cryptography Vulnerabilities",
+      "category": "Technology",
+      "importance_score": 78,
+      "published_at": "2026-12-05T20:22:40Z",
+      "neutral_summary": "OpenAI and Anthropic issued a rare joint statement addressing newly discovered cryptography vulnerabilities. The two AI companies stated that the research, which reportedly alarmed federal security agencies, does not pose an immediate threat.",
+      "coverage_comparison": "TechCrunch provides single-outlet coverage, contrasting the alarm raised among federal security officials with the measured reassurance offered jointly by the two leading AI labs.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "angle": "Highlights the joint effort by rival AI firms to calm federal security concerns over recent cryptographic research.",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "YouTube Cuts Off Fully AI-Generated Music Tracks From Subscription Payouts",
+      "category": "Technology",
+      "importance_score": 75,
+      "published_at": "2026-12-05T18:51:03Z",
+      "neutral_summary": "YouTube announced it is excluding tracks made entirely with artificial intelligence from receiving subscription revenue payouts. However, the platform stopped short of removing AI-generated music altogether or completely demonetizing it.",
+      "coverage_comparison": "TechCrunch reports the policy update as a partial economic measure that curbs subscription payouts for fully AI tracks without banning them from the platform.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "angle": "Emphasizes the nuanced boundary YouTube is drawing between restricting subscription payouts and allowing AI music to remain on the platform.",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Greece Tax Portal Temporarily Taken Offline Following Cyberattack",
+      "category": "Technology",
+      "importance_score": 70,
+      "published_at": "2026-12-05T20:16:36Z",
+      "neutral_summary": "Greece's government tax website was temporarily knocked offline due to a cyberattack targeting state digital infrastructure. Greek authorities have launched an investigation to determine the scope and origin of the breach.",
+      "coverage_comparison": "BBC World provides a concise report focusing on the disruption to government systems and the ongoing official investigation.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Greece tax site temporarily taken offline over cyber-attack",
+          "angle": "Highlights the disruption to Greek government infrastructure and the launch of an official probe.",
+          "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
