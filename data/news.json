@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 06, 2026 • 03:37 UTC",
+  "generated_at": "December 06, 2026 • 06:37 UTC",
   "last_mode": "refresh",
-  "editor_brief": "Fresh developments in the Middle East dominate today's update, with five oil tankers catching fire in the Strait of Hormuz and violent Hezbollah protests erupting in Beirut alongside a new political push. Meanwhile, the US carried out its first military firing-squad execution since 1961, and tech giants addressed emerging AI-related security and monetization challenges.",
+  "editor_brief": "Midday developments highlight escalating military and humanitarian pressures in Gaza and eastern DRC alongside severe weather in Portugal's Azores. Domestically in India, food safety crackdowns in Mumbai, local council vote counting in Ladakh, and tributes on B.R. Ambedkar's 70th death anniversary lead the news cycle.",
   "stories": [
     {
       "topic_headline": "Sample World Story: International Climate Finance Talks Enter Final Round",
@@ -138,6 +138,22 @@
           "headline": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
           "angle": "Centers on US Defense Secretary Pete Hegseth's statement welcoming the execution.",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Israel Kills Hamas Commander Nafez Sabih in Gaza City Airstrike",
+      "category": "World",
+      "importance_score": 82,
+      "published_at": "2026-12-06T06:17:58Z",
+      "neutral_summary": "Israel announced it killed Hamas commander Nafez Sabih in an airstrike in Gaza. According to a source at Al-Shifa Hospital, at least four people were killed when the strike hit a residential building in Gaza City.",
+      "coverage_comparison": "Only Al Jazeera covered this development in the midday batch, pairing the Israeli military's claim of targeting a commander with hospital-sourced reports of civilian residential casualties.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
+          "angle": "Balances Israel's announcement of killing a Hamas commander with local hospital reports noting at least four deaths in a residential building strike.",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss"
         }
       ]
     },
@@ -332,6 +348,38 @@
       ]
     },
     {
+      "topic_headline": "Luigi Mangione's Lawyers Seek 25-Year Maximum Sentence After Guilty Plea",
+      "category": "World",
+      "importance_score": 75,
+      "published_at": "2026-12-05T20:46:13Z",
+      "neutral_summary": "Defense attorneys for Luigi Mangione have requested a maximum prison sentence of 25 years. Mangione, 28, pleaded guilty in August to federal charges stemming from the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+      "coverage_comparison": "Only BBC World reported this sentencing filing in the midday batch, providing concise legal context on Mangione's prior August guilty plea.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+          "angle": "Presents a straightforward legal update on the defense's sentencing request following Mangione's August guilty plea.",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Fighting Near Uvira Fuels Fears of Rebel Takeover in Eastern DRC",
+      "category": "World",
+      "importance_score": 74,
+      "published_at": "2026-12-06T02:02:16Z",
+      "neutral_summary": "Renewed clashes near the city of Uvira in the Democratic Republic of the Congo have raised fears of another rebel takeover. The escalating violence has forced families to flee their homes, with many crossing into neighboring Burundi.",
+      "coverage_comparison": "Only Al Jazeera reported this development in the current cycle, framing the clashes primarily through the lens of civilian displacement and cross-border flight into Burundi.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+          "angle": "Emphasizes the humanitarian displacement of families fleeing into Burundi alongside warnings of a potential rebel advance.",
+          "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Head of Nobel Peace Prize Committee Denied Second Term in Unusual Move",
       "category": "World",
       "importance_score": 74,
@@ -344,6 +392,28 @@
           "headline": "Head of Nobel Peace Prize committee won't get second term in rare move",
           "angle": "Connects the rare non-renewal of the committee chair to political pressure and President Trump's criticism of the Nobel process.",
           "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Flash Floods Sweep Portugal's Azores, Injuring Five and Displacing Dozens",
+      "category": "World",
+      "importance_score": 72,
+      "published_at": "2026-12-06T03:40:01Z",
+      "neutral_summary": "Torrential rains triggered severe flash floods on Sao Miguel Island in Portugal's Azores archipelago, sweeping away vehicles and flooding homes. At least five people were injured and dozens of residents were displaced.",
+      "coverage_comparison": "Al Jazeera provided both a text dispatch detailing injury and displacement figures and a visual newsfeed clip emphasizing the destructive force of floodwaters on local streets.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
+          "angle": "Focuses on the human toll, reporting at least five injuries and dozens displaced on Sao Miguel Island.",
+          "url": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Cars swept away as floods devastate Portugal’s Azores",
+          "angle": "Highlights the visual impact of the torrential rain sweeping vehicles through island streets.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss"
         }
       ]
     },
@@ -474,6 +544,22 @@
       ]
     },
     {
+      "topic_headline": "Mumbai FDA Suspends Licenses of Leopold Cafe and 24 Quick-Commerce Dark Stores",
+      "category": "India",
+      "importance_score": 78,
+      "published_at": "2026-12-06T05:51:42Z",
+      "neutral_summary": "The Food and Drug Administration in Mumbai has suspended the license of the iconic Leopold Cafe over rat infestation and hygiene violations. Authorities also suspended the licenses of 24 quick-commerce dark stores operated by platforms including Zepto, Blinkit, Swiggy Instamart, Flipkart, BigBasket, and Amazon.",
+      "coverage_comparison": "Only The Hindu covered this regulatory action, leading with the well-known Leopold Cafe before detailing the broader crackdown across major e-commerce and quick-delivery warehouses.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "FDA suspends Mumbai’s iconic Leopold Cafe’s license; cites Rat infestation and hygiene concerns in other stores",
+          "angle": "Highlights the high-profile suspension of Leopold Cafe while noting simultaneous enforcement against 24 major delivery dark stores.",
+          "url": "https://www.thehindu.com/news/national/maharashtra/fda-suspends-mumbais-iconic-leopold-cafes-license-cites-rat-infestation-and-hygiene-concerns-in-other-stores/article71783153.ece"
+        }
+      ]
+    },
+    {
       "topic_headline": "Indian Opposition Urges Delay on FCRA Amendment Bill Until Parliamentary Panel Finishes Review",
       "category": "India",
       "importance_score": 72,
@@ -502,6 +588,44 @@
           "headline": "Opposition slams short Winter Session, says Parliament being made increasingly ‘irrelevant’",
           "angle": "Highlights opposition backlash over the compressed 10-day calendar alongside Minister Kiren Rijiju's holiday rationale.",
           "url": "https://www.thehindu.com/news/national/opposition-slams-short-winter-session-says-parliament-being-made-increasingly-irrelevant/article71780301.ece"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Vote Counting Underway for Ladakh Autonomous Hill Development Councils",
+      "category": "India",
+      "importance_score": 70,
+      "published_at": "2026-12-06T06:28:24Z",
+      "neutral_summary": "Vote counting for the Ladakh Autonomous Hill Development Councils began at 8:30 a.m. across eight district headquarters following overnight snowfall in parts of the Union Territory. Early trends indicated a promising start for the Congress party.",
+      "coverage_comparison": "Only The Hindu covered the local council count, noting both the weather conditions affecting the Union Territory and early political momentum for Congress.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Ladakh Autonomous Hill Development Councils: Promising start for Congress as counting gets underway",
+          "angle": "Frames the early counting process around initial gains for the Congress party amid overnight snowfall.",
+          "url": "https://www.thehindu.com/news/national/ladakh/ladakh-autonomous-hill-development-councils-counting-of-votes/article71783214.ece"
+        }
+      ]
+    },
+    {
+      "topic_headline": "India Marks 70th Death Anniversary of B.R. Ambedkar With Tributes Across States",
+      "category": "India",
+      "importance_score": 68,
+      "published_at": "2026-12-06T06:30:10Z",
+      "neutral_summary": "Thousands of people gathered at Chaityabhoomi in Mumbai to pay tribute to B.R. Ambedkar on his 70th death anniversary, with civic authorities broadcasting the event live. In Lucknow, BJP national president Nitin Nabin also paid floral tributes, stating that Prime Minister Narendra Modi's vision is rooted in Ambedkar's ideas.",
+      "coverage_comparison": "The Hindu covered the anniversary through two distinct angles, pairing grassroots public turnout in Mumbai with political messaging from the BJP leadership in Lucknow.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Thousands throng Chaityabhoomi in Mumbai to pay tribute to Ambedkar on death anniversary",
+          "angle": "Focuses on the large public gathering and civic live-broadcast arrangements at Chaityabhoomi in Mumbai.",
+          "url": "https://www.thehindu.com/news/national/maharashtra/thousands-throng-chaityabhoomi-in-mumbai-to-pay-tribute-to-ambedkar-on-death-anniversary/article71783114.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "headline": "PM’s vision rooted in Ambedkar’s ideas: Nitin Nabin",
+          "angle": "Highlights the BJP president's remarks in Lucknow linking Prime Minister Modi's governance to Ambedkar's legacy.",
+          "url": "https://www.thehindu.com/news/national/pms-vision-rooted-in-ambedkars-ideas-nitin-nabin/article71783186.ece"
         }
       ]
     },
@@ -660,6 +784,22 @@
           "headline": "Data centers and startups face big changes with new permitting bill",
           "angle": "Breaks down how the Bipartisan American Affordability and Jobs Act will impact data center permitting and startup growth.",
           "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Amazon Confirms Partial Layoffs on Goodreads Engineering Team",
+      "category": "Technology",
+      "importance_score": 62,
+      "published_at": "2026-12-04T14:29:53Z",
+      "neutral_summary": "Amazon has laid off a portion of the engineering team at its book-tracking subsidiary Goodreads, though it did not eliminate the entire unit. The job cuts have renewed user concerns over the long-term future of the platform under Amazon's ownership.",
+      "coverage_comparison": "Only TechCrunch reported on the layoffs, adopting a clarifying tone to push back against broader rumors that the entire Goodreads engineering division had been cut.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+          "angle": "Directly counters exaggerated claims about the cuts while noting ongoing user anxiety over Goodreads' future.",
+          "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/"
         }
       ]
     },
