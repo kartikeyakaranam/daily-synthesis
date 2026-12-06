@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 06, 2026 • 08:02 UTC",
-  "last_mode": "daily",
-  "editor_brief": "Global security crises dominate today's headlines as Israel targets a senior Hamas commander in Gaza, militants attack a mining project in Pakistan, and the US military carries out its first firing squad execution since 1961. Meanwhile, the tech and economic spheres are shaken by intensifying congressional probes into Nvidia's China chip-smuggling scandal alongside TSMC's massive $100 billion expansion in Arizona.",
+  "generated_at": "December 06, 2026 • 16:30 UTC",
+  "last_mode": "refresh",
+  "editor_brief": "Fresh midday developments span potential political realignment in Israel, deadly infrastructure and security incidents in China and Europe, and intensifying debates over AI safety oversight. Meanwhile in India, opposition leaders challenged the central government over delimitation rules as Telangana unveiled a major multi-sector job creation plan.",
   "stories": [
     {
       "topic_headline": "Israel Targets Senior Hamas Commander Nafez Sabih in Gaza Strike",
@@ -22,6 +22,22 @@
           "headline": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
           "angle": "Reports Israel's claim alongside on-the-ground confirmation from a family member preparing for Sabih's funeral.",
           "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Gadi Eisenkot Poised to Announce New Israeli Government to Replace Netanyahu",
+      "category": "World",
+      "importance_score": 82,
+      "published_at": "2026-12-06T16:06:46Z",
+      "neutral_summary": "Israeli opposition figure Gadi Eisenkot is preparing to announce the formation of a new government aimed at replacing Prime Minister Benjamin Netanyahu. However, Eisenkot still needs to secure sufficient Knesset support before his coalition can formally take office.",
+      "coverage_comparison": "Only Al Jazeera covered this development in the current feed, framing it through a brief video newsfeed update focused on the parliamentary hurdle Eisenkot still faces in the Knesset.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Jerusalem Daily: Eisenkot poised to announce government",
+          "angle": "Focuses on Eisenkot's effort to oust Netanyahu while noting he still lacks confirmed Knesset backing to govern.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss"
         }
       ]
     },
@@ -50,6 +66,28 @@
           "headline": "Hegseth calls Fort Hood execution by firing squad 'justice'",
           "angle": "Highlights the Pentagon leadership's reaction, quoting Defense Secretary Pete Hegseth's endorsement of the execution.",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Highway Tunnel Fire in Southern China Kills 26 People",
+      "category": "World",
+      "importance_score": 79,
+      "published_at": "2026-12-06T09:20:25Z",
+      "neutral_summary": "A fire broke out inside a highway tunnel in southern China after a truck caught fire, killing 26 people, according to Chinese state media. The blaze trapped other vehicles inside the tunnel, including a long-distance bus carrying the victims.",
+      "coverage_comparison": "Both BBC World and NPR World cite Chinese state media for the death toll of 26, but NPR World adds specific detail that the victims were passengers trapped on a long-distance bus in southeastern China, whereas BBC World describes a lorry catching fire in a southern province.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "Fire breaks out in Chinese traffic tunnel, killing 26",
+          "angle": "Highlights that the 26 fatalities occurred on a long-distance bus trapped after a truck caught fire in southeastern China.",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "Highway tunnel fire in China kills 26, state media reports",
+          "angle": "Presents a concise account attributing the casualty figure to state media after a lorry caught fire in a southern province.",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -114,6 +152,44 @@
       ]
     },
     {
+      "topic_headline": "Le Pen Set to Meet Meloni Ahead of Key French and Italian Elections",
+      "category": "World",
+      "importance_score": 73,
+      "published_at": "2026-12-06T13:56:54Z",
+      "neutral_summary": "French far-right leader Marine Le Pen is scheduled to meet Italian Prime Minister Giorgia Meloni in Rome as both countries prepare for pivotal elections next year. The high-profile meeting has sparked renewed debate over whether Europe's nationalist and far-right parties can form a unified front.",
+      "coverage_comparison": "Al Jazeera uniquely reports on this diplomatic encounter in the current feed, using it to examine broader prospects and divisions within European far-right politics ahead of 2027 voting.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Le Pen to meet Meloni: Can Europe’s far right unite?",
+          "angle": "Frames the Rome meeting as a test of ideological and strategic unity among Europe's far-right leaders ahead of major elections.",
+          "url": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Crowds Gather at Bondi Beach to Mark One-Year Anniversary of Mass Shooting",
+      "category": "World",
+      "importance_score": 72,
+      "published_at": "2026-12-06T15:22:04Z",
+      "neutral_summary": "Thousands of people gathered at Sydney's Bondi Beach to commemorate the first anniversary of a deadly mass shooting at a Hanukkah celebration. Mourners honored the victims in public ceremonies held across the coastal site.",
+      "coverage_comparison": "BBC World provides specific context noting the original attack occurred at a Hanukkah celebration and drew thousands to Sydney, while Al Jazeera covers the commemoration through a brief video feed focusing broadly on Australians honoring the victims.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Australians honour Bondi victims one year since mass shooting",
+          "angle": "Offers a concise video-led summary emphasizing national remembrance for the victims one year on.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/australians-honour-bondi-victims-one-year-since-mass-shooting?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "angle": "Specifies the scale of the gathering in Sydney and notes that the original attack targeted a Hanukkah celebration.",
+          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Venezuelan Opposition Leader Edmundo Gonzalez Returns From Exile Amid Attacks on Machado Convoy",
       "category": "World",
       "importance_score": 71,
@@ -152,6 +228,22 @@
       ]
     },
     {
+      "topic_headline": "Moscow Demands Release of Russian TV Journalist Detained by US ICE",
+      "category": "World",
+      "importance_score": 70,
+      "published_at": "2026-12-04T16:21:45Z",
+      "neutral_summary": "Russia's Foreign Ministry has demanded that the United States immediately release a Russian television journalist currently held in Immigration and Customs Enforcement custody. Officials in Moscow warned that failure to free the journalist would prompt reciprocal measures against US nationals or interests.",
+      "coverage_comparison": "NPR World is the sole outlet covering the diplomatic standoff in this feed, highlighting Moscow's explicit threat of reciprocity if Washington does not release journalist Mikhail Akinchenko.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "Moscow demands the release of a Russian TV journalist in ICE custody",
+          "angle": "Emphasizes the Russian Foreign Ministry's warning of reciprocal retaliation over the detention of journalist Mikhail Akinchenko.",
+          "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko"
+        }
+      ]
+    },
+    {
       "topic_headline": "Cuba Condemns Airspace Violation After Planes Drop Pro-Democracy Leaflets Over Havana",
       "category": "World",
       "importance_score": 68,
@@ -170,6 +262,22 @@
           "headline": "Planes drop leaflets over Havana calling for free Cuban elections",
           "angle": "Highlights the political message of the leaflets demanding free speech and elections alongside the Cuban government's reaction.",
           "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Rahul Gandhi Says Delimitation Law Will Freeze Reserved Parliamentary Seats Until 2051",
+      "category": "India",
+      "importance_score": 76,
+      "published_at": "2026-12-06T16:19:06Z",
+      "neutral_summary": "Congress leader Rahul Gandhi criticized the central government's new delimitation law, alleging it will lock Scheduled Caste and Scheduled Tribe seat allocations to 2011 census figures until 2051. He argued the legislation was expedited ahead of the 2027 census to prevent an increase in reserved representation.",
+      "coverage_comparison": "The Hindu is the sole outlet in the feed reporting this story, centering its coverage on Gandhi's direct quotes accusing Prime Minister Narendra Modi and Home Minister Amit Shah of rushing the legislation.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Delimitation law will freeze share of reserved seats, says Rahul Gandhi",
+          "angle": "Centers on Gandhi's political critique that the law was rushed before 2027 census data to cap SC and ST seat shares.",
+          "url": "https://www.thehindu.com/news/national/delimitation-law-will-freeze-share-of-reserved-seats-says-rahul-gandhi/article71784333.ece"
         }
       ]
     },
@@ -290,6 +398,22 @@
       ]
     },
     {
+      "topic_headline": "OpenAI Accused of Restricting Independent Safety Evaluators",
+      "category": "Technology",
+      "importance_score": 74,
+      "published_at": "2026-12-04T21:02:42Z",
+      "neutral_summary": "An executive at Apollo Research has raised concerns that OpenAI is placing restrictions on independent evaluators participating in its in-lab safety pilot. The complaints suggest growing friction between frontier AI developers and third-party researchers tasked with auditing model risks.",
+      "coverage_comparison": "TechCrunch is the only outlet in this cycle covering the dispute, framing it as an early setback for OpenAI's transparency pilot with external safety researchers.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "angle": "Frames the complaint from Apollo Research as evidence of operational friction inside OpenAI's independent evaluation pilot.",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+        }
+      ]
+    },
+    {
       "topic_headline": "YouTube Cuts Off Fully AI-Generated Music Tracks From Subscription Payouts",
       "category": "Technology",
       "importance_score": 68,
@@ -350,6 +474,22 @@
           "headline": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
           "angle": "Frames the regulatory clarification as a direct response to investor lobbying following the Tiger Global tax dispute.",
           "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Telangana Cabinet Approves 13 Sectoral Policies Targeting 1.1 Million Jobs",
+      "category": "Economy",
+      "importance_score": 68,
+      "published_at": "2026-12-06T16:05:42Z",
+      "neutral_summary": "The Telangana Cabinet has approved 13 sectoral policies aimed at generating 1.1 million jobs across the state. Alongside the industrial push, officials introduced a dedicated skill development policy to align youth training with industry demand.",
+      "coverage_comparison": "The Hindu is the only outlet reporting the announcement, presenting it from a state-level economic policy perspective with emphasis on official employment targets and workforce skilling.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Telangana Cabinet approves 13 sectoral policies, targets 11 lakh jobs",
+          "angle": "Highlights the state government's job creation target and the accompanying skill development initiative.",
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-cabinet-approves-13-sectoral-policies-targets-11-lakh-jobs/article71784534.ece"
         }
       ]
     },
