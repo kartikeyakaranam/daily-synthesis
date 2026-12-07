@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 07, 2026 • 08:50 UTC",
-  "last_mode": "daily",
-  "editor_brief": "Global headlines today are dominated by a major political shift in Israel as Gadi Eisenkot announces a coalition to replace Benjamin Netanyahu, alongside escalating military incidents in the Middle East and diplomatic tensions between Pakistan and India. Meanwhile, the technology and financial sectors face scrutiny over AI cryptography risks, Nvidia's ongoing congressional probe, and Wall Street's expansion to 23-hour trading in Asia.",
+  "generated_at": "December 07, 2026 • 20:56 UTC",
+  "last_mode": "refresh",
+  "editor_brief": "Afternoon developments are led by major shifts in corporate strategy and space funding, with Tesla and SpaceX calling off their proposed mega-merger while Blue Origin secures a $10 billion external investment round. Meanwhile, political scrutiny is mounting in Washington over the diversion of $300 million in TikTok settlement funds, and in Germany as the far-right AfD prepares to lead its first state government.",
   "stories": [
     {
       "topic_headline": "Gadi Eisenkot Announces Coalition Government to Replace Netanyahu as Israeli Prime Minister",
@@ -72,6 +72,28 @@
       ]
     },
     {
+      "topic_headline": "Trump Administration Diverts $300 Million in TikTok Settlement Funds to Washington DC Projects",
+      "category": "World",
+      "importance_score": 84,
+      "published_at": "2026-12-07T20:37:28Z",
+      "neutral_summary": "The White House is redirecting $300 million from a TikTok settlement to fund construction and development projects in Washington, DC. While Vice President JD Vance defended the move as beneficial to the American public, legal experts, legislators, and watchdog groups have questioned the legality of earmarking settlement funds for such purposes.",
+      "coverage_comparison": "Al Jazeera adopts a more critical framing, explicitly naming TikTok as the source of the funds and highlighting assertions from lawmakers and watchdogs that the diversion is illegal. BBC World uses softer language, referring generically to settlement funds and noting that experts are questioning the move while including Vice President JD Vance's defense.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Trump administration diverts $300m TikTok settlement to DC projects",
+          "angle": "Emphasizes legal challenges and accusations of illegality from US legislators and watchdog groups.",
+          "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "White House uses $300m in settlement funds for Trump's DC projects",
+          "angle": "Balances expert skepticism with the administration's justification from Vice President JD Vance.",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "US Military Confirms F-16 Fighter Jet Near Hormuz Was Downed by Friendly Fire",
       "category": "World",
       "importance_score": 82,
@@ -110,6 +132,22 @@
       ]
     },
     {
+      "topic_headline": "Resistance Mobilizes as Germany's Far-Right AfD Prepares to Govern First State",
+      "category": "World",
+      "importance_score": 78,
+      "published_at": "2026-12-07T15:38:13Z",
+      "neutral_summary": "Ulrich Siegmund of the far-right Alternative for Germany (AfD) is poised to become the party's first state leader this week in Saxony-Anhalt. Ahead of the transition, immigrant communities, church groups, and civic organizations are mobilizing in opposition to the incoming administration.",
+      "coverage_comparison": "NPR World provides the sole report in this batch, centering its narrative on grassroots pushback from religious and immigrant communities rather than parliamentary maneuvering.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+          "angle": "Focuses on civic mobilization by churches and immigrants opposing Ulrich Siegmund's impending state leadership.",
+          "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
+        }
+      ]
+    },
+    {
       "topic_headline": "US Military Disables LPG Tanker in Gulf of Oman",
       "category": "World",
       "importance_score": 78,
@@ -138,6 +176,38 @@
           "headline": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
           "angle": "Connects the high-profile Riyadh strike to the broader regional conflict involving Iran.",
           "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+        }
+      ]
+    },
+    {
+      "topic_headline": "UN Expands 2027 Global Aid Appeal to Reach 148 Million People Amid Ebola and El Nino",
+      "category": "World",
+      "importance_score": 76,
+      "published_at": "2026-12-07T18:18:48Z",
+      "neutral_summary": "The United Nations and its humanitarian partners have increased their 2027 aid appeal to target 148 million people across 41 countries. The expanded goal represents an increase of 13 million people over this year's target, driven by compounding crises including Ebola outbreaks and El Nino weather disruptions.",
+      "coverage_comparison": "Al Jazeera is the only outlet reporting the updated UN appeal in this feed, highlighting the specific drivers—Ebola and El Nino—behind the 13-million-person increase in humanitarian need.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "UN increases 2027 aid appeal citing Ebola and El Nino",
+          "angle": "Frames the expanded 41-country appeal around the dual pressures of infectious disease and climate events.",
+          "url": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "New 'Perijove' COVID-19 Variant Detected Across 18 Countries and 30 US States",
+      "category": "World",
+      "importance_score": 74,
+      "published_at": "2026-12-07T20:17:46Z",
+      "neutral_summary": "Health monitors are tracking a rapidly spreading COVID-19 strain dubbed the 'Perijove' variant. The variant has now been identified in at least 18 countries worldwide and across 30 states in the United States.",
+      "coverage_comparison": "Al Jazeera provides an explainer-style report on the variant's geographic footprint, emphasizing its rapid spread across North America and globally.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+          "angle": "Takes an informational approach to map the fast-growing variant's presence across 18 nations and 30 US states.",
+          "url": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss"
         }
       ]
     },
@@ -212,6 +282,28 @@
       ]
     },
     {
+      "topic_headline": "Belgian Murderer Escapes Prison by Swapping Clothes With Teenage Daughter",
+      "category": "World",
+      "importance_score": 68,
+      "published_at": "2026-12-07T19:55:59Z",
+      "neutral_summary": "Jessica Lancini, a 44-year-old inmate serving a 30-year sentence near Brussels for the 2019 murder of her ex-husband, escaped from a Belgian prison. Authorities say she walked out of the facility after trading clothes with her 15-year-old daughter during a visit.",
+      "coverage_comparison": "BBC World provides background on Lancini's 2019 conviction and 30-year sentence, while Al Jazeera focuses on the ages of the inmate and her 15-year-old daughter to underscore the audacity of the escape.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Belgian murderer swaps clothes with daughter to escape prison",
+          "angle": "Highlights the inmate's 30-year sentence and the 2019 murder of her ex-husband as context for the breakout.",
+          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Murderer swaps places with daughter to escape Belgian prison",
+          "angle": "Details the ages of the 44-year-old prisoner and her 15-year-old daughter in describing how she walked out.",
+          "url": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Malaysia Conducts Second Round of Migrant Repatriations to Myanmar",
       "category": "World",
       "importance_score": 65,
@@ -258,6 +350,22 @@
           "headline": "Never about women; only delimitation",
           "angle": "Offers an opinion critique alleging the ruling party uses corporate money and delimitation for electoral majorities.",
           "url": "https://www.thehindu.com/opinion/op-ed/never-about-women-only-delimitation/article71784691.ece"
+        }
+      ]
+    },
+    {
+      "topic_headline": "India Reports Significant Progress in Free Trade Talks With US and Canada",
+      "category": "India",
+      "importance_score": 75,
+      "published_at": "2026-12-07T19:52:55Z",
+      "neutral_summary": "Indian Foreign Secretary Vikram Misri informed a parliamentary panel that ongoing negotiations for free trade agreements (FTAs) with the United States and Canada are making significant progress. Misri also briefed the Standing Committee on External Affairs on the Prime Minister's recent four-nation tour, the West Asia conflict, and regional ties.",
+      "coverage_comparison": "The Hindu is the sole outlet covering the closed-door parliamentary briefing, placing the US and Canada trade negotiations alongside broader diplomatic updates on West Asia and neighboring countries.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Talks on FTAs with U.S. and Canada making significant progress, Foreign Secretary tells House panel",
+          "angle": "Highlights trade optimism from Foreign Secretary Vikram Misri's broader foreign policy briefing to lawmakers.",
+          "url": "https://www.thehindu.com/news/national/talks-on-ftas-with-us-and-canada-making-significant-progress-foreign-secretary-tells-house-panel/article71788783.ece"
         }
       ]
     },
@@ -316,6 +424,22 @@
       ]
     },
     {
+      "topic_headline": "Bezos's Blue Origin Raises $10 Billion in First External Funding Round",
+      "category": "Technology",
+      "importance_score": 82,
+      "published_at": "2026-12-07T18:37:57Z",
+      "neutral_summary": "Aerospace company Blue Origin has secured $10 billion in its first-ever external funding round, co-led by founder Jeff Bezos and Coatue. The round attracted major technology and financial backers, including Nvidia, OpenAI, and prominent Wall Street investment banks and venture capital firms.",
+      "coverage_comparison": "TechCrunch is the sole outlet covering this development so far, framing it as a landmark validation from both Silicon Valley tech giants and Wall Street institutions.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+          "angle": "Spotlights the high-profile roster of tech and financial investors joining Jeff Bezos in Blue Origin's first outside raise.",
+          "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
+        }
+      ]
+    },
+    {
       "topic_headline": "Nvidia Faces Congressional Scrutiny, SEC Filing Criticism, and Legal Defense From Attorney General",
       "category": "Technology",
       "importance_score": 80,
@@ -350,6 +474,22 @@
       ]
     },
     {
+      "topic_headline": "DoorDash Data Breach Exposes Addresses of Over 273 Million Users",
+      "category": "Technology",
+      "importance_score": 79,
+      "published_at": "2026-12-07T14:33:53Z",
+      "neutral_summary": "A massive data breach affecting food delivery platform DoorDash has leaked the personal information of more than 273 million users. According to breach notification service Have I Been Pwned, the stolen dataset includes names, home and email addresses, and phone numbers.",
+      "coverage_comparison": "Reported exclusively by TechCrunch in this cycle, the coverage emphasizes the scale of the exposed user base and relies on verification from Have I Been Pwned regarding the specific types of personal data compromised.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "DoorDash data breach leaks over 273M users’ addresses",
+          "angle": "Details the scope of the leaked personal records as verified by the Have I Been Pwned monitoring service.",
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+        }
+      ]
+    },
+    {
       "topic_headline": "AI Text Detectors Face Scrutiny Over Accuracy and Racial Bias",
       "category": "Technology",
       "importance_score": 68,
@@ -372,6 +512,28 @@
       ]
     },
     {
+      "topic_headline": "Tesla and SpaceX Call Off Proposed Mega-Merger Over Valuation Disagreements",
+      "category": "Economy",
+      "importance_score": 88,
+      "published_at": "2026-12-07T14:50:45Z",
+      "neutral_summary": "Elon Musk's electric vehicle maker Tesla and aerospace firm SpaceX have terminated discussions regarding a potential merger that would have ranked among the largest in corporate history. Following the breakdown in talks over valuation disagreements, Tesla confirmed it is dissolving the special committee established to oversee the deal.",
+      "coverage_comparison": "TechCrunch zeroes in on the corporate mechanics and financial friction behind the collapse, specifying valuation disagreements and the dissolution of Tesla's special committee. BBC World frames the story around the sheer scale of the abandoned deal, noting it would have been one of the largest mergers ever.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "angle": "Highlights the historic scale of the potential combination between Elon Musk's two flagship companies.",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "TechCrunch",
+          "headline": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "angle": "Focuses on the specific cause of the breakdown and Tesla's structural step to dissolve its special merger committee.",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        }
+      ]
+    },
+    {
       "topic_headline": "Wall Street Launches 23-Hour-a-Day Trading Access in Asia",
       "category": "Economy",
       "importance_score": 75,
@@ -384,6 +546,22 @@
           "headline": "New 23-hour-a-day Wall Street trading kicks off in Asia",
           "angle": "Highlights how extended trading hours integrate US equity markets into Asian working days.",
           "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "The New York Times Agrees to Acquire Film Social Platform Letterboxd for $330 Million",
+      "category": "Economy",
+      "importance_score": 71,
+      "published_at": "2026-12-07T14:35:25Z",
+      "neutral_summary": "The New York Times is acquiring Letterboxd, the social networking platform for film enthusiasts to rate and discuss movies, in a $330 million deal. Following the acquisition, Letterboxd will continue to operate with free access alongside its existing paid subscription tiers.",
+      "coverage_comparison": "TechCrunch reports the acquisition with a focus on the $330 million price tag and reassurances to users that Letterboxd's freemium business model will remain intact.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "The New York Times is acquiring Letterboxd for $330M",
+          "angle": "Emphasizes the acquisition valuation and continuity of Letterboxd's free and paid user tiers.",
+          "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
         }
       ]
     },
