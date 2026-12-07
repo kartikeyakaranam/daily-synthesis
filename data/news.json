@@ -1,511 +1,421 @@
 {
-  "generated_at": "December 06, 2026 • 16:30 UTC",
-  "last_mode": "refresh",
-  "editor_brief": "Fresh midday developments span potential political realignment in Israel, deadly infrastructure and security incidents in China and Europe, and intensifying debates over AI safety oversight. Meanwhile in India, opposition leaders challenged the central government over delimitation rules as Telangana unveiled a major multi-sector job creation plan.",
+  "generated_at": "December 07, 2026 • 08:50 UTC",
+  "last_mode": "daily",
+  "editor_brief": "Global headlines today are dominated by a major political shift in Israel as Gadi Eisenkot announces a coalition to replace Benjamin Netanyahu, alongside escalating military incidents in the Middle East and diplomatic tensions between Pakistan and India. Meanwhile, the technology and financial sectors face scrutiny over AI cryptography risks, Nvidia's ongoing congressional probe, and Wall Street's expansion to 23-hour trading in Asia.",
   "stories": [
     {
-      "topic_headline": "Israel Targets Senior Hamas Commander Nafez Sabih in Gaza Strike",
+      "topic_headline": "Gadi Eisenkot Announces Coalition Government to Replace Netanyahu as Israeli Prime Minister",
       "category": "World",
-      "importance_score": 85,
-      "published_at": "2026-12-06T07:26:23Z",
-      "neutral_summary": "Israel conducted an overnight military strike in Gaza targeting Nafez Sabih, the head of Hamas's military wing. While Israeli forces stated they targeted and killed the commander, a relative of Sabih confirmed his death to Al Jazeera and announced a funeral procession, though independent confirmation of the strike's full impact remains limited.",
-      "coverage_comparison": "BBC World treats Sabih's death as unconfirmed and provides context on his role as the fifth Hamas military chief since the war began, while Al Jazeera reports confirmation of his death from a relative planning his funeral.",
+      "importance_score": 95,
+      "published_at": "2026-12-07T08:36:25Z",
+      "neutral_summary": "Former Israeli military chief and opposition leader Gadi Eisenkot announced he has secured enough support to form an emergency coalition government, notifying President Isaac Herzog that he is ready for a Knesset vote to become Israel's 15th prime minister. The move positions Eisenkot to replace Benjamin Netanyahu while continuing negotiations to broaden his coalition. Far-right figures have already criticized the incoming coalition, while analysts debate its potential impact on Palestinian policy.",
+      "coverage_comparison": "BBC World and NPR World focus straightforwardly on the mechanics of Eisenkot's coalition announcement and the upcoming Knesset approval process. In contrast, Al Jazeera frames the development around its regional and domestic backlash, highlighting far-right politician Itamar Ben-Gvir's accusations and publishing analysis arguing the new government will merely maintain a managed occupation for Palestinians.",
       "sources": [
         {
           "outlet": "BBC World",
-          "headline": "Israel says it targeted Hamas military chief in overnight Gaza strike",
-          "angle": "Takes a cautious stance on the outcome of the strike while noting the high turnover in Hamas's military leadership.",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+          "headline": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+          "angle": "Emphasizes Eisenkot's framing of the coalition as an emergency government formed before broader negotiations.",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
         },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-          "angle": "Reports Israel's claim alongside on-the-ground confirmation from a family member preparing for Sabih's funeral.",
-          "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Gadi Eisenkot Poised to Announce New Israeli Government to Replace Netanyahu",
-      "category": "World",
-      "importance_score": 82,
-      "published_at": "2026-12-06T16:06:46Z",
-      "neutral_summary": "Israeli opposition figure Gadi Eisenkot is preparing to announce the formation of a new government aimed at replacing Prime Minister Benjamin Netanyahu. However, Eisenkot still needs to secure sufficient Knesset support before his coalition can formally take office.",
-      "coverage_comparison": "Only Al Jazeera covered this development in the current feed, framing it through a brief video newsfeed update focused on the parliamentary hurdle Eisenkot still faces in the Knesset.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Jerusalem Daily: Eisenkot poised to announce government",
-          "angle": "Focuses on Eisenkot's effort to oust Netanyahu while noting he still lacks confirmed Knesset backing to govern.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "US Military Executes Fort Hood Gunman Nidal Hasan by Firing Squad",
-      "category": "World",
-      "importance_score": 80,
-      "published_at": "2026-12-06T02:51:02Z",
-      "neutral_summary": "The US military has executed Nidal Hasan by firing squad, 17 years after he killed 13 unarmed personnel at the Fort Hood army base in Texas. It is the first execution carried out by the US military since 1961, following years of legal appeals, and US Defense Secretary Pete Hegseth praised the outcome as justice.",
-      "coverage_comparison": "BBC World emphasizes the historical rarity of the firing squad execution and includes eyewitness accounts from a journalist, whereas Al Jazeera centers its brief report on Defense Secretary Pete Hegseth's remarks.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "US military executes Fort Hood attacker by firing squad",
-          "angle": "Focuses on the historic nature of the first US military execution since 1961 and the lengthy legal battle preceding it.",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "BBC World",
-          "headline": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-          "angle": "Offers firsthand witness perspective on the execution and recalls the 2009 attack at Fort Hood.",
-          "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Hegseth calls Fort Hood execution by firing squad 'justice'",
-          "angle": "Highlights the Pentagon leadership's reaction, quoting Defense Secretary Pete Hegseth's endorsement of the execution.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Highway Tunnel Fire in Southern China Kills 26 People",
-      "category": "World",
-      "importance_score": 79,
-      "published_at": "2026-12-06T09:20:25Z",
-      "neutral_summary": "A fire broke out inside a highway tunnel in southern China after a truck caught fire, killing 26 people, according to Chinese state media. The blaze trapped other vehicles inside the tunnel, including a long-distance bus carrying the victims.",
-      "coverage_comparison": "Both BBC World and NPR World cite Chinese state media for the death toll of 26, but NPR World adds specific detail that the victims were passengers trapped on a long-distance bus in southeastern China, whereas BBC World describes a lorry catching fire in a southern province.",
-      "sources": [
         {
           "outlet": "NPR World",
-          "headline": "Fire breaks out in Chinese traffic tunnel, killing 26",
-          "angle": "Highlights that the 26 fatalities occurred on a long-distance bus trapped after a truck caught fire in southeastern China.",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
+          "headline": "Israel's Gadi Eisenkot announces formation of government",
+          "angle": "Details the procedural step of notifying President Herzog ahead of a Knesset vote.",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
         },
         {
-          "outlet": "BBC World",
-          "headline": "Highway tunnel fire in China kills 26, state media reports",
-          "angle": "Presents a concise account attributing the casualty figure to state media after a lorry caught fire in a southern province.",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+          "outlet": "NPR World",
+          "headline": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+          "angle": "Provides background context on Eisenkot's political rise and what his coalition means for Israeli governance.",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
+          "angle": "Focuses on skeptical analyst assessments regarding the new government's likely policies toward Palestinians.",
+          "url": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
+          "angle": "Highlights sharp domestic right-wing opposition to the composition of Eisenkot's coalition.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss"
         }
       ]
     },
     {
-      "topic_headline": "Militant Attack on Pakistan's Reko Diq Mine Kills Eight and Leaves Dozens Hostage",
+      "topic_headline": "Pakistan Accuses Indian Intelligence of Orchestrating Deadly Balochistan Mine Attack",
       "category": "World",
-      "importance_score": 78,
-      "published_at": "2026-12-06T03:21:21Z",
-      "neutral_summary": "Gunmen attacked a camp at the Reko Diq mining project in Pakistan's Balochistan province, killing eight people—including three foreign nationals—and taking dozens more hostage. Earlier official figures had placed the death toll at five as security forces responded to the ongoing crisis.",
-      "coverage_comparison": "BBC World provides an updated death toll of eight including three foreigners and names the Reko Diq project, while NPR's earlier report cites a provincial official's initial count of five dead and around two dozen hostages.",
+      "importance_score": 86,
+      "published_at": "2026-12-07T07:27:16Z",
+      "neutral_summary": "Militants attacked a mining camp in Balochistan, Pakistan, initially taking roughly two dozen hostages before killing eight people, including foreign nationals from Australia and South Africa. Canadian miner Barrick subsequently suspended operations at its Reko Diq copper and gold project. Pakistan has accused India's intelligence agency of masterminding the attack, an allegation New Delhi has rejected as baseless.",
+      "coverage_comparison": "NPR World tracked the incident from the initial hostage crisis to the suspension of Barrick's mining operations and the nationalities of the victims. BBC World focuses primarily on the diplomatic clash, leading with Pakistan's accusation against India and New Delhi's formal denial.",
       "sources": [
         {
           "outlet": "BBC World",
-          "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
-          "angle": "Updates the casualty count to eight, specifies that three victims were foreign nationals, and identifies the Reko Diq mine.",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+          "headline": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+          "angle": "Centers on the bilateral diplomatic dispute between Pakistan and India following the eight fatalities.",
+          "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+          "angle": "Highlights the operational fallout for Canadian mining firm Barrick and identifies foreign victims.",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack"
         },
         {
           "outlet": "NPR World",
           "headline": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-          "angle": "Relies on early provincial official statements detailing four civilian deaths, one security officer killed, and roughly 24 hostages.",
+          "angle": "Provides early reporting on the initial assault and hostage-taking at the Balochistan camp.",
           "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
         }
       ]
     },
     {
-      "topic_headline": "US Fighter Jet Downed in Strait of Hormuz; Pilot Rescued",
+      "topic_headline": "US Military Confirms F-16 Fighter Jet Near Hormuz Was Downed by Friendly Fire",
       "category": "World",
-      "importance_score": 76,
-      "published_at": "2026-12-05T19:04:15Z",
-      "neutral_summary": "A US fighter jet went down in the Strait of Hormuz, though the pilot was successfully rescued. President Donald Trump stated that the pilot is in great shape and noted that authorities do not yet know the exact cause of the incident.",
-      "coverage_comparison": "Single-outlet report from BBC World focusing on the pilot's safe recovery and President Trump's statement amid uncertainty over what caused the downing.",
+      "importance_score": 82,
+      "published_at": "2026-12-07T06:14:58Z",
+      "neutral_summary": "The US military confirmed that an American F-16 fighter jet downed near the Strait of Hormuz was accidentally targeted by another US aircraft in a friendly fire incident. The pilot successfully ejected and was rescued by a drone boat.",
+      "coverage_comparison": "BBC World includes operational rescue details such as the pilot's ejection and retrieval by a drone boat, whereas Al Jazeera's brief video report frames the story around the US military's admission of the accidental shootdown.",
       "sources": [
         {
           "outlet": "BBC World",
-          "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "angle": "Highlights the successful rescue of the pilot and President Trump's remarks that the cause remains unknown.",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Hezbollah Launches Political Campaign Amid Violent Protests in Lebanon",
-      "category": "World",
-      "importance_score": 75,
-      "published_at": "2026-12-06T02:19:56Z",
-      "neutral_summary": "Hezbollah has announced a political campaign to defend its existence following days of escalating protests by its supporters in Lebanon. Clashes during the demonstrations have turned violent, with a grenade attack injuring Lebanese security forces and bringing the total number of injured personnel to over 80.",
-      "coverage_comparison": "BBC World frames the development around Hezbollah's political strategy and rising domestic tensions, whereas Al Jazeera focuses on the street-level violence and injuries sustained by Lebanese security forces.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Hezbollah says it is launching political campaign to defend its existence",
-          "angle": "Examines the political escalation in Lebanon as Hezbollah pivots to an organized campaign after days of unrest.",
-          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+          "headline": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "angle": "Reports the friendly fire confirmation alongside details of the pilot's rescue by a drone boat.",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
         },
         {
           "outlet": "Al Jazeera",
-          "headline": "Grenade injures Lebanese security forces during Hezbollah protests",
-          "angle": "Centers on the security toll of the demonstrations, reporting a grenade blast and more than 80 injured soldiers and police.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss"
+          "headline": "US admits F-16 shot down by ‘friendly fire’",
+          "angle": "Frames the story around the US military's admission of an accidental shootdown.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss"
         }
       ]
     },
     {
-      "topic_headline": "Le Pen Set to Meet Meloni Ahead of Key French and Italian Elections",
+      "topic_headline": "Israeli Strike Kills Hamas Military Chief in Gaza Amid Disarmament Push",
+      "category": "World",
+      "importance_score": 81,
+      "published_at": "2026-12-06T14:55:35Z",
+      "neutral_summary": "An Israeli strike in Gaza killed Hamas's military chief, according to reports. The strike occurred as the Trump administration's Board of Peace works to advance a framework for Hamas to disarm and for Israeli forces to withdraw from the territory.",
+      "coverage_comparison": "NPR World situates the targeted killing within ongoing diplomatic efforts led by the Trump administration's Board of Peace to broker a ceasefire and withdrawal arrangement.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "Israeli strike kills Hamas military chief in Gaza",
+          "angle": "Connects the military strike to broader diplomatic negotiations over Hamas disarmament and Israeli withdrawal.",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+        }
+      ]
+    },
+    {
+      "topic_headline": "US Military Disables LPG Tanker in Gulf of Oman",
+      "category": "World",
+      "importance_score": 78,
+      "published_at": "2026-12-07T08:07:35Z",
+      "neutral_summary": "The US military attacked and disabled a liquefied petroleum gas (LPG) tanker in the Gulf of Oman, according to US officials.",
+      "coverage_comparison": "Al Jazeera reports the incident concisely via a newsfeed video, noting the US military's statement that it disabled the vessel.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "US military attacks LPG tanker in Gulf of Oman",
+          "angle": "Reports the maritime military strike and the US claim of disabling the tanker.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Iran-Backed Houthis Claim Strike on Skyscraper in Saudi Capital Riyadh",
+      "category": "World",
+      "importance_score": 77,
+      "published_at": "2026-12-06T17:13:38Z",
+      "neutral_summary": "A skyscraper in Riyadh, Saudi Arabia, was struck in an attack claimed by Yemen's Iran-backed Houthi rebels. The strike marks a high-profile escalation in what observers describe as a new front in the broader Iran conflict.",
+      "coverage_comparison": "NPR World frames the strike in Riyadh as a significant regional escalation tied to the wider Iran war.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "angle": "Connects the high-profile Riyadh strike to the broader regional conflict involving Iran.",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Zelensky Warns UK of Escalating Russian Hybrid Attacks and Financial Market Targeting",
+      "category": "World",
+      "importance_score": 74,
+      "published_at": "2026-12-07T07:41:57Z",
+      "neutral_summary": "During a visit to the United Kingdom, Ukrainian President Volodymyr Zelensky warned British officials and the public that Russia will step up hybrid attacks and specifically target financial markets.",
+      "coverage_comparison": "BBC World leads with Zelensky's stark personal framing that Russia hates the UK to underscore the urgency of hybrid security threats.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Zelensky warns UK that Russia 'hates you'",
+          "angle": "Emphasizes Zelensky's direct warning about Russian hostility and threats to UK financial markets.",
+          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Search Resumes for Missing Malaysia Airlines Flight MH370",
       "category": "World",
       "importance_score": 73,
-      "published_at": "2026-12-06T13:56:54Z",
-      "neutral_summary": "French far-right leader Marine Le Pen is scheduled to meet Italian Prime Minister Giorgia Meloni in Rome as both countries prepare for pivotal elections next year. The high-profile meeting has sparked renewed debate over whether Europe's nationalist and far-right parties can form a unified front.",
-      "coverage_comparison": "Al Jazeera uniquely reports on this diplomatic encounter in the current feed, using it to examine broader prospects and divisions within European far-right politics ahead of 2027 voting.",
+      "published_at": "2026-12-07T07:39:15Z",
+      "neutral_summary": "Search operations have resumed for Malaysia Airlines Flight MH370, which vanished in 2014 and triggered one of the largest aviation searches in history. Families of those on board continue to hope the renewed effort will finally provide answers.",
+      "coverage_comparison": "BBC World centers the renewed maritime search on the emotional persistence of victims' families more than a decade after the plane's disappearance.",
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "headline": "Le Pen to meet Meloni: Can Europe’s far right unite?",
-          "angle": "Frames the Rome meeting as a test of ideological and strategic unity among Europe's far-right leaders ahead of major elections.",
-          "url": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss"
+          "outlet": "BBC World",
+          "headline": "Search for missing MH370 plane resumes as families cling to hope for answers",
+          "angle": "Focuses on the human impact and families' enduring hope as search efforts restart.",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "topic_headline": "Crowds Gather at Bondi Beach to Mark One-Year Anniversary of Mass Shooting",
+      "topic_headline": "US Senate Democratic Leader Chuck Schumer Announces He Will Not Seek Re-Election in 2028",
       "category": "World",
       "importance_score": 72,
-      "published_at": "2026-12-06T15:22:04Z",
-      "neutral_summary": "Thousands of people gathered at Sydney's Bondi Beach to commemorate the first anniversary of a deadly mass shooting at a Hanukkah celebration. Mourners honored the victims in public ceremonies held across the coastal site.",
-      "coverage_comparison": "BBC World provides specific context noting the original attack occurred at a Hanukkah celebration and drew thousands to Sydney, while Al Jazeera covers the commemoration through a brief video feed focusing broadly on Australians honoring the victims.",
+      "published_at": "2026-12-06T18:02:44Z",
+      "neutral_summary": "Incoming US Senate Majority Leader Chuck Schumer announced he will not run for re-election in 2028. Schumer, who first won elected office in 1974, stated it is time for him to pass the baton.",
+      "coverage_comparison": "BBC World notes Schumer's five-decade political career and his status as incoming Senate majority leader while reporting his planned 2028 retirement.",
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "headline": "Australians honour Bondi victims one year since mass shooting",
-          "angle": "Offers a concise video-led summary emphasizing national remembrance for the victims one year on.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/australians-honour-bondi-victims-one-year-since-mass-shooting?traffic_source=rss"
-        },
-        {
           "outlet": "BBC World",
-          "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-          "angle": "Specifies the scale of the gathering in Sydney and notes that the original attack targeted a Hanukkah celebration.",
-          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+          "headline": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "angle": "Highlights Schumer's long political tenure since 1974 and his decision to step aside in 2028.",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "topic_headline": "Venezuelan Opposition Leader Edmundo Gonzalez Returns From Exile Amid Attacks on Machado Convoy",
+      "topic_headline": "Gambian President Adama Barrow Wins Third Term in Tight Election",
       "category": "World",
-      "importance_score": 71,
-      "published_at": "2026-12-06T05:48:16Z",
-      "neutral_summary": "Venezuelan opposition figure Edmundo Gonzalez, widely recognized as the winner of the country's last presidential election, has returned from more than two years of exile in Spain. His return coincides with heightened political hostility on the ground, as pro-Maduro supporters attacked an opposition convoy carrying Maria Corina Machado during a pilgrimage event.",
-      "coverage_comparison": "NPR provides biographical and diplomatic context on Gonzalez's return from exile, while Al Jazeera delivers breaking video coverage of violent harassment against Machado's opposition convoy.",
+      "importance_score": 70,
+      "published_at": "2026-12-07T07:09:40Z",
+      "neutral_summary": "Gambian President Adama Barrow secured a third term in office, narrowly defeating his main challenger and former vice president Ousainu Darboe, according to election results.",
+      "coverage_comparison": "BBC World focuses on the narrow electoral margin against Darboe, while Al Jazeera emphasizes that Barrow's third-term victory contradicts his earlier pledge to serve only a short transitional presidency.",
       "sources": [
         {
-          "outlet": "NPR World",
-          "headline": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-          "angle": "Focuses on the significance of Gonzalez's return after two years abroad to avoid arrest.",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+          "outlet": "BBC World",
+          "headline": "Gambian president wins third term in tight election",
+          "angle": "Reports the close electoral race between Barrow and his former vice president Ousainu Darboe.",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
         },
         {
           "outlet": "Al Jazeera",
-          "headline": "Chavistas attack Machado convoy en route to Venezuelan shrine",
-          "angle": "Highlights physical confrontations by pro-Maduro supporters targeting the opposition's Pilgrimage of Hope convoy.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss"
+          "headline": "Gambia’s Barrow wins third term despite broken term-limit pledge",
+          "angle": "Critically notes Barrow's broken promise from nearly a decade ago to limit his presidency to a transitional term.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss"
         }
       ]
     },
     {
-      "topic_headline": "Former Trump Adviser John Bolton Sentenced to Six Months in Jail Over Classified Material",
+      "topic_headline": "Malaysia Conducts Second Round of Migrant Repatriations to Myanmar",
       "category": "World",
-      "importance_score": 70,
-      "published_at": "2026-12-05T03:48:08Z",
-      "neutral_summary": "Former US national security adviser John Bolton has been sentenced to six months in prison for mishandling classified information. The conviction stems from Bolton sharing diary entries containing details of high-level government briefings and meetings with members of his family.",
-      "coverage_comparison": "Single-outlet report from BBC World summarizing the sentencing and the specific nature of the classified diary disclosures.",
+      "importance_score": 65,
+      "published_at": "2026-12-07T06:18:48Z",
+      "neutral_summary": "Malaysia has begun a second round of repatriating Myanmar nationals back to their war-torn country. The deportations come just weeks after the UN's top court found Myanmar guilty of genocide.",
+      "coverage_comparison": "Al Jazeera underscores the human rights tension behind Malaysia's policy by noting the recent UN genocide ruling against Myanmar.",
       "sources": [
         {
-          "outlet": "BBC World",
-          "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-          "angle": "Reports the six-month prison sentence imposed on Bolton for sharing sensitive briefing notes with family.",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Moscow Demands Release of Russian TV Journalist Detained by US ICE",
-      "category": "World",
-      "importance_score": 70,
-      "published_at": "2026-12-04T16:21:45Z",
-      "neutral_summary": "Russia's Foreign Ministry has demanded that the United States immediately release a Russian television journalist currently held in Immigration and Customs Enforcement custody. Officials in Moscow warned that failure to free the journalist would prompt reciprocal measures against US nationals or interests.",
-      "coverage_comparison": "NPR World is the sole outlet covering the diplomatic standoff in this feed, highlighting Moscow's explicit threat of reciprocity if Washington does not release journalist Mikhail Akinchenko.",
-      "sources": [
-        {
-          "outlet": "NPR World",
-          "headline": "Moscow demands the release of a Russian TV journalist in ICE custody",
-          "angle": "Emphasizes the Russian Foreign Ministry's warning of reciprocal retaliation over the detention of journalist Mikhail Akinchenko.",
-          "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Cuba Condemns Airspace Violation After Planes Drop Pro-Democracy Leaflets Over Havana",
-      "category": "World",
-      "importance_score": 68,
-      "published_at": "2026-12-05T15:55:50Z",
-      "neutral_summary": "Two small aircraft dropped leaflets over Havana calling for free elections and free speech in Cuba. Cuban President Miguel Diaz-Canel condemned the incident as a violation of the country's airspace and a counterrevolutionary provocation.",
-      "coverage_comparison": "BBC World leads with Havana's diplomatic condemnation of the airspace violation, whereas NPR emphasizes the pro-democracy content of the leaflets dropped by the two planes.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-          "angle": "Centers on President Diaz-Canel's denunciation of the flight as an airspace breach and provocation.",
-          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
+          "outlet": "Al Jazeera",
+          "headline": "Malaysia sends migrants back to war-torn Myanmar",
+          "angle": "Presents a brief video report on the second wave of repatriations.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss"
         },
         {
-          "outlet": "NPR World",
-          "headline": "Planes drop leaflets over Havana calling for free Cuban elections",
-          "angle": "Highlights the political message of the leaflets demanding free speech and elections alongside the Cuban government's reaction.",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+          "outlet": "Al Jazeera",
+          "headline": "Malaysia sends more Myanmar nationals home in second repatriation round",
+          "angle": "Contextualizes the deportations against the UN court's recent genocide verdict against Myanmar.",
+          "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss"
         }
       ]
     },
     {
-      "topic_headline": "Rahul Gandhi Says Delimitation Law Will Freeze Reserved Parliamentary Seats Until 2051",
+      "topic_headline": "Indian State Assemblies Ratify Constitutional Amendment and Delimitation Bills Amid Political Debate",
       "category": "India",
       "importance_score": 76,
-      "published_at": "2026-12-06T16:19:06Z",
-      "neutral_summary": "Congress leader Rahul Gandhi criticized the central government's new delimitation law, alleging it will lock Scheduled Caste and Scheduled Tribe seat allocations to 2011 census figures until 2051. He argued the legislation was expedited ahead of the 2027 census to prevent an increase in reserved representation.",
-      "coverage_comparison": "The Hindu is the sole outlet in the feed reporting this story, centering its coverage on Gandhi's direct quotes accusing Prime Minister Narendra Modi and Home Minister Amit Shah of rushing the legislation.",
+      "published_at": "2026-12-07T08:41:48Z",
+      "neutral_summary": "The Madhya Pradesh Assembly ratified the Constitution (132nd Amendment) Bill, 2026, intended to take effect for the 2029 general election, while the Assam Assembly ratified the Delimitation Bills. Supporters in Assam praised the women's quota provisions, whereas critics in opinion pieces argued the measures prioritize delimitation over women's representation.",
+      "coverage_comparison": "The Hindu pairs straight legislative reporting from Madhya Pradesh and Assam with a sharply critical op-ed questioning the political motives behind the delimitation and women's quota bills.",
       "sources": [
         {
           "outlet": "The Hindu",
-          "headline": "Delimitation law will freeze share of reserved seats, says Rahul Gandhi",
-          "angle": "Centers on Gandhi's political critique that the law was rushed before 2027 census data to cap SC and ST seat shares.",
-          "url": "https://www.thehindu.com/news/national/delimitation-law-will-freeze-share-of-reserved-seats-says-rahul-gandhi/article71784333.ece"
+          "headline": "Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026",
+          "angle": "Reports the ratification of the constitutional amendment ahead of the 2029 general election.",
+          "url": "https://www.thehindu.com/news/national/madhya-pradesh/madhya-pradesh-assembly-ratifies-constitution-132nd-amendment-bill-2026/article71786334.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "headline": "Assam Assembly ratifies Delimitation Bills",
+          "angle": "Covers Assam Finance Minister Ajanta Neog's defense of the bills as a milestone for women's empowerment.",
+          "url": "https://www.thehindu.com/news/national/assam/assam-assembly-ratifies-delimitation-bills/article71786207.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "headline": "Never about women; only delimitation",
+          "angle": "Offers an opinion critique alleging the ruling party uses corporate money and delimitation for electoral majorities.",
+          "url": "https://www.thehindu.com/opinion/op-ed/never-about-women-only-delimitation/article71784691.ece"
         }
       ]
     },
     {
-      "topic_headline": "Indian Opposition Criticizes Shortened 10-Day Winter Session of Parliament",
+      "topic_headline": "Nipah Virus Alert Issued in Telangana Following Contaminated Palm Toddy Cases",
+      "category": "India",
+      "importance_score": 75,
+      "published_at": "2026-12-07T07:06:04Z",
+      "neutral_summary": "Health authorities in Telangana, southern India, have issued a Nipah virus alert after new infections were detected. Officials linked the emerging cases to the consumption of contaminated palm toddy.",
+      "coverage_comparison": "Al Jazeera highlights the public health warning in southern India and specifies the suspected transmission source of contaminated palm toddy.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Nipah virus alert issued in southern India amid new infections",
+          "angle": "Focuses on the regional health alert in Telangana and its link to palm toddy consumption.",
+          "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Indian Supreme Court Allows Bilkis Bano to Intervene in Convicts' Appeals",
       "category": "India",
       "importance_score": 70,
-      "published_at": "2026-12-06T07:22:39Z",
-      "neutral_summary": "Opposition parties in India have criticized the central government's decision to schedule a brief Winter Session of Parliament from December 21 to 30, accusing it of rendering the legislature increasingly irrelevant. Parliamentary Affairs Minister Kiren Rijiju defended the schedule, citing considerations around the Christmas holiday.",
-      "coverage_comparison": "Single-outlet report from The Hindu detailing the partisan clash over parliamentary scheduling and legislative oversight.",
+      "published_at": "2026-12-07T07:48:47Z",
+      "neutral_summary": "The Supreme Court of India ruled that Bilkis Bano must be impleaded to contest appeals filed by two gang-rape convicts, affirming that a victim has the right to be heard. Bano had petitioned the court after the two convicts, who were granted bail, failed to include her in their appeal or provide her with case records.",
+      "coverage_comparison": "The Hindu emphasizes the Supreme Court's affirmation of victims' procedural rights in criminal appeals.",
       "sources": [
         {
           "outlet": "The Hindu",
-          "headline": "Opposition slams short Winter Session, says Parliament being made increasingly 'irrelevant'",
-          "angle": "Contrasts opposition accusations of democratic erosion with the government's explanation citing Christmas holidays.",
-          "url": "https://www.thehindu.com/news/national/opposition-slams-short-winter-session-says-parliament-being-made-increasingly-irrelevant/article71780301.ece"
+          "headline": "Supreme Court allows Bilkis Bano to be impleaded to contest convicts’ appeal, says victim has to be heard",
+          "angle": "Focuses on the court's principle that victims must be heard and given access to appeal records.",
+          "url": "https://www.thehindu.com/news/national/supreme-court-allows-bilkis-bano-to-intervene-in-appeals-by-two-gangrape-convicts/article71785983.ece"
         }
       ]
     },
     {
-      "topic_headline": "Maharashtra Opposition Rifts Surface as Fadnavis Visits Sharad Pawar",
-      "category": "India",
-      "importance_score": 65,
-      "published_at": "2026-12-06T07:15:45Z",
-      "neutral_summary": "Political tensions within Maharashtra's opposition Maha Vikas Aghadi (MVA) alliance came into focus after NCP (SP) leader Rohit Pawar affirmed his commitment to the opposition despite his party not being invited to a joint press conference. The friction follows NCP (SP) breaking ranks to support a delimitation bill in Parliament and Chief Minister Devendra Fadnavis visiting Sharad Pawar at a Mumbai hospital.",
-      "coverage_comparison": "Both reports from The Hindu track different facets of the same political realignment—one covering the hospital visit amid parliamentary crossover, and the other detailing Rohit Pawar's public defense of his opposition credentials.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "headline": "NCP (SP) not invited for press meet, but count me in Opposition: Rohit Pawar to MVA allies",
-          "angle": "Focuses on Rohit Pawar's effort to reassure MVA allies despite his party's exclusion from an opposition briefing.",
-          "url": "https://www.thehindu.com/news/national/maharashtra/ncp-sp-not-invited-for-press-meet-but-count-me-in-opposition-rohit-pawar-to-mva-allies/article71783264.ece"
-        },
-        {
-          "outlet": "The Hindu",
-          "headline": "Devendra Fadnavis visits Sharad Pawar at Mumbai hospital",
-          "angle": "Frames Fadnavis's hospital visit against the backdrop of NCP (SP) backing the government on the delimitation bill.",
-          "url": "https://www.thehindu.com/news/cities/mumbai/devendra-fadnavis-visits-sharad-pawar-at-mumbai-hospital/article71783233.ece"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Escaped Tiger Spotted Inside Chennai's Vandalur Zoo Rescue Premises After Search",
-      "category": "India",
-      "importance_score": 60,
-      "published_at": "2026-12-06T07:09:23Z",
-      "neutral_summary": "A tiger that escaped from a rescue centre at Vandalur Zoo on the outskirts of Chennai prompted a massive search operation, public alerts in nearby villages, and tightened security. Tamil Nadu's Forest Minister later confirmed the animal was spotted within the zoo's rehabilitation centre premises.",
-      "coverage_comparison": "Sequential reporting from The Hindu, moving from the initial public safety alerts to confirmation that the tiger remained inside the rehabilitation facility.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "headline": "Escaped tiger spotted within Vandalur zoo's rehabilitation centre premises: Forest Minister",
-          "angle": "Updates the search operation with the Forest Minister's confirmation that the tiger is contained within the zoo grounds.",
-          "url": "https://www.thehindu.com/news/cities/chennai/escaped-tiger-spotted-within-vandalur-zoos-rehabilitation-centre-premises-forest-minister/article71783099.ece"
-        },
-        {
-          "outlet": "The Hindu",
-          "headline": "Tiger escapes from rescue centre on Chennai suburbs; massive search launched",
-          "angle": "Details the initial escape, village alerts, and restricted access around Vandalur Zoo.",
-          "url": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Nvidia Faces Escalating Congressional Probe and Internal Governance Scrutiny Over Chip Smuggling",
+      "topic_headline": "OpenAI and Anthropic Address Cryptography Vulnerabilities as Altman Speaks on AI Singularity",
       "category": "Technology",
-      "importance_score": 88,
-      "published_at": "2026-12-05T16:45:11Z",
-      "neutral_summary": "Nvidia CEO Jensen Huang's closed-door congressional testimony regarding alleged chip smuggling to China has drawn sharp criticism from lawmakers after he repeatedly stated he could not recall or did not know key details. Senators are now calling for subpoenas of Nvidia's board and questioning Commerce Secretary Howard Lutnick's handling of prior warnings, while Nvidia's delayed SEC filing cited governance concerns at the top of the company.",
-      "coverage_comparison": "NPR focuses on the political fallout in Washington and Senator Chris Van Hollen's accusations against Commerce Secretary Howard Lutnick, whereas TechCrunch highlights Huang's evasive testimony statistics and Nvidia's own SEC filing criticizing its leadership.",
+      "importance_score": 84,
+      "published_at": "2026-12-07T04:47:15Z",
+      "neutral_summary": "OpenAI and Anthropic issued a joint statement downplaying immediate risks after their research uncovered weaknesses in certain cryptography standards, which reportedly raised concerns among federal security agencies. Following the disclosure, OpenAI CEO Sam Altman stated that humanity is on the eve of the singularity.",
+      "coverage_comparison": "TechCrunch focuses on the technical and national security reassurance from both AI labs, noting federal alarm over the findings. Al Jazeera frames the development around Altman's philosophical and futuristic remarks about the singularity, treating the cryptography disclosure as context.",
       "sources": [
         {
-          "outlet": "NPR World",
-          "headline": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
-          "angle": "Frames the scandal around Trump administration accountability, highlighting claims that the Commerce Secretary ignored smuggling warnings.",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
-        },
-        {
-          "outlet": "NPR World",
-          "headline": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
-          "angle": "Emphasizes bipartisan congressional dissatisfaction with Huang's testimony and the push to subpoena Nvidia's board.",
-          "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
+          "outlet": "Al Jazeera",
+          "headline": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
+          "angle": "Emphasizes Altman's dramatic statement on AI's trajectory in the wake of the cryptography disclosures.",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity?traffic_source=rss"
         },
         {
           "outlet": "TechCrunch",
-          "headline": "Jensen Huang does not recall",
-          "angle": "Spotlights the exact frequency of Huang's non-answers during his closed-door testimony to underscore lawmakers' frustration.",
-          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
-        },
-        {
-          "outlet": "TechCrunch",
-          "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "angle": "Focuses on corporate governance, noting Nvidia blamed its delayed quarterly report on issues with the tone at the top.",
-          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-        },
-        {
-          "outlet": "TechCrunch",
-          "headline": "Jensen Huang's testimony has made Nvidia's mess a lot bigger",
-          "angle": "Analyzes how Huang's appearance on Capitol Hill backfired and deepened the company's regulatory crisis.",
-          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "OpenAI and Anthropic Downplay Immediate Risk of New Cryptography Vulnerabilities",
-      "category": "Technology",
-      "importance_score": 74,
-      "published_at": "2026-12-05T20:22:40Z",
-      "neutral_summary": "Leading AI labs OpenAI and Anthropic issued a joint statement asserting that newly discovered cryptography vulnerabilities do not pose an immediate threat. The coordinated response follows recent research findings that reportedly triggered concern among federal security agencies.",
-      "coverage_comparison": "Single-outlet report from TechCrunch detailing the rare joint reassurance from rival AI firms aimed at calming federal security alarms.",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
-          "angle": "Highlights the unusual joint statement from OpenAI and Anthropic pushing back against federal security concerns.",
+          "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "angle": "Focuses on the joint statement by both AI companies to calm federal security concerns over encryption weaknesses.",
           "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
         }
       ]
     },
     {
-      "topic_headline": "OpenAI Accused of Restricting Independent Safety Evaluators",
+      "topic_headline": "Nvidia Faces Congressional Scrutiny, SEC Filing Criticism, and Legal Defense From Attorney General",
       "category": "Technology",
-      "importance_score": 74,
-      "published_at": "2026-12-04T21:02:42Z",
-      "neutral_summary": "An executive at Apollo Research has raised concerns that OpenAI is placing restrictions on independent evaluators participating in its in-lab safety pilot. The complaints suggest growing friction between frontier AI developers and third-party researchers tasked with auditing model risks.",
-      "coverage_comparison": "TechCrunch is the only outlet in this cycle covering the dispute, framing it as an early setback for OpenAI's transparency pilot with external safety researchers.",
+      "importance_score": 80,
+      "published_at": "2026-12-06T21:03:40Z",
+      "neutral_summary": "Nvidia is facing mounting scrutiny after CEO Jensen Huang repeatedly testified \"I do not recall\" and \"I don't know\" during a closed-door congressional hearing, which was subsequently lampooned by Saturday Night Live. In an SEC filing explaining a delayed quarterly report, Nvidia faulted its own leadership's \"tone at the top,\" though US Attorney General Todd Blanche publicly defended the company, stating he does not believe Nvidia committed any crimes.",
+      "coverage_comparison": "TechCrunch covers multiple angles of the Nvidia saga, contrasting the bipartisan congressional pressure and corporate governance admissions in SEC filings with Attorney General Todd Blanche's Sunday news show defense and late-night comedy satire.",
       "sources": [
         {
           "outlet": "TechCrunch",
-          "headline": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-          "angle": "Frames the complaint from Apollo Research as evidence of operational friction inside OpenAI's independent evaluation pilot.",
-          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+          "headline": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "angle": "Highlights the pop-culture and political satire surrounding Huang's congressional appearance.",
+          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+        },
+        {
+          "outlet": "TechCrunch",
+          "headline": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+          "angle": "Reports the US Attorney General's public defense of Nvidia across Sunday morning news programs.",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+        },
+        {
+          "outlet": "TechCrunch",
+          "headline": "Jensen Huang does not recall",
+          "angle": "Details the frequency of Huang's non-committal responses during closed-door congressional testimony.",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        },
+        {
+          "outlet": "TechCrunch",
+          "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "angle": "Examines Nvidia's regulatory filing admitting leadership tone issues amid a delayed quarterly report.",
+          "url": "https://techcrunch.com/2026/12/05/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
         }
       ]
     },
     {
-      "topic_headline": "YouTube Cuts Off Fully AI-Generated Music Tracks From Subscription Payouts",
+      "topic_headline": "AI Text Detectors Face Scrutiny Over Accuracy and Racial Bias",
       "category": "Technology",
       "importance_score": 68,
-      "published_at": "2026-12-05T18:51:03Z",
-      "neutral_summary": "YouTube has announced it will stop sharing subscription payout revenue with music tracks that are entirely generated by artificial intelligence. However, the platform stopped short of banning or fully demonetizing all AI-generated music content.",
-      "coverage_comparison": "Single-outlet report from TechCrunch noting the nuanced policy line YouTube is drawing between restricting subscription payouts and permitting AI tracks on the platform.",
+      "published_at": "2026-12-06T16:32:36Z",
+      "neutral_summary": "The reliability of AI-writing detection tools is facing renewed criticism following a high-profile case in which a Zimbabwean literary award winner was falsely accused of using AI before being cleared. Separately, Pangram CEO Max Spero acknowledged that users should not treat his startup's AI detector as infallible.",
+      "coverage_comparison": "NPR World explores the human and cultural fallout of flawed AI detectors, raising questions about racial bias in literary awards, while TechCrunch covers the industry perspective through Pangram CEO's admission of his tool's limitations.",
       "sources": [
         {
+          "outlet": "NPR World",
+          "headline": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+          "angle": "Examines racial bias and the real-world harm of false AI-writing accusations against a Zimbabwean author.",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
+        },
+        {
           "outlet": "TechCrunch",
-          "headline": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts",
-          "angle": "Explains that YouTube is curbing subscription revenue for fully AI music without removing the content entirely.",
-          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+          "headline": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "angle": "Reports on an AI detection startup chief publicly cautioning against overreliance on detection software.",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
         }
       ]
     },
     {
-      "topic_headline": "TSMC Commits Additional $100 Billion to Arizona Chip Manufacturing Plant",
+      "topic_headline": "Wall Street Launches 23-Hour-a-Day Trading Access in Asia",
       "category": "Economy",
-      "importance_score": 82,
-      "published_at": "2026-12-04T22:07:35Z",
-      "neutral_summary": "Semiconductor giant TSMC has announced an additional $100 billion investment in its new chip fabrication facility in Arizona. The expansion reflects surging global demand for advanced semiconductors driven by artificial intelligence and high-performance computing.",
-      "coverage_comparison": "Single-outlet report from TechCrunch framing the massive capital injection as a direct response to relentless industry demand for AI chips.",
+      "importance_score": 75,
+      "published_at": "2026-12-07T04:25:00Z",
+      "neutral_summary": "A new 23-hour-a-day Wall Street trading schedule has launched in Asia, enabling investors in major Asian financial hubs to trade US equities during their local daytime working hours.",
+      "coverage_comparison": "BBC World frames the market expansion around the practical convenience it brings to Asian retail and institutional investors trading US shares.",
       "sources": [
         {
-          "outlet": "TechCrunch",
-          "headline": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-          "angle": "Highlights the scale of the $100 billion commitment as evidence of insatiable market demand for semiconductors.",
-          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+          "outlet": "BBC World",
+          "headline": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+          "angle": "Highlights how extended trading hours integrate US equity markets into Asian working days.",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "topic_headline": "OpenAI Annualized Revenue Reportedly Stalls Near $50 Billion",
+      "topic_headline": "OpenAI Annualized Revenue Reportedly Reaches $50 Billion Amid Billing Issues",
       "category": "Economy",
-      "importance_score": 72,
+      "importance_score": 71,
       "published_at": "2026-12-05T00:14:47Z",
-      "neutral_summary": "OpenAI's annualized revenue is reportedly hovering around $50 billion after experiencing stagnant growth during the quarter. The company attributed part of the slowdown to a billing issue affecting two of its new frontier models, though its advertising revenue stream is reportedly showing signs of improvement.",
-      "coverage_comparison": "Single-outlet report from TechCrunch balancing the plateauing quarterly revenue against technical billing explanations and emerging ad growth.",
+      "neutral_summary": "OpenAI's annualized revenue is reportedly hovering around $50 billion, though quarterly revenue growth appeared stagnant. The company attributed part of the plateau to billing issues affecting its two new frontier models while noting potential improvements in advertising revenue.",
+      "coverage_comparison": "TechCrunch examines the financial nuances behind OpenAI's $50 billion run rate, balancing stagnant quarterly growth against technical billing glitches and emerging ad revenue.",
       "sources": [
         {
           "outlet": "TechCrunch",
-          "headline": "OpenAI's annualized revenue reportedly hovers at $50B",
-          "angle": "Examines the financial plateau at $50 billion while noting internal billing glitches and improving ad revenue.",
+          "headline": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "angle": "Analyzes the factors behind OpenAI's stagnant quarterly revenue despite its $50B annualized pace.",
           "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
         }
       ]
     },
     {
-      "topic_headline": "India Clarifies Tax Treaty Rules for Global Startup Investors After Tiger Global Dispute",
+      "topic_headline": "Invest Telangana Global Summit Launches 13 New Industrial Policies",
       "category": "Economy",
-      "importance_score": 72,
-      "published_at": "2026-12-04T20:51:06Z",
-      "neutral_summary": "Following months of industry lobbying and a setback involving Tiger Global, India has issued clearer guidelines on how overseas investors can claim tax treaty benefits. The move is intended to restore predictability for foreign venture capital and global startup backers operating in the Indian market.",
-      "coverage_comparison": "Single-outlet report from TechCrunch examining the policy shift through the lens of international venture capital and India's startup ecosystem.",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "headline": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-          "angle": "Frames the regulatory clarification as a direct response to investor lobbying following the Tiger Global tax dispute.",
-          "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Telangana Cabinet Approves 13 Sectoral Policies Targeting 1.1 Million Jobs",
-      "category": "Economy",
-      "importance_score": 68,
-      "published_at": "2026-12-06T16:05:42Z",
-      "neutral_summary": "The Telangana Cabinet has approved 13 sectoral policies aimed at generating 1.1 million jobs across the state. Alongside the industrial push, officials introduced a dedicated skill development policy to align youth training with industry demand.",
-      "coverage_comparison": "The Hindu is the only outlet reporting the announcement, presenting it from a state-level economic policy perspective with emphasis on official employment targets and workforce skilling.",
+      "importance_score": 67,
+      "published_at": "2026-12-07T08:41:46Z",
+      "neutral_summary": "Telangana Chief Minister Revanth Reddy is unveiling 13 new policies at the Invest Telangana Global Summit in Hyderabad, with Union Defence Minister Rajnath Singh attending to inaugurate the Experience Telangana exhibition.",
+      "coverage_comparison": "The Hindu provides live coverage highlighting state-center collaboration between Chief Minister Revanth Reddy and Union Defence Minister Rajnath Singh at the investment summit.",
       "sources": [
         {
           "outlet": "The Hindu",
-          "headline": "Telangana Cabinet approves 13 sectoral policies, targets 11 lakh jobs",
-          "angle": "Highlights the state government's job creation target and the accompanying skill development initiative.",
-          "url": "https://www.thehindu.com/news/national/telangana/telangana-cabinet-approves-13-sectoral-policies-targets-11-lakh-jobs/article71784534.ece"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Congress Urges Indian Government to Provide Affordable Working Capital to Small Businesses",
-      "category": "Economy",
-      "importance_score": 58,
-      "published_at": "2026-12-06T07:47:03Z",
-      "neutral_summary": "Congress leader Kumari Selja called on India's central government to ensure affordable working capital for small businesses struggling with high borrowing costs. She also urged authorities to improve the supply of essential commodities to ease economic pressure on smaller enterprises.",
-      "coverage_comparison": "Single-outlet report from The Hindu capturing opposition demands for targeted credit relief for small businesses.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "headline": "Centre must provide affordable working capital to small businesses: Congress",
-          "angle": "Highlights Congress's criticism of high borrowing costs and its call for government support for small enterprises.",
-          "url": "https://www.thehindu.com/news/national/centre-must-provide-affordable-working-capital-to-small-businesses-congress/article71783322.ece"
+          "headline": "Invest Telangana Global Summit in Hyderabad LIVE: CM Revanth Reddy will unveil 13 new policies",
+          "angle": "Tracks policy announcements and high-profile state and federal participation at the Hyderabad summit.",
+          "url": "https://www.thehindu.com/news/national/telangana/invest-telangana-global-summit-hyderabad-live-updates-december-7-2026/article71785729.ece"
         }
       ]
     }
