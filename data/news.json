@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 08, 2026 • 19:40 UTC",
+  "generated_at": "December 09, 2026 • 22:40 UTC",
   "last_mode": "refresh",
-  "editor_brief": "Afternoon developments center on the US Justice Department charging executives over the illegal diversion of Nvidia AI chips to China, alongside Alexandria Ocasio-Cortez launching a 2028 US Senate bid. Globally, Germany's far-right AfD formally assumed state leadership for the first time since World War II, while Syrians marked two years since the fall of the Assad regime amid ongoing economic and minority concerns.",
+  "editor_brief": "Global markets and diplomacy are dominated by the U.S. Federal Reserve's decision to raise interest rates amid White House pressure, alongside escalating friction between Washington and Kyiv as a U.S. government shutdown looms. Meanwhile, major regulatory and corporate developments span from TikTok's fine under Australia's youth social media ban and food safety crackdowns in India to a $500 million AI search funding round.",
   "stories": [
     {
       "topic_headline": "Gadi Eisenkot Announces Coalition Government to Replace Netanyahu as Israeli Prime Minister",
@@ -72,6 +72,34 @@
       ]
     },
     {
+      "topic_headline": "US Secretary of State Rubio Criticizes Zelenskyy Amid Ukraine Aid Tensions",
+      "category": "World",
+      "importance_score": 88,
+      "published_at": "2026-12-09T19:33:19Z",
+      "neutral_summary": "U.S. Secretary of State Marco Rubio called Ukrainian President Volodymyr Zelenskyy 'ungrateful' after Zelenskyy questioned the Trump administration's commitment to a Ukrainian victory over Russia. Rubio also defended President Trump's threats regarding troop deployments and Ukraine aid as the U.S. approaches a potential government shutdown.",
+      "coverage_comparison": "BBC World centers on the direct exchange between Zelenskyy's interview remarks and Rubio's rebuke, while Al Jazeera provides broader context by linking Rubio's demand for gratitude to his defense of Trump's troop and aid threats ahead of the shutdown deadline.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+          "angle": "Frames the story around Zelenskyy's interview accusing the Trump administration of not wanting Ukraine to win.",
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
+          "angle": "Presents a video newsfeed focusing on Rubio's sharp characterization of Zelenskyy's criticism.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
+          "angle": "Connects the diplomatic spat to the looming U.S. government shutdown and defense posture threats.",
+          "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Pakistan Accuses Indian Intelligence of Orchestrating Deadly Balochistan Mine Attack",
       "category": "World",
       "importance_score": 86,
@@ -96,6 +124,22 @@
           "headline": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
           "angle": "Provides early reporting on the initial assault and hostage-taking at the Balochistan camp.",
           "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+        }
+      ]
+    },
+    {
+      "topic_headline": "US House Passes Stopgap Funding Bill Ahead of Friday Shutdown Deadline",
+      "category": "World",
+      "importance_score": 84,
+      "published_at": "2026-12-09T20:02:41Z",
+      "neutral_summary": "The U.S. House of Representatives has passed a stopgap funding measure to avert a federal government shutdown ahead of Friday's deadline. The bill, which omits restrictions on funding for the Iran conflict, faces an uncertain path in the Senate.",
+      "coverage_comparison": "Single-source coverage from Al Jazeera underscores the legislative uncertainty in the Senate and highlights the absence of limits on Iran war funding in the House-passed bill.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "US House passes stopgap funding bill as government shutdown looms",
+          "angle": "Emphasizes the looming Friday deadline, Senate uncertainty, and the lack of limits on Iran war funding.",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss"
         }
       ]
     },
@@ -198,6 +242,22 @@
       ]
     },
     {
+      "topic_headline": "Iran Enters Public Shutdown Over Flu Outbreak and Gas Shortages",
+      "category": "World",
+      "importance_score": 80,
+      "published_at": "2026-12-09T12:49:43Z",
+      "neutral_summary": "Iranian authorities have implemented a public shutdown due to a severe flu outbreak combined with widespread natural gas shortages. Officials have warned citizens that winter conditions will be exacerbated by damage to gas infrastructure from U.S. strikes.",
+      "coverage_comparison": "Single-source reporting from BBC World pairs the public health crisis of a seasonal flu surge with energy supply disruptions attributed by Iranian leaders to U.S. military attacks.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Iran in public shutdown over flu outbreak and gas shortages",
+          "angle": "Links the domestic public shutdown to both a flu outbreak and infrastructure damage from U.S. strikes.",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Syria Marks Two Years Since Fall of Assad Regime Amid Economic Hardship and Minority Concerns",
       "category": "World",
       "importance_score": 78,
@@ -270,6 +330,22 @@
           "headline": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
           "angle": "Connects the high-profile Riyadh strike to the broader regional conflict involving Iran.",
           "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+        }
+      ]
+    },
+    {
+      "topic_headline": "House Intelligence Panel Accuses CIA of Interfering With 'Havana Syndrome' Findings",
+      "category": "World",
+      "importance_score": 76,
+      "published_at": "2026-12-09T06:49:16Z",
+      "neutral_summary": "The U.S. House Intelligence Committee reported that intelligence officials interfered with medical investigations into 'Havana syndrome.' According to the panel, officials dismissed expert findings on brain injuries and mocked personnel suffering from the unexplained ailment.",
+      "coverage_comparison": "Single-source reporting from NPR World focuses on the committee's sharp critique of internal CIA conduct and the treatment of affected U.S. personnel.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "House panel says CIA interfered with findings about 'Havana syndrome'",
+          "angle": "Emphasizes allegations that intelligence officials suppressed medical conclusions and disparaged victims.",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome"
         }
       ]
     },
@@ -414,6 +490,28 @@
       ]
     },
     {
+      "topic_headline": "Princess Diana's 'Revenge Dress' Sets Auction Record in New York",
+      "category": "World",
+      "importance_score": 65,
+      "published_at": "2026-12-09T22:18:06Z",
+      "neutral_summary": "The black silk evening dress famously worn by the late Princess Diana in 1994 has sold for a record sum at a New York auction. The garment drew international attention at the time after then-Prince Charles publicly admitted to infidelity.",
+      "coverage_comparison": "Both outlets note the record-breaking sale, though BBC World reports a hammer price of $5.8 million while Al Jazeera cites a total of nearly $7.2 million inclusive of auction fees.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
+          "angle": "Reports the total sale price including auction house fees as a world record.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+          "angle": "Focuses on the $5.8 million sale figure and the historical context of the dress.",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Malaysia Conducts Second Round of Migrant Repatriations to Myanmar",
       "category": "World",
       "importance_score": 65,
@@ -492,6 +590,22 @@
           "headline": "Nipah virus alert issued in southern India amid new infections",
           "angle": "Focuses on the regional health alert in Telangana and its link to palm toddy consumption.",
           "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Maharashtra FDA Suspends Licences of 18 Food Establishments Including Zepto and BigBasket",
+      "category": "India",
+      "importance_score": 72,
+      "published_at": "2026-12-09T22:04:55Z",
+      "neutral_summary": "The Maharashtra Food and Drug Administration has suspended the operating licences of 18 food establishments, including quick-commerce platforms Zepto and BigBasket. Authorities have also urged residents to report suspected food adulteration or safety violations through official state helplines and portals.",
+      "coverage_comparison": "Single-source reporting from The Hindu highlights the enforcement action against major delivery platforms alongside public guidance for reporting food safety violations.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Maharashtra FDA suspends licences of 18 food establishments including Zepto, BigBasket",
+          "angle": "Details the licence suspensions and provides official channels for citizen complaints on food safety.",
+          "url": "https://www.thehindu.com/news/cities/mumbai/maharashtra-fda-suspends-licences-of-18-food-establishments-including-zepto-bigbasket/article71796082.ece"
         }
       ]
     },
@@ -650,6 +764,38 @@
       ]
     },
     {
+      "topic_headline": "TikTok Becomes First Company Fined Under Australia's Under-16 Social Media Ban",
+      "category": "Technology",
+      "importance_score": 78,
+      "published_at": "2026-12-09T11:01:36Z",
+      "neutral_summary": "Australian regulators have fined TikTok 184,000 pounds for violating the country's restrictions barring users under the age of 16 from social media platforms. TikTok is the first technology company to face financial penalties under the legislation.",
+      "coverage_comparison": "Single-source coverage from BBC World frames the penalty as a landmark enforcement milestone for Australia's strict age-restriction law.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "TikTok first company to be fined under Australia's social media ban",
+          "angle": "Focuses on the precedent-setting nature of the fine against TikTok under Australia's under-16 ban.",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Nvidia Cuts CEO Jensen Huang's Base Salary to $1",
+      "category": "Technology",
+      "importance_score": 74,
+      "published_at": "2026-12-09T21:48:56Z",
+      "neutral_summary": "Nvidia disclosed in a regulatory filing after market close that it has reduced Chief Executive Officer Jensen Huang's salary to $1 through the end of the current fiscal year. The change was detailed in an 8-K notice submitted to the U.S. Securities and Exchange Commission.",
+      "coverage_comparison": "Single-source reporting from TechCrunch presents the compensation adjustment straightforwardly based on the company's post-close 8-K filing.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+          "angle": "Reports the factual details of the executive compensation change from Nvidia's regulatory filing.",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+        }
+      ]
+    },
+    {
       "topic_headline": "The New York Times Sues SpaceXAI Over Alleged Copyright Infringement in Grok Training",
       "category": "Technology",
       "importance_score": 74,
@@ -682,6 +828,22 @@
       ]
     },
     {
+      "topic_headline": "AI Search Startup Exa Raises $500 Million at $7 Billion Valuation",
+      "category": "Technology",
+      "importance_score": 68,
+      "published_at": "2026-12-09T19:11:23Z",
+      "neutral_summary": "Exa, a search engine built for artificial intelligence agents, has raised $500 million in new funding at a $7 billion valuation, tripling its valuation in seven months. Having raised $750 million over that period, the startup stated its broadened mission is to organize all of the world's information.",
+      "coverage_comparison": "Single-source reporting from TechCrunch emphasizes the rapid pace of Exa's valuation growth and compares its newly stated mission to Google's early corporate ethos.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+          "angle": "Highlights investor enthusiasm for AI agent infrastructure and Exa's ambitious long-term mission.",
+          "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+        }
+      ]
+    },
+    {
       "topic_headline": "AI Text Detectors Face Scrutiny Over Accuracy and Racial Bias",
       "category": "Technology",
       "importance_score": 68,
@@ -700,6 +862,28 @@
           "headline": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
           "angle": "Reports on an AI detection startup chief publicly cautioning against overreliance on detection software.",
           "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Federal Reserve Raises US Interest Rates Despite White House Opposition",
+      "category": "Economy",
+      "importance_score": 92,
+      "published_at": "2026-12-09T21:02:37Z",
+      "neutral_summary": "The U.S. Federal Reserve voted to raise interest rates at its final policy meeting of the year, signaling that additional increases are likely in 2027. The move comes despite public criticism from President Donald Trump, who has argued that lower rates are needed to help manage government debt.",
+      "coverage_comparison": "BBC World emphasizes the central bank's forward guidance pointing to further rate hikes in 2027 and quotes Trump calling higher rates unfair, whereas Al Jazeera frames the decision more broadly around growing rhetorical pressure from the White House to cut rates.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "angle": "Highlights the likelihood of continued rate increases in 2027 and Trump's argument regarding national debt.",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "US Federal Reserve raises interest rates in final meeting of the year",
+          "angle": "Focuses on the year-end policy decision occurring against a backdrop of White House pressure for rate cuts.",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss"
         }
       ]
     },
