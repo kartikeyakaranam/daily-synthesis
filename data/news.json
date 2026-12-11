@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 09, 2026 • 22:40 UTC",
+  "generated_at": "December 11, 2026 • 00:28 UTC",
   "last_mode": "refresh",
-  "editor_brief": "Global markets and diplomacy are dominated by the U.S. Federal Reserve's decision to raise interest rates amid White House pressure, alongside escalating friction between Washington and Kyiv as a U.S. government shutdown looms. Meanwhile, major regulatory and corporate developments span from TikTok's fine under Australia's youth social media ban and food safety crackdowns in India to a $500 million AI search funding round.",
+  "editor_brief": "Fresh midday developments highlight escalating geopolitical posturing, from Vladimir Putin's defiant year-end address on Ukraine to Canada's quiet creation of its first foreign spy agency and an unannounced Moscow visit by the FBI director. Meanwhile, major cybersecurity, economic, and diplomatic shifts emerged as Singapore's Changi Airport suffered a massive passenger data breach, Brazil issued panda bonds in China, and India elevated bilateral ties with the Czech Republic.",
   "stories": [
     {
       "topic_headline": "Gadi Eisenkot Announces Coalition Government to Replace Netanyahu as Israeli Prime Minister",
@@ -68,6 +68,28 @@
           "headline": "Germany’s far-right AfD takes power in a state, a first since WWII",
           "angle": "Underscores the historical significance of a far-right party assuming state power for the first time since the fall of Nazi Germany.",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Putin Vows Victory in Ukraine During Year-End News Conference",
+      "category": "World",
+      "importance_score": 88,
+      "published_at": "2026-12-10T13:44:50Z",
+      "neutral_summary": "Russian President Vladimir Putin used his annual year-end marathon address to assert that Russia's conquest of eastern Ukraine is inevitable and that Moscow will continue fighting until victory. He also touted Russia's battlefield nuclear arsenal relative to NATO, even as domestic audiences questioned when the war would end.",
+      "coverage_comparison": "BBC World emphasizes domestic fatigue among Russians asking when the conflict will conclude, whereas NPR World highlights Putin's nuclear boasting against NATO and notes the mounting strain on the Russian economy.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+          "angle": "Focuses on Putin's pledge to continue the war alongside public curiosity in Russia about when hostilities will cease.",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+          "angle": "Frames the address around Putin's claims of battlefield nuclear superiority over NATO and contrasts them with economic pressures at home.",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
         }
       ]
     },
@@ -242,6 +264,22 @@
       ]
     },
     {
+      "topic_headline": "Canada Quietly Builds First Dedicated Foreign Intelligence Service",
+      "category": "World",
+      "importance_score": 80,
+      "published_at": "2026-12-10T18:01:01Z",
+      "neutral_summary": "Canadian Prime Minister Carney disclosed that Canada has been quietly developing its first-ever dedicated foreign spy agency. Previously, Canada was the only G7 nation without an independent external intelligence service comparable to the CIA or MI6, relying instead on allied intelligence sharing.",
+      "coverage_comparison": "Covered exclusively by BBC World in this batch, which underscores the historic shift in Canada's national security posture within the G7.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Canada has been quietly building its first ever foreign spy service, Carney says",
+          "angle": "Highlights the significance of Canada shedding its status as the sole G7 member without a dedicated foreign intelligence agency.",
+          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Iran Enters Public Shutdown Over Flu Outbreak and Gas Shortages",
       "category": "World",
       "importance_score": 80,
@@ -334,6 +372,22 @@
       ]
     },
     {
+      "topic_headline": "US Confirms FBI Director Kash Patel Made Unannounced Visit to Russia",
+      "category": "World",
+      "importance_score": 76,
+      "published_at": "2026-12-10T11:20:41Z",
+      "neutral_summary": "U.S. Attorney General Todd Blanche confirmed that FBI Director Kash Patel recently conducted an unannounced trip to Russia. The confirmation followed public speculation triggered by the sighting of a U.S. government aircraft in Moscow.",
+      "coverage_comparison": "Covered by BBC World, which focuses on the official confirmation after aviation tracking and plane sightings fueled rumors about the undisclosed trip.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+          "angle": "Emphasizes the secrecy surrounding the trip and how the sighting of a U.S. plane in Moscow forced official confirmation.",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "House Intelligence Panel Accuses CIA of Interfering With 'Havana Syndrome' Findings",
       "category": "World",
       "importance_score": 76,
@@ -378,6 +432,22 @@
           "headline": "UN increases 2027 aid appeal citing Ebola and El Nino",
           "angle": "Frames the expanded 41-country appeal around the dual pressures of infectious disease and climate events.",
           "url": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Navi Pillay Defends Gaza Genocide Report While Accepting Nobel Peace Prize",
+      "category": "World",
+      "importance_score": 75,
+      "published_at": "2026-12-10T22:04:32Z",
+      "neutral_summary": "During the Nobel Peace Prize ceremony in Oslo, Navi Pillay publicly defended a UN report characterizing Israeli actions in Gaza as genocide. The report had previously drawn sharp criticism from both the United States and Israel.",
+      "coverage_comparison": "Reported by Al Jazeera, which frames Pillay's Nobel acceptance speech around her defense of the contested UN findings.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+          "angle": "Centers on Pillay's use of the Nobel platform in Oslo to stand by the UN report despite U.S. and Israeli objections.",
+          "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss"
         }
       ]
     },
@@ -530,6 +600,22 @@
           "headline": "Malaysia sends more Myanmar nationals home in second repatriation round",
           "angle": "Contextualizes the deportations against the UN court's recent genocide verdict against Myanmar.",
           "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "India and Czech Republic Elevate Ties to Strategic Partnership",
+      "category": "India",
+      "importance_score": 78,
+      "published_at": "2026-12-11T00:01:10Z",
+      "neutral_summary": "India and the Czech Republic have upgraded their bilateral relationship to a strategic partnership and set a five-year target to triple bilateral trade. Both nations signed seven agreements spanning nuclear energy, defence, health, sports, and mobility, while establishing new working groups on mining and education.",
+      "coverage_comparison": "Reported solely by The Hindu, which details the breadth of the seven sectoral agreements and the concrete trade expansion target.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "India, Czech Republic elevate ties to strategic partnership, set five-year goal to triple bilateral trade",
+          "angle": "Focuses on the institutional upgrade in diplomatic relations and the specific defence, nuclear, and trade frameworks agreed upon.",
+          "url": "https://www.thehindu.com/news/national/india-czech-republic-elevate-ties-to-strategic-partnership-set-five-year-goal-to-triple-bilateral-trade/article71802506.ece"
         }
       ]
     },
@@ -780,6 +866,22 @@
       ]
     },
     {
+      "topic_headline": "Data of 1.7 Million Passengers Compromised in Singapore Changi Airport Hack",
+      "category": "Technology",
+      "importance_score": 74,
+      "published_at": "2026-12-10T11:25:53Z",
+      "neutral_summary": "Singapore's Changi Airport suffered a major cyberattack resulting in the theft of personal data belonging to 1.7 million passengers. Airport authorities have issued warnings urging affected travelers to stay vigilant against potential scam calls and phishing emails.",
+      "coverage_comparison": "Covered by BBC World, which highlights the scale of the breach and the immediate consumer scam risks facing travelers.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+          "angle": "Focuses on the volume of compromised passenger records and the airport's advisory against follow-on fraud.",
+          "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Nvidia Cuts CEO Jensen Huang's Base Salary to $1",
       "category": "Technology",
       "importance_score": 74,
@@ -808,6 +910,22 @@
           "headline": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
           "angle": "Places the new lawsuit in the context of the publisher's ongoing legal campaign against OpenAI, Microsoft, and Perplexity.",
           "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Veteran Google Engineer Resigns Over AI Weapons and Development Pace",
+      "category": "Technology",
+      "importance_score": 72,
+      "published_at": "2026-12-10T21:14:59Z",
+      "neutral_summary": "After 14 years at Google, engineer Jeff Klingner publicly resigned, citing the company's shift away from its previous stance against building AI weapons. He also criticized what he described as Google's reckless pace of artificial intelligence development.",
+      "coverage_comparison": "Reported by TechCrunch, which frames the departure as an internal ethical protest against Google's evolving AI military policies and deployment speed.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "Google engineer resigns over ‘reckless pace of AI development’",
+          "angle": "Details the 14-year veteran's public critique of Google's AI weapons reversal and safety culture.",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
         }
       ]
     },
@@ -954,6 +1072,38 @@
           "headline": "OpenAI’s annualized revenue reportedly hovers at $50B",
           "angle": "Analyzes the factors behind OpenAI's stagnant quarterly revenue despite its $50B annualized pace.",
           "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Brazil Issues First Latin American Panda Bonds in China",
+      "category": "Economy",
+      "importance_score": 70,
+      "published_at": "2026-12-10T23:07:06Z",
+      "neutral_summary": "Brazil has become the first Latin American country to issue yuan-denominated panda bonds in China, deepening financial and economic ties between the two nations. The move adds to ongoing discussions about whether alternative sovereign financing mechanisms can reduce reliance on the U.S. dollar.",
+      "coverage_comparison": "Covered by Al Jazeera, which examines the geopolitical and currency implications of Brazil's debt issuance for U.S. dollar dominance.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
+          "angle": "Explores Brazil's milestone bond issuance through the lens of Sino-Latin American economic alignment and de-dollarization.",
+          "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Rocket Money to Pay $27.5 Million to Settle FTC Subscription Claims",
+      "category": "Economy",
+      "importance_score": 68,
+      "published_at": "2026-12-10T21:58:08Z",
+      "neutral_summary": "Personal finance app Rocket Money has agreed to pay $27.5 million to resolve Federal Trade Commission allegations regarding deceptive cancellation practices. Regulators alleged that despite marketing itself as a tool to cancel unwanted subscriptions, the platform forced users through up to 15 screens to cancel its own service.",
+      "coverage_comparison": "Reported by TechCrunch, which underscores the irony of a subscription-cancellation app facing regulatory penalties over dark-pattern cancellation hurdles.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
+          "angle": "Highlights the contradiction between Rocket Money's consumer-friendly branding and the complex cancellation flow cited by the FTC.",
+          "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
         }
       ]
     },
