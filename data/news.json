@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 12, 2026 • 00:42 UTC",
+  "generated_at": "December 12, 2026 • 23:16 UTC",
   "last_mode": "refresh",
-  "editor_brief": "Major global developments center on a targeted shooting at a Milwaukee mosque, deadly Russian strikes in Ukraine occurring alongside tentative support for Trump-backed holiday ceasefires, and Indian Prime Minister Narendra Modi's divisive visit to Canada. Meanwhile, Netflix secured a multibillion-dollar World Cup broadcasting deal as tech firms navigate AI nationalization debates and major data breaches.",
+  "editor_brief": "A catastrophic explosives factory blast near Belgrade that killed 11 and injured over 1,700 dominates global headlines alongside major political shifts in Europe, including the resignation of Belgium's prime minister and Carles Puigdemont's return to Spain. Meanwhile, the United States averted a government shutdown with a last-minute stopgap bill, and India and Canada finalized a landmark trade pact.",
   "stories": [
     {
       "topic_headline": "Gadi Eisenkot Announces Coalition Government to Replace Netanyahu as Israeli Prime Minister",
@@ -40,6 +40,46 @@
           "headline": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
           "angle": "Highlights sharp domestic right-wing opposition to the composition of Eisenkot's coalition.",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Blast at Serbian Explosives Factory Kills 11 and Injures Over 1,700",
+      "category": "World",
+      "importance_score": 92,
+      "published_at": "2026-12-12T21:38:38Z",
+      "neutral_summary": "A series of powerful detonations at an explosives factory in Baric near Belgrade killed at least 11 people, injured more than 1,700, and damaged surrounding homes. Serbian authorities declared three days of national mourning as residents mobilized to donate blood and emergency supplies.",
+      "coverage_comparison": "BBC World provides the broadest coverage across multiple reports focusing on seismological data, survivor accounts, and the national mourning period, while NPR World delivers a concise factual summary of casualties and evacuations, and Al Jazeera highlights grassroots relief efforts in Belgrade.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "angle": "Focuses on the scale of the detonations recorded by Serbia's Seismological Survey and the overall casualty toll.",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "angle": "Emphasizes eyewitness testimonies from Baric and the government's declaration of three days of national mourning.",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "angle": "Presents video footage and immediate reactions from local officials at the scene.",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+          "angle": "Offers a straightforward wire-style report on the casualties, property damage, and evacuations near Serbia's capital.",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Belgrade rallies to help victims of deadly factory explosions",
+          "angle": "Centers on community solidarity, blood donations, and emergency supply drives organized by Belgrade residents.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss"
         }
       ]
     },
@@ -216,6 +256,34 @@
       ]
     },
     {
+      "topic_headline": "Former Catalan President Carles Puigdemont Returns to Spain After Nine Years in Exile",
+      "category": "World",
+      "importance_score": 84,
+      "published_at": "2026-12-12T21:24:37Z",
+      "neutral_summary": "Former Catalan regional president Carles Puigdemont returned to Spain after nine years in self-imposed exile in Belgium following the 2017 independence referendum. Upon his arrival, he greeted supporters and renewed his call for Catalan independence.",
+      "coverage_comparison": "BBC World foregrounds Puigdemont's renewed political push for independence, NPR World frames the return around his nine-year legal status as a fugitive from Spanish justice, and Al Jazeera captures the celebratory atmosphere among welcoming crowds.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Ex-Catalan president renews independence call after returning to Spain from exile",
+          "angle": "Highlights Puigdemont's immediate political messaging and the historical context of the 2017 referendum.",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+          "angle": "Focuses on Puigdemont's long-standing fugitive status after Spain declared the 2017 referendum unconstitutional.",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
+          "angle": "Features Puigdemont's defiant rhetoric and footage of hundreds of supporters welcoming him back to Spain.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "US House Passes Stopgap Funding Bill Ahead of Friday Shutdown Deadline",
       "category": "World",
       "importance_score": 84,
@@ -266,6 +334,28 @@
           "headline": "White House uses $300m in settlement funds for Trump's DC projects",
           "angle": "Balances expert skepticism with the administration's justification from Vice President JD Vance.",
           "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Trump Signs Stopgap Spending Bill After Senate Passage, Averting US Government Shutdown",
+      "category": "World",
+      "importance_score": 82,
+      "published_at": "2026-12-12T19:21:06Z",
+      "neutral_summary": "The US Senate passed a stopgap funding measure and President Donald Trump signed it into law on Saturday, narrowly averting a federal government shutdown. The legislation extends government funding for three months.",
+      "coverage_comparison": "BBC World emphasizes the Senate vote and Trump's public assurance that no shutdown would occur, while Al Jazeera notes the temporary nature of the three-month stopgap measure signed at the last minute.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Senate passes funding bill to avert US government shutdown",
+          "angle": "Focuses on the Senate's approval and President Trump's confirmation that federal operations will remain funded.",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Trump signs spending bill, averting last-minute government shutdown",
+          "angle": "Points out that the bill is a short-term stopgap measure providing only three months of funding.",
+          "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss"
         }
       ]
     },
@@ -362,6 +452,22 @@
       ]
     },
     {
+      "topic_headline": "Belgian Prime Minister Bart De Wever Resigns Over Budget Deadlock",
+      "category": "World",
+      "importance_score": 78,
+      "published_at": "2026-12-12T19:03:04Z",
+      "neutral_summary": "Belgian Prime Minister Bart De Wever resigned after months of unsuccessful negotiations over the country's national budget. His departure leaves Belgium facing renewed political uncertainty as coalition talks stall.",
+      "coverage_comparison": "BBC World is the sole outlet in this cycle reporting the resignation, framing it strictly around the prolonged failure to reach a fiscal agreement.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Belgium's prime minister resigns after failed budget negotiations",
+          "angle": "Attributes De Wever's resignation directly to months of deadlocked budget talks.",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Syria Marks Two Years Since Fall of Assad Regime Amid Economic Hardship and Minority Concerns",
       "category": "World",
       "importance_score": 78,
@@ -434,6 +540,22 @@
           "headline": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
           "angle": "Connects the high-profile Riyadh strike to the broader regional conflict involving Iran.",
           "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Russia Warns Foreign Diplomats in Kyiv as Missile and Drone Strikes Escalate",
+      "category": "World",
+      "importance_score": 76,
+      "published_at": "2026-12-12T22:35:46Z",
+      "neutral_summary": "Russia warned that foreign diplomats remaining in Kyiv do so at their own peril as Moscow intensifies missile and jet-powered drone strikes on the Ukrainian capital. Recent attacks on central Kyiv have damaged embassies and heightened daily risks for residents and diplomatic staff.",
+      "coverage_comparison": "NPR World exclusively highlights the diplomatic dimension of the escalating strikes, focusing on embassy damage and Moscow's explicit warning to foreign missions.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+          "angle": "Examines how intensifying Russian strikes on central Kyiv are directly affecting foreign embassies and diplomatic personnel.",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril"
         }
       ]
     },
@@ -688,6 +810,28 @@
           "headline": "Outside Modi rally in Canada, Sikh protesters demand accountability",
           "angle": "Centers on Sikh activist demonstrations and criticism that Ottawa is prioritizing trade ties over safety and accountability.",
           "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "India and Canada Conclude Negotiations on Comprehensive Trade Pact",
+      "category": "India",
+      "importance_score": 80,
+      "published_at": "2026-12-12T23:14:06Z",
+      "neutral_summary": "Following high-stakes talks between Indian Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney in Canada, both nations announced the conclusion of negotiations for a major trade pact. The agreement is expected to be formally signed next year during Carney's scheduled visit to India.",
+      "coverage_comparison": "The Hindu covers the breakthrough across both a dedicated news report and a live tour blog, pairing the diplomatic achievement with Modi's outreach to the Indian diaspora in Ottawa.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "India, Canada seal mega trade pact following Modi Carney talks",
+          "angle": "Details the conclusion of trade negotiations and the timeline for formal signing next year in India.",
+          "url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "headline": "PM Modi four-nation tour LIVE: Modi, Carney witness declaration on India-Canada trade pact",
+          "angle": "Integrates the trade declaration with Prime Minister Modi's wider four-nation tour and diaspora engagement in Canada.",
+          "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece"
         }
       ]
     },
@@ -986,6 +1130,22 @@
       ]
     },
     {
+      "topic_headline": "Data Breach at Ryanair and Jet2 Exposes Information of 575,000 Passengers",
+      "category": "Technology",
+      "importance_score": 74,
+      "published_at": "2026-12-12T11:14:55Z",
+      "neutral_summary": "European airlines Ryanair and Jet2 disclosed a data breach affecting a combined 575,000 passengers. Ryanair reported roughly 500,000 customers were impacted, while Jet2 stated that limited personal data for 75,000 of its passengers was compromised.",
+      "coverage_comparison": "BBC World provides a concise breakdown of the breach figures reported by each carrier without broader industry speculation.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "angle": "Breaks down the specific passenger counts and scope of personal data compromised at both airlines.",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Data of 1.7 Million Passengers Compromised in Singapore Changi Airport Hack",
       "category": "Technology",
       "importance_score": 74,
@@ -1030,6 +1190,22 @@
           "headline": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
           "angle": "Places the new lawsuit in the context of the publisher's ongoing legal campaign against OpenAI, Microsoft, and Perplexity.",
           "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Former OpenAI and Anthropic Safety Insiders Lobby Lawmakers for Frontier AI Regulation",
+      "category": "Technology",
+      "importance_score": 72,
+      "published_at": "2026-12-12T18:00:00Z",
+      "neutral_summary": "Former safety employees from OpenAI and Anthropic are urging lawmakers to pass legislation that would slow frontier AI development. The insiders argue that intense commercial competition inside leading AI labs has undermined internal safety safeguards.",
+      "coverage_comparison": "TechCrunch frames the story around the clash between corporate competitive pressures and safety governance, spotlighting former insiders turning to legislative intervention.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "angle": "Focuses on whistleblowers' claims that market competition is eroding AI safety standards inside top labs.",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
         }
       ]
     },
@@ -1240,6 +1416,22 @@
           "headline": "OpenAI’s annualized revenue reportedly hovers at $50B",
           "angle": "Analyzes the factors behind OpenAI's stagnant quarterly revenue despite its $50B annualized pace.",
           "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Poverty Rises in Argentina Despite Falling Inflation Under President Milei",
+      "category": "Economy",
+      "importance_score": 70,
+      "published_at": "2026-12-12T20:51:05Z",
+      "neutral_summary": "Argentina is experiencing a renewed rise in poverty even as inflation rates decline under President Javier Milei's economic policies. The worsening poverty figures arrive with less than a year remaining before the country's next elections.",
+      "coverage_comparison": "Al Jazeera pairs macroeconomic data on falling inflation with on-the-ground hardship, framing the trend as a growing political vulnerability ahead of upcoming elections.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
+          "angle": "Contrasts President Milei's progress on inflation with rising poverty and its potential electoral impact.",
+          "url": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss"
         }
       ]
     },
