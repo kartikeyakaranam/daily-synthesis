@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 11, 2026 • 00:28 UTC",
+  "generated_at": "December 12, 2026 • 00:42 UTC",
   "last_mode": "refresh",
-  "editor_brief": "Fresh midday developments highlight escalating geopolitical posturing, from Vladimir Putin's defiant year-end address on Ukraine to Canada's quiet creation of its first foreign spy agency and an unannounced Moscow visit by the FBI director. Meanwhile, major cybersecurity, economic, and diplomatic shifts emerged as Singapore's Changi Airport suffered a massive passenger data breach, Brazil issued panda bonds in China, and India elevated bilateral ties with the Czech Republic.",
+  "editor_brief": "Major global developments center on a targeted shooting at a Milwaukee mosque, deadly Russian strikes in Ukraine occurring alongside tentative support for Trump-backed holiday ceasefires, and Indian Prime Minister Narendra Modi's divisive visit to Canada. Meanwhile, Netflix secured a multibillion-dollar World Cup broadcasting deal as tech firms navigate AI nationalization debates and major data breaches.",
   "stories": [
     {
       "topic_headline": "Gadi Eisenkot Announces Coalition Government to Replace Netanyahu as Israeli Prime Minister",
@@ -40,6 +40,50 @@
           "headline": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
           "angle": "Highlights sharp domestic right-wing opposition to the composition of Eisenkot's coalition.",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Targeted Shooting at Milwaukee Mosque Leaves One Dead, Suspect Fatally Shot",
+      "category": "World",
+      "importance_score": 92,
+      "published_at": "2026-12-12T00:12:08Z",
+      "neutral_summary": "A 19-year-old gunman wearing body armor with a swastika killed one person at the Islamic Dawah Center in Milwaukee, Wisconsin, before being fatally shot by an armed individual. Police have characterized the incident as a targeted attack on the Muslim community.",
+      "coverage_comparison": "Both BBC World and Al Jazeera highlight police statements calling the shooting a targeted attack on Muslims, though BBC World provides specific details on the suspect's age and swastika-marked body armor, while Al Jazeera emphasizes on-the-ground video footage and immediate aftermath inside the mosque.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+          "angle": "Focuses on police confirmation of a targeted hate crime and shares video feeds from the immediate aftermath inside the Islamic center.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "angle": "Highlights key suspect details including his age, swastika body armor, and the fact that he was fatally shot by an armed individual.",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Russia and Ukraine Signal Support for Trump-Backed Holiday Ceasefire Proposals",
+      "category": "World",
+      "importance_score": 90,
+      "published_at": "2026-12-11T22:08:16Z",
+      "neutral_summary": "Russian President Vladimir Putin and Ukrainian President Volodymyr Zelenskyy have both signaled support for temporary ceasefires over the New Year and Orthodox Christmas holidays following separate phone calls with US President Donald Trump. Discussions also included a planned prisoner swap.",
+      "coverage_comparison": "BBC World notes the separate calls with Trump regarding both the ceasefire proposals and a planned prisoner swap, while Al Jazeera frames the announcement around Trump's statement confirming temporary holiday pauses.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "angle": "Details the separate diplomatic calls between Trump and both leaders alongside discussions of a planned prisoner exchange.",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+          "angle": "Highlights Trump's announcement of temporary ceasefires for the New Year and Orthodox Christmas periods.",
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
         }
       ]
     },
@@ -118,6 +162,28 @@
           "headline": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
           "angle": "Connects the diplomatic spat to the looming U.S. government shutdown and defense posture threats.",
           "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Deadly Russian Strikes on Buses Kill Dozens in Ukraine",
+      "category": "World",
+      "importance_score": 87,
+      "published_at": "2026-12-11T22:21:56Z",
+      "neutral_summary": "Russian strikes on municipal buses in Ukraine killed at least 20 people in Zaporizhzhia, with overall attacks across the country leaving 29 dead. Ukrainian President Volodymyr Zelenskyy condemned the strikes, which followed the deaths of three senior Ukrainian military figures in a Kyiv car explosion.",
+      "coverage_comparison": "BBC World reports a broader toll of 29 killed including 25 in bus strikes and links the day's events to a car explosion in Kyiv, whereas Al Jazeera focuses specifically on the 20 fatalities from the municipal bus strike in Zaporizhzhia.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+          "angle": "Reports a higher overall casualty figure of 29 and connects the strikes to a separate car explosion in Kyiv that killed three senior military figures.",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+          "angle": "Focuses specifically on video newsfeed coverage of the Zaporizhzhia municipal bus strike and its 20 reported fatalities.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
         }
       ]
     },
@@ -604,6 +670,28 @@
       ]
     },
     {
+      "topic_headline": "Indian Prime Minister Modi Arrives in Canada Amid Bilateral Talks and Sikh Protests",
+      "category": "India",
+      "importance_score": 88,
+      "published_at": "2026-12-12T00:30:06Z",
+      "neutral_summary": "Indian Prime Minister Narendra Modi arrived in Canada to strengthen bilateral strategic partnerships and cooperation across multiple sectors. The visit has drawn mixed reactions, with supporters welcoming renewed ties while Sikh activists protest outside rallies demanding accountability over the 2023 killing of a Sikh leader.",
+      "coverage_comparison": "The Hindu frames the trip around official diplomatic statements and bilateral partnership goals, whereas Al Jazeera focuses heavily on diaspora divisions, Sikh protesters' grievances, and claims that Canada is prioritizing trade over community safety.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "PM Modi arrives in Canada to further strengthen bilateral partnership across multiple areas",
+          "angle": "Emphasizes official Ministry of External Affairs statements about advancing the India-Canada Strategic Partnership.",
+          "url": "https://www.thehindu.com/news/national/pm-mod-in-canada-bilateral-partnership-across-multiple-areas/article71805930.ece"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+          "angle": "Centers on Sikh activist demonstrations and criticism that Ottawa is prioritizing trade ties over safety and accountability.",
+          "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "India and Czech Republic Elevate Ties to Strategic Partnership",
       "category": "India",
       "importance_score": 78,
@@ -676,6 +764,22 @@
           "headline": "Nipah virus alert issued in southern India amid new infections",
           "angle": "Focuses on the regional health alert in Telangana and its link to palm toddy consumption.",
           "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "India-Bangladesh Water-Sharing Treaty Nears Expiration Without Renewal Deal",
+      "category": "India",
+      "importance_score": 74,
+      "published_at": "2026-12-11T00:42:04Z",
+      "neutral_summary": "A longstanding water-sharing treaty between India and Bangladesh is set to expire this week with no renewal agreement finalized. Bangladeshi officials have accused India of stalling negotiations over the pact.",
+      "coverage_comparison": "BBC World frames the looming expiration around Bangladesh's accusation that India is delaying talks, highlighting bilateral friction over shared water resources.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "India-Bangladesh water treaty set to expire with no deal in sight",
+          "angle": "Focuses on the impending deadline and Dhaka's allegations that New Delhi has stalled renewal negotiations.",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -866,6 +970,22 @@
       ]
     },
     {
+      "topic_headline": "Six-Country Immigration Flaw Exposes Passports of Royals and Former Prime Ministers",
+      "category": "Technology",
+      "importance_score": 76,
+      "published_at": "2026-12-11T20:56:01Z",
+      "neutral_summary": "A security researcher uncovered vulnerabilities in the immigration systems of six countries, gaining access to millions of passports and visas. The exposed records reportedly include travel documents belonging to Prince Harry, Meghan Markle, and several former prime ministers.",
+      "coverage_comparison": "BBC World leads with the high-profile individuals affected by the breach while noting the underlying systemic flaws across six national immigration databases.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "angle": "Emphasizes the exposure of royal and political figures' passport details within a broader six-country cybersecurity flaw.",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Data of 1.7 Million Passengers Compromised in Singapore Changi Airport Hack",
       "category": "Technology",
       "importance_score": 74,
@@ -914,6 +1034,22 @@
       ]
     },
     {
+      "topic_headline": "US Officials Weigh 'Soft Nationalization' of AI Amid Security Clearance Hurdles",
+      "category": "Technology",
+      "importance_score": 72,
+      "published_at": "2026-12-11T16:05:06Z",
+      "neutral_summary": "US officials are exploring a soft nationalization of frontier artificial intelligence development, but the effort faces practical obstacles in obtaining security clearances for top researchers. Foreign citizenship, past drug use, and unconventional lifestyles among Silicon Valley talent could complicate vetting.",
+      "coverage_comparison": "TechCrunch examines the cultural and regulatory clash between national security clearance standards and the demographics of leading AI researchers.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+          "angle": "Highlights how Silicon Valley researcher backgrounds clash with federal security clearance requirements in any push toward AI nationalization.",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+        }
+      ]
+    },
+    {
       "topic_headline": "Veteran Google Engineer Resigns Over AI Weapons and Development Pace",
       "category": "Technology",
       "importance_score": 72,
@@ -942,6 +1078,22 @@
           "headline": "World on borrowed time with AI safety, Microsoft warns",
           "angle": "Emphasizes Microsoft's warning against delaying AI regulation until a catastrophic event forces action.",
           "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Anthropic Co-Founder Tom Brown Pledges Company Shares to Young American Children",
+      "category": "Technology",
+      "importance_score": 68,
+      "published_at": "2026-12-11T18:35:40Z",
+      "neutral_summary": "Anthropic co-founder Tom Brown announced an initiative to give every American child born between 2022 and 2026 a share of the AI company. The move aims to distribute equity from the artificial intelligence boom to a younger generation.",
+      "coverage_comparison": "TechCrunch presents the pledge as an unusual philanthropic effort by an AI founder to share startup equity broadly with young children.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+          "angle": "Frames the equity giveaway as a novel attempt to let young Americans participate financially in the AI boom.",
+          "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
         }
       ]
     },
@@ -1024,6 +1176,22 @@
           "headline": "Tesla, SpaceX call off merger over disagreements on valuation",
           "angle": "Focuses on the specific cause of the breakdown and Tesla's structural step to dissolve its special merger committee.",
           "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Netflix Secures US Men's World Cup Broadcast Rights in $3.5B-$4B Deal",
+      "category": "Economy",
+      "importance_score": 78,
+      "published_at": "2026-12-11T20:36:31Z",
+      "neutral_summary": "Streaming giant Netflix has won the US broadcasting rights for the men's FIFA World Cup, displacing longtime rights holder Fox. Sources cited by US media indicate Netflix is paying FIFA between $3.5 billion and $4 billion for the package.",
+      "coverage_comparison": "Al Jazeera provides the sole report in this cycle, framing the deal as a major financial and competitive shift in sports broadcasting at Fox's expense.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
+          "angle": "Highlights the estimated $3.5B-$4B price tag and the loss of rights for incumbent broadcaster Fox.",
+          "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss"
         }
       ]
     },
