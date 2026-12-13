@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 13, 2026 • 13:48 UTC",
-  "last_mode": "daily",
-  "editor_brief": "Global coverage today is dominated by the deadly munitions factory explosions near Belgrade that killed 13 people and injured over 1,700, alongside major diplomatic shifts including a landmark India-Canada free trade agreement and political turmoil in Israel, Belgium, and Spain. Meanwhile, the technology sector faces growing scrutiny over AI safety and revenue slowdowns, while U.S. immigration enforcement and shifting global energy demand reshape international policy debates.",
+  "generated_at": "December 13, 2026 • 23:00 UTC",
+  "last_mode": "refresh",
+  "editor_brief": "Midday developments center on shifting diplomatic alliances as world leaders gather in Miami for the G20 summit alongside fresh domestic headlines in India, Japan, and the United States. Meanwhile, technology and business coverage highlights growing user demands for AI safety, efforts to curb illicit chip smuggling, and SpiceJet's urgent push to stabilize its finances.",
   "stories": [
     {
       "topic_headline": "Deadly Explosions at Weapons Factory Near Belgrade Kill 13 and Injure Over 1,700",
@@ -40,6 +40,34 @@
           "headline": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
           "angle": "Centers on human-interest testimonies from shaken local communities and widespread destruction kilometers from the site.",
           "url": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "PM Modi Arrives in Miami for G20 Summit Amid Shifting Bilateral Diplomacy",
+      "category": "World",
+      "importance_score": 84,
+      "published_at": "2026-12-13T22:29:02Z",
+      "neutral_summary": "Indian Prime Minister Narendra Modi has arrived in Miami for the two-day 21st G20 summit, where a potential bilateral meeting with U.S. President Donald Trump is anticipated. Separately, Brazilian President Luiz Inacio Lula da Silva has scheduled talks with Chinese President Xi Jinping as well as a trilateral meeting with Canadian and Mexican leaders, with no one-on-one meeting set with Trump.",
+      "coverage_comparison": "The Hindu focuses on Prime Minister Modi's arrival and the prospect of a bilateral meeting with Trump, whereas Al Jazeera emphasizes President Lula's parallel diplomatic engagements with China, Canada, and Mexico.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "PM Modi four-nation tour LIVE: PM Modi lands in Miami for G20 summit",
+          "angle": "Provides live updates tracking Modi's arrival in Miami and his broader four-nation diplomatic itinerary.",
+          "url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "headline": "PM Modi arrives in Miami for G20 meeting, Trump tete-a-tete also on cards",
+          "angle": "Highlights the possibility of a side meeting between Modi and Trump during the two-day summit.",
+          "url": "https://www.thehindu.com/news/international/pm-modi-arrives-in-miami-for-g20-meeting-trump-tete-a-tete-also-on-cards/article71811807.ece"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
+          "angle": "Examines Brazil's diplomatic strategy of prioritizing talks with China, Canada, and Mexico over a bilateral meeting with the U.S. host.",
+          "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss"
         }
       ]
     },
@@ -206,6 +234,54 @@
       ]
     },
     {
+      "topic_headline": "New Japanese Law Bars Princess Aiko From Becoming Empress, Sparking Protests",
+      "category": "World",
+      "importance_score": 72,
+      "published_at": "2026-12-13T09:07:25Z",
+      "neutral_summary": "Japan has enacted a new law that prevents Princess Aiko, the only daughter of Emperor Naruhito and Empress Masako, from ascending to the throne as empress. The legislation has prompted public protests from supporters who had hoped to see her inherit the imperial role.",
+      "coverage_comparison": "Only NPR World covers this development in the current feed, framing the story around the public disappointment and protests from admirers of Princess Aiko.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "New law bans Japanese princess from becoming empress, prompting protests",
+          "angle": "Highlights the contrast between Princess Aiko's popularity and the new legal barrier to female imperial succession.",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Rallies Held Across Over 80 U.S. Cities Honoring Slain Chef Liang Jie Cai",
+      "category": "World",
+      "importance_score": 66,
+      "published_at": "2026-12-13T19:22:18Z",
+      "neutral_summary": "More than 100 rallies took place across at least 84 U.S. cities on Saturday to honor slain chef Liang Jie Cai, known as Jacky. Demonstrators called for accountability in his killing and stronger public safety measures, while his family issued a call for unity.",
+      "coverage_comparison": "Only BBC World reports on the nationwide demonstrations, centering its coverage on the family's message of unity alongside protesters' demands for justice.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+          "angle": "Emphasizes the geographic reach of the over 100 rallies and the family's plea for unity and accountability.",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Indonesia Military Helicopter Crash Kills Six Soldiers During Training Exercise",
+      "category": "World",
+      "importance_score": 64,
+      "published_at": "2026-12-13T22:00:35Z",
+      "neutral_summary": "Six soldiers were killed and another was injured after an Indonesian military helicopter crashed. Preliminary information indicates the aircraft was deployed to support a military training exercise.",
+      "coverage_comparison": "Only Al Jazeera covers the crash in this batch, providing a brief factual report on the casualties and the helicopter's training mission.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Indonesia military helicopter crash kills six soldiers, injures another",
+          "angle": "Reports the casualty figures and preliminary details linking the flight to a training exercise.",
+          "url": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Rahul Gandhi and M.K. Stalin Clash Over DMK Support for Delimitation Bill",
       "category": "India",
       "importance_score": 76,
@@ -234,6 +310,28 @@
           "headline": "Supreme Court to hear church group’s plea against Madras HC judgment that ‘borders on hate speech’",
           "angle": "Quotes the petition's call for judicial sobriety and the exclusion of personal prejudice from court rulings.",
           "url": "https://www.thehindu.com/news/national/sc-to-hear-church-groups-plea-against-madras-hc-judgment-that-borders-on-hate-speech/article71810612.ece"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Escaped Tiger Recaptured Alive in India After Eight Days on the Loose",
+      "category": "India",
+      "importance_score": 68,
+      "published_at": "2026-12-13T22:28:54Z",
+      "neutral_summary": "Authorities in India have recaptured an escaped tiger alive after an eight-day search through forest terrain. According to Indian officials, the tiger killed two people before being captured and transported to a wildlife rescue center.",
+      "coverage_comparison": "BBC World emphasizes the scale and methods of the search operation—including elephants, armed commandos, and thermal drones—while NPR World highlights the eight-day duration and the fatal toll of two victims.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Escaped tiger recaptured alive in India after a week on loose",
+          "angle": "Focuses on the intensive tracking operation involving elephants, commandos, drones, and live bait.",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+          "angle": "Notes the two fatalities caused by the tiger prior to its transfer to a wildlife rescue center.",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india"
         }
       ]
     },
@@ -302,6 +400,38 @@
       ]
     },
     {
+      "topic_headline": "D.C. Group Helps Uncover Megaspeed Chip-Smuggling Operation",
+      "category": "Technology",
+      "importance_score": 69,
+      "published_at": "2026-12-13T18:46:34Z",
+      "neutral_summary": "A 60-person Washington, D.C.-based organization helped expose the Megaspeed semiconductor smuggling operation. The group's leader, who runs the outfit like a startup, warned that illicit chip smuggling is far more widespread than publicly recognized.",
+      "coverage_comparison": "Only TechCrunch covers this story, focusing on the startup-style structure of the investigative group and its warning about the scale of chip smuggling.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+          "angle": "Profiles the D.C. investigative team behind the Megaspeed breakthrough and its assessment of broader chip-smuggling risks.",
+          "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Anthropic Survey Finds AI Safety Is Top Request Among Nearly 500,000 Claude Users",
+      "category": "Technology",
+      "importance_score": 67,
+      "published_at": "2026-12-13T19:33:17Z",
+      "neutral_summary": "Anthropic surveyed 490,074 users of its Claude and Claude Code platforms about how artificial intelligence has affected their lives and what they expect from the company. The survey found that AI safety was the single biggest request from respondents.",
+      "coverage_comparison": "Only TechCrunch reports on the survey results, highlighting the scale of the user feedback and the prominence of safety concerns.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "Claude users’ biggest request is AI safety",
+          "angle": "Details Anthropic's large-scale user survey and notes that safety emerged as the top priority for Claude users.",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        }
+      ]
+    },
+    {
       "topic_headline": "India and Canada Finalize Bilateral Free Trade Deal to Slash Tariffs",
       "category": "Economy",
       "importance_score": 88,
@@ -352,6 +482,22 @@
           "headline": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
           "angle": "Evaluates the consequences of China's peak oil demand for Gulf and Latin American producers.",
           "url": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "SpiceJet Appoints New Auditor SRGA & Co. in Race to File Results and Raise Funds",
+      "category": "Economy",
+      "importance_score": 65,
+      "published_at": "2026-12-13T20:08:09Z",
+      "neutral_summary": "Indian carrier SpiceJet has appointed SRGA & Co. as its new auditor as it works to file overdue financial results. The airline has warned that a trading suspension threatens a planned fundraise of up to 5,500 crore rupees needed for its survival.",
+      "coverage_comparison": "Only The Hindu covers SpiceJet's auditor appointment, framing it as an urgent step to prevent the collapse of a critical capital raise.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "SpiceJet names SRGA & Co. as new auditor in race to file results, raise cash",
+          "angle": "Focuses on the financial stakes of the trading suspension and the 5,500 crore rupee fundraising target.",
+          "url": "https://www.thehindu.com/business/spicejet-names-srga-co-as-new-auditor-in-race-to-file-results-raise-cash/article71811825.ece"
         }
       ]
     }
