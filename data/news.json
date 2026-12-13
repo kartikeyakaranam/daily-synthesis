@@ -1,1485 +1,357 @@
 {
-  "generated_at": "December 12, 2026 • 23:16 UTC",
-  "last_mode": "refresh",
-  "editor_brief": "A catastrophic explosives factory blast near Belgrade that killed 11 and injured over 1,700 dominates global headlines alongside major political shifts in Europe, including the resignation of Belgium's prime minister and Carles Puigdemont's return to Spain. Meanwhile, the United States averted a government shutdown with a last-minute stopgap bill, and India and Canada finalized a landmark trade pact.",
+  "generated_at": "December 13, 2026 • 13:48 UTC",
+  "last_mode": "daily",
+  "editor_brief": "Global coverage today is dominated by the deadly munitions factory explosions near Belgrade that killed 13 people and injured over 1,700, alongside major diplomatic shifts including a landmark India-Canada free trade agreement and political turmoil in Israel, Belgium, and Spain. Meanwhile, the technology sector faces growing scrutiny over AI safety and revenue slowdowns, while U.S. immigration enforcement and shifting global energy demand reshape international policy debates.",
   "stories": [
     {
-      "topic_headline": "Gadi Eisenkot Announces Coalition Government to Replace Netanyahu as Israeli Prime Minister",
+      "topic_headline": "Deadly Explosions at Weapons Factory Near Belgrade Kill 13 and Injure Over 1,700",
       "category": "World",
       "importance_score": 95,
-      "published_at": "2026-12-07T08:36:25Z",
-      "neutral_summary": "Former Israeli military chief and opposition leader Gadi Eisenkot announced he has secured enough support to form an emergency coalition government, notifying President Isaac Herzog that he is ready for a Knesset vote to become Israel's 15th prime minister. The move positions Eisenkot to replace Benjamin Netanyahu while continuing negotiations to broaden his coalition. Far-right figures have already criticized the incoming coalition, while analysts debate its potential impact on Palestinian policy.",
-      "coverage_comparison": "BBC World and NPR World focus straightforwardly on the mechanics of Eisenkot's coalition announcement and the upcoming Knesset approval process. In contrast, Al Jazeera frames the development around its regional and domestic backlash, highlighting far-right politician Itamar Ben-Gvir's accusations and publishing analysis arguing the new government will merely maintain a managed occupation for Palestinians.",
+      "published_at": "2026-12-13T12:25:50Z",
+      "neutral_summary": "Multiple explosions tore through a weapons manufacturing facility near Belgrade, Serbia, killing at least 13 people and injuring more than 1,700 others. Authorities have declared three days of mourning and barred displaced residents from returning home as smoke continues to rise and investigators probe the cause, including the possibility of sabotage.",
+      "coverage_comparison": "BBC World emphasizes the ongoing investigation and refusal to rule out sabotage, NPR World highlights the early-morning scale of the weapons facility blast via correspondent analysis, and Al Jazeera pairs the official mourning declaration with harrowing first-hand accounts from survivors.",
       "sources": [
         {
           "outlet": "BBC World",
-          "headline": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-          "angle": "Emphasizes Eisenkot's framing of the coalition as an emergency government formed before broader negotiations.",
-          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+          "headline": "Smoke rises from site of Serbia blast as cause remains unclear",
+          "angle": "Focuses on the continuing aftermath, displaced residents, and the unresolved cause of the explosions.",
+          "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "What we know about the deadly Serbia factory blast",
+          "angle": "Highlights that Serbian authorities have not ruled out sabotage as a potential trigger for the multiple blasts.",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
         },
         {
           "outlet": "NPR World",
-          "headline": "Israel's Gadi Eisenkot announces formation of government",
-          "angle": "Details the procedural step of notifying President Herzog ahead of a Knesset vote.",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
+          "headline": "Massive explosion rips through Serbian sky early Saturday morning",
+          "angle": "Frames the incident through an audio interview detailing the scale of the blast at a weapons manufacturing facility near Belgrade.",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Serbia mourns as factory explosions death toll rises to 13",
+          "angle": "Reports on the three days of national mourning and updates the casualty figures to 13 dead and over 1,700 injured.",
+          "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
+          "angle": "Centers on human-interest testimonies from shaken local communities and widespread destruction kilometers from the site.",
+          "url": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "U.S. Third-Country Deportation Program Leaves Migrants in Limbo Amid Legal Scrutiny",
+      "category": "World",
+      "importance_score": 84,
+      "published_at": "2026-12-13T12:15:37Z",
+      "neutral_summary": "The Trump administration's third-country deportation policy is drawing intense scrutiny as migrants, including individuals with work permits, are deported to nations to which they have no personal ties. Following Supreme Court arguments on December 9, affected deportees in countries such as Cameroon and the Central African Republic face legal limbo.",
+      "coverage_comparison": "BBC World illustrates the policy's human toll through the case of a Cuban migrant sent to the Central African Republic, while NPR World connects a nursing assistant's deportation to Cameroon with broader due-process concerns and recent Supreme Court arguments.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+          "angle": "Uses a personal video profile of a Cuban deportee to examine the human impact of third-country removals.",
+          "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
         },
         {
           "outlet": "NPR World",
-          "headline": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-          "angle": "Provides background context on Eisenkot's political rise and what his coalition means for Israeli governance.",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
-          "angle": "Focuses on skeptical analyst assessments regarding the new government's likely policies toward Palestinians.",
-          "url": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians?traffic_source=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
-          "angle": "Highlights sharp domestic right-wing opposition to the composition of Eisenkot's coalition.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss"
+          "headline": "Deported to a country she has no ties to, a longtime U.S. worker waits in limbo",
+          "angle": "Contextualizes the deportation of a permitted U.S. worker to Cameroon within recent Supreme Court hearings and due-process critiques from immigration lawyers.",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6065814/deported-to-a-country-she-has-no-ties-to-a-longtime-u-s-worker-waits-in-limbo"
         }
       ]
     },
     {
-      "topic_headline": "Blast at Serbian Explosives Factory Kills 11 and Injures Over 1,700",
+      "topic_headline": "Israel's New Government Faces Tel Aviv Protests Amid Ongoing Gaza Air Strikes",
       "category": "World",
-      "importance_score": 92,
-      "published_at": "2026-12-12T21:38:38Z",
-      "neutral_summary": "A series of powerful detonations at an explosives factory in Baric near Belgrade killed at least 11 people, injured more than 1,700, and damaged surrounding homes. Serbian authorities declared three days of national mourning as residents mobilized to donate blood and emergency supplies.",
-      "coverage_comparison": "BBC World provides the broadest coverage across multiple reports focusing on seismological data, survivor accounts, and the national mourning period, while NPR World delivers a concise factual summary of casualties and evacuations, and Al Jazeera highlights grassroots relief efforts in Belgrade.",
+      "importance_score": 82,
+      "published_at": "2026-12-13T11:52:27Z",
+      "neutral_summary": "Israel's new government under Prime Minister Gadi Eisenkot is confronting both domestic unrest and continued military conflict in Gaza. While Israeli police arrested demonstrators blocking a Tel Aviv highway in protest against the new administration, an Israeli air strike in Gaza killed a mother whose baby was subsequently delivered and saved by local doctors.",
+      "coverage_comparison": "BBC World focuses on the humanitarian tragedy in Gaza and notes how the strikes undercut optimism over Eisenkot's arrival, whereas NPR World highlights the polarized domestic political reaction in Tel Aviv following Benjamin Netanyahu's departure.",
       "sources": [
         {
           "outlet": "BBC World",
-          "headline": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-          "angle": "Focuses on the scale of the detonations recorded by Serbia's Seismological Survey and the overall casualty toll.",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "BBC World",
-          "headline": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-          "angle": "Emphasizes eyewitness testimonies from Baric and the government's declaration of three days of national mourning.",
-          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "BBC World",
-          "headline": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-          "angle": "Presents video footage and immediate reactions from local officials at the scene.",
-          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+          "headline": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "angle": "Highlights the medical rescue in Gaza while noting that ongoing strikes have dampened hopes tied to Eisenkot's premiership.",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
         },
         {
           "outlet": "NPR World",
-          "headline": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
-          "angle": "Offers a straightforward wire-style report on the casualties, property damage, and evacuations near Serbia's capital.",
-          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Belgrade rallies to help victims of deadly factory explosions",
-          "angle": "Centers on community solidarity, blood donations, and emergency supply drives organized by Belgrade residents.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss"
+          "headline": "Protest against Israel's new government leads to arrests",
+          "angle": "Focuses on highway-blocking protests and arrests in Tel Aviv alongside pro-government rallies welcoming Netanyahu's exit.",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
         }
       ]
     },
     {
-      "topic_headline": "Targeted Shooting at Milwaukee Mosque Leaves One Dead, Suspect Fatally Shot",
+      "topic_headline": "Russia Escalates Kyiv Missile and Drone Strikes, Warns Foreign Diplomats",
       "category": "World",
-      "importance_score": 92,
-      "published_at": "2026-12-12T00:12:08Z",
-      "neutral_summary": "A 19-year-old gunman wearing body armor with a swastika killed one person at the Islamic Dawah Center in Milwaukee, Wisconsin, before being fatally shot by an armed individual. Police have characterized the incident as a targeted attack on the Muslim community.",
-      "coverage_comparison": "Both BBC World and Al Jazeera highlight police statements calling the shooting a targeted attack on Muslims, though BBC World provides specific details on the suspect's age and swastika-marked body armor, while Al Jazeera emphasizes on-the-ground video footage and immediate aftermath inside the mosque.",
+      "importance_score": 80,
+      "published_at": "2026-12-12T22:35:46Z",
+      "neutral_summary": "Russia has intensified missile and jet-powered drone attacks on central Kyiv, damaging foreign embassies and heightening daily danger for residents. Moscow has warned that foreign diplomats remaining in the Ukrainian capital do so at their own peril.",
+      "coverage_comparison": "Single-outlet report from NPR World emphasizing the unpredictable threat to civilians and diplomatic missions in Kyiv.",
       "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
-          "angle": "Focuses on police confirmation of a targeted hate crime and shares video feeds from the immediate aftermath inside the Islamic center.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss"
-        },
-        {
-          "outlet": "BBC World",
-          "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-          "angle": "Highlights key suspect details including his age, swastika body armor, and the fact that he was fatally shot by an armed individual.",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Russia and Ukraine Signal Support for Trump-Backed Holiday Ceasefire Proposals",
-      "category": "World",
-      "importance_score": 90,
-      "published_at": "2026-12-11T22:08:16Z",
-      "neutral_summary": "Russian President Vladimir Putin and Ukrainian President Volodymyr Zelenskyy have both signaled support for temporary ceasefires over the New Year and Orthodox Christmas holidays following separate phone calls with US President Donald Trump. Discussions also included a planned prisoner swap.",
-      "coverage_comparison": "BBC World notes the separate calls with Trump regarding both the ceasefire proposals and a planned prisoner swap, while Al Jazeera frames the announcement around Trump's statement confirming temporary holiday pauses.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "angle": "Details the separate diplomatic calls between Trump and both leaders alongside discussions of a planned prisoner exchange.",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
-          "angle": "Highlights Trump's announcement of temporary ceasefires for the New Year and Orthodox Christmas periods.",
-          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Far-Right AfD Takes Power in German State for First Time Since World War II",
-      "category": "World",
-      "importance_score": 90,
-      "published_at": "2026-12-08T18:21:33Z",
-      "neutral_summary": "Ulrich Siegmund of the far-right Alternative for Germany (AfD) has officially taken office as governor of Saxony-Anhalt, marking the first time a far-right party has led a German state since the Nazi era. Germany's chancellor described the milestone as a profound turning point for the country's post-war political landscape.",
-      "coverage_comparison": "BBC World and NPR World both highlight the German chancellor's warning of a profound turning point and identify Siegmund's leadership in Saxony-Anhalt, while Al Jazeera presents the development as a historic breach of Germany's post-WWII political firewall in a brief video report.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Far right takes power in German state for first time since World War Two",
-          "angle": "Leads with the German chancellor's warning and names Ulrich Siegmund as the new leader of Saxony-Anhalt.",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
-        },
         {
           "outlet": "NPR World",
-          "headline": "A far-right party will lead a German state for the first time since the Nazi era",
-          "angle": "Contextualizes Siegmund's gubernatorial win as the first far-right state leadership since the Nazi era.",
-          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Germany’s far-right AfD takes power in a state, a first since WWII",
-          "angle": "Underscores the historical significance of a far-right party assuming state power for the first time since the fall of Nazi Germany.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Putin Vows Victory in Ukraine During Year-End News Conference",
-      "category": "World",
-      "importance_score": 88,
-      "published_at": "2026-12-10T13:44:50Z",
-      "neutral_summary": "Russian President Vladimir Putin used his annual year-end marathon address to assert that Russia's conquest of eastern Ukraine is inevitable and that Moscow will continue fighting until victory. He also touted Russia's battlefield nuclear arsenal relative to NATO, even as domestic audiences questioned when the war would end.",
-      "coverage_comparison": "BBC World emphasizes domestic fatigue among Russians asking when the conflict will conclude, whereas NPR World highlights Putin's nuclear boasting against NATO and notes the mounting strain on the Russian economy.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-          "angle": "Focuses on Putin's pledge to continue the war alongside public curiosity in Russia about when hostilities will cease.",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "NPR World",
-          "headline": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
-          "angle": "Frames the address around Putin's claims of battlefield nuclear superiority over NATO and contrasts them with economic pressures at home.",
-          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
-        }
-      ]
-    },
-    {
-      "topic_headline": "US Secretary of State Rubio Criticizes Zelenskyy Amid Ukraine Aid Tensions",
-      "category": "World",
-      "importance_score": 88,
-      "published_at": "2026-12-09T19:33:19Z",
-      "neutral_summary": "U.S. Secretary of State Marco Rubio called Ukrainian President Volodymyr Zelenskyy 'ungrateful' after Zelenskyy questioned the Trump administration's commitment to a Ukrainian victory over Russia. Rubio also defended President Trump's threats regarding troop deployments and Ukraine aid as the U.S. approaches a potential government shutdown.",
-      "coverage_comparison": "BBC World centers on the direct exchange between Zelenskyy's interview remarks and Rubio's rebuke, while Al Jazeera provides broader context by linking Rubio's demand for gratitude to his defense of Trump's troop and aid threats ahead of the shutdown deadline.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-          "angle": "Frames the story around Zelenskyy's interview accusing the Trump administration of not wanting Ukraine to win.",
-          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
-          "angle": "Presents a video newsfeed focusing on Rubio's sharp characterization of Zelenskyy's criticism.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
-          "angle": "Connects the diplomatic spat to the looming U.S. government shutdown and defense posture threats.",
-          "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Deadly Russian Strikes on Buses Kill Dozens in Ukraine",
-      "category": "World",
-      "importance_score": 87,
-      "published_at": "2026-12-11T22:21:56Z",
-      "neutral_summary": "Russian strikes on municipal buses in Ukraine killed at least 20 people in Zaporizhzhia, with overall attacks across the country leaving 29 dead. Ukrainian President Volodymyr Zelenskyy condemned the strikes, which followed the deaths of three senior Ukrainian military figures in a Kyiv car explosion.",
-      "coverage_comparison": "BBC World reports a broader toll of 29 killed including 25 in bus strikes and links the day's events to a car explosion in Kyiv, whereas Al Jazeera focuses specifically on the 20 fatalities from the municipal bus strike in Zaporizhzhia.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "angle": "Reports a higher overall casualty figure of 29 and connects the strikes to a separate car explosion in Kyiv that killed three senior military figures.",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-          "angle": "Focuses specifically on video newsfeed coverage of the Zaporizhzhia municipal bus strike and its 20 reported fatalities.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Pakistan Accuses Indian Intelligence of Orchestrating Deadly Balochistan Mine Attack",
-      "category": "World",
-      "importance_score": 86,
-      "published_at": "2026-12-07T07:27:16Z",
-      "neutral_summary": "Militants attacked a mining camp in Balochistan, Pakistan, initially taking roughly two dozen hostages before killing eight people, including foreign nationals from Australia and South Africa. Canadian miner Barrick subsequently suspended operations at its Reko Diq copper and gold project. Pakistan has accused India's intelligence agency of masterminding the attack, an allegation New Delhi has rejected as baseless.",
-      "coverage_comparison": "NPR World tracked the incident from the initial hostage crisis to the suspension of Barrick's mining operations and the nationalities of the victims. BBC World focuses primarily on the diplomatic clash, leading with Pakistan's accusation against India and New Delhi's formal denial.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-          "angle": "Centers on the bilateral diplomatic dispute between Pakistan and India following the eight fatalities.",
-          "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "NPR World",
-          "headline": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
-          "angle": "Highlights the operational fallout for Canadian mining firm Barrick and identifies foreign victims.",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack"
-        },
-        {
-          "outlet": "NPR World",
-          "headline": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-          "angle": "Provides early reporting on the initial assault and hostage-taking at the Balochistan camp.",
-          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+          "headline": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+          "angle": "Details the escalation of jet-powered drone and missile strikes on central Kyiv and Moscow's warning to diplomatic staff.",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril"
         }
       ]
     },
     {
       "topic_headline": "Former Catalan President Carles Puigdemont Returns to Spain After Nine Years in Exile",
       "category": "World",
-      "importance_score": 84,
-      "published_at": "2026-12-12T21:24:37Z",
-      "neutral_summary": "Former Catalan regional president Carles Puigdemont returned to Spain after nine years in self-imposed exile in Belgium following the 2017 independence referendum. Upon his arrival, he greeted supporters and renewed his call for Catalan independence.",
-      "coverage_comparison": "BBC World foregrounds Puigdemont's renewed political push for independence, NPR World frames the return around his nine-year legal status as a fugitive from Spanish justice, and Al Jazeera captures the celebratory atmosphere among welcoming crowds.",
+      "importance_score": 78,
+      "published_at": "2026-12-12T14:05:15Z",
+      "neutral_summary": "Catalan separatist leader Carles Puigdemont has returned to Spain after spending nine years in self-imposed exile in Belgium following the 2017 independence referendum. Upon his return, the 63-year-old former regional president renewed his call for Catalan independence.",
+      "coverage_comparison": "BBC World leads with Puigdemont's renewed call for independence, while NPR World emphasizes his nine-year status as a fugitive from Spanish justice following the 2017 referendum.",
       "sources": [
         {
           "outlet": "BBC World",
           "headline": "Ex-Catalan president renews independence call after returning to Spain from exile",
-          "angle": "Highlights Puigdemont's immediate political messaging and the historical context of the 2017 referendum.",
+          "angle": "Emphasizes Puigdemont's immediate political messaging renewing the push for Catalan independence.",
           "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
         },
         {
           "outlet": "NPR World",
           "headline": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-          "angle": "Focuses on Puigdemont's long-standing fugitive status after Spain declared the 2017 referendum unconstitutional.",
+          "angle": "Frames the return around Puigdemont's nine years in Belgium as a fugitive from Spanish courts.",
           "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
-          "angle": "Features Puigdemont's defiant rhetoric and footage of hundreds of supporters welcoming him back to Spain.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss"
         }
       ]
     },
     {
-      "topic_headline": "US House Passes Stopgap Funding Bill Ahead of Friday Shutdown Deadline",
+      "topic_headline": "Belgian Prime Minister Bart De Wever Resigns Over Failed Budget Talks",
       "category": "World",
-      "importance_score": 84,
-      "published_at": "2026-12-09T20:02:41Z",
-      "neutral_summary": "The U.S. House of Representatives has passed a stopgap funding measure to avert a federal government shutdown ahead of Friday's deadline. The bill, which omits restrictions on funding for the Iran conflict, faces an uncertain path in the Senate.",
-      "coverage_comparison": "Single-source coverage from Al Jazeera underscores the legislative uncertainty in the Senate and highlights the absence of limits on Iran war funding in the House-passed bill.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "US House passes stopgap funding bill as government shutdown looms",
-          "angle": "Emphasizes the looming Friday deadline, Senate uncertainty, and the lack of limits on Iran war funding.",
-          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Pentagon Prepares Contingency to Pull Troops From Europe and Halt Ukraine Aid Ahead of Shutdown Deadline",
-      "category": "World",
-      "importance_score": 84,
-      "published_at": "2026-12-08T12:18:11Z",
-      "neutral_summary": "The US Pentagon is preparing plans to withdraw troops from Europe and suspend military aid to Ukraine if lawmakers fail to prevent a government shutdown by the December 11 budget deadline. The contingency planning is aimed at pressuring Democrats and Republicans to reach a funding agreement.",
-      "coverage_comparison": "Single-source report from BBC World, which frames the Pentagon's contingency preparations as political leverage ahead of the December 11 congressional budget deadline.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "angle": "Highlights the geopolitical stakes of the US budget standoff by detailing potential troop withdrawals and Ukraine aid freezes.",
-          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Trump Administration Diverts $300 Million in TikTok Settlement Funds to Washington DC Projects",
-      "category": "World",
-      "importance_score": 84,
-      "published_at": "2026-12-07T20:37:28Z",
-      "neutral_summary": "The White House is redirecting $300 million from a TikTok settlement to fund construction and development projects in Washington, DC. While Vice President JD Vance defended the move as beneficial to the American public, legal experts, legislators, and watchdog groups have questioned the legality of earmarking settlement funds for such purposes.",
-      "coverage_comparison": "Al Jazeera adopts a more critical framing, explicitly naming TikTok as the source of the funds and highlighting assertions from lawmakers and watchdogs that the diversion is illegal. BBC World uses softer language, referring generically to settlement funds and noting that experts are questioning the move while including Vice President JD Vance's defense.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Trump administration diverts $300m TikTok settlement to DC projects",
-          "angle": "Emphasizes legal challenges and accusations of illegality from US legislators and watchdog groups.",
-          "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss"
-        },
-        {
-          "outlet": "BBC World",
-          "headline": "White House uses $300m in settlement funds for Trump's DC projects",
-          "angle": "Balances expert skepticism with the administration's justification from Vice President JD Vance.",
-          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Trump Signs Stopgap Spending Bill After Senate Passage, Averting US Government Shutdown",
-      "category": "World",
-      "importance_score": 82,
-      "published_at": "2026-12-12T19:21:06Z",
-      "neutral_summary": "The US Senate passed a stopgap funding measure and President Donald Trump signed it into law on Saturday, narrowly averting a federal government shutdown. The legislation extends government funding for three months.",
-      "coverage_comparison": "BBC World emphasizes the Senate vote and Trump's public assurance that no shutdown would occur, while Al Jazeera notes the temporary nature of the three-month stopgap measure signed at the last minute.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Senate passes funding bill to avert US government shutdown",
-          "angle": "Focuses on the Senate's approval and President Trump's confirmation that federal operations will remain funded.",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Trump signs spending bill, averting last-minute government shutdown",
-          "angle": "Points out that the bill is a short-term stopgap measure providing only three months of funding.",
-          "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Alexandria Ocasio-Cortez Announces 2028 US Senate Bid",
-      "category": "World",
-      "importance_score": 82,
-      "published_at": "2026-12-08T19:31:06Z",
-      "neutral_summary": "US Representative Alexandria Ocasio-Cortez has announced that she will run for the US Senate in 2028, seeking the seat held by retiring Democratic leader Chuck Schumer. By entering the Senate race, the progressive lawmaker is ruling out a 2028 presidential campaign.",
-      "coverage_comparison": "BBC World frames Ocasio-Cortez's announcement directly around her bid to succeed retiring Senate Minority Leader Chuck Schumer, whereas Al Jazeera emphasizes her decision to forgo a presidential run.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-          "angle": "Connects her Senate campaign directly to Chuck Schumer's recent retirement announcement.",
-          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "AOC announces Senate bid, forgoing campaign for president",
-          "angle": "Highlights the strategic choice by the progressive House member to pursue the Senate rather than the presidency.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "US Military Confirms F-16 Fighter Jet Near Hormuz Was Downed by Friendly Fire",
-      "category": "World",
-      "importance_score": 82,
-      "published_at": "2026-12-07T06:14:58Z",
-      "neutral_summary": "The US military confirmed that an American F-16 fighter jet downed near the Strait of Hormuz was accidentally targeted by another US aircraft in a friendly fire incident. The pilot successfully ejected and was rescued by a drone boat.",
-      "coverage_comparison": "BBC World includes operational rescue details such as the pilot's ejection and retrieval by a drone boat, whereas Al Jazeera's brief video report frames the story around the US military's admission of the accidental shootdown.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-          "angle": "Reports the friendly fire confirmation alongside details of the pilot's rescue by a drone boat.",
-          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "US admits F-16 shot down by ‘friendly fire’",
-          "angle": "Frames the story around the US military's admission of an accidental shootdown.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Israeli Strike Kills Hamas Military Chief in Gaza Amid Disarmament Push",
-      "category": "World",
-      "importance_score": 81,
-      "published_at": "2026-12-06T14:55:35Z",
-      "neutral_summary": "An Israeli strike in Gaza killed Hamas's military chief, according to reports. The strike occurred as the Trump administration's Board of Peace works to advance a framework for Hamas to disarm and for Israeli forces to withdraw from the territory.",
-      "coverage_comparison": "NPR World situates the targeted killing within ongoing diplomatic efforts led by the Trump administration's Board of Peace to broker a ceasefire and withdrawal arrangement.",
-      "sources": [
-        {
-          "outlet": "NPR World",
-          "headline": "Israeli strike kills Hamas military chief in Gaza",
-          "angle": "Connects the military strike to broader diplomatic negotiations over Hamas disarmament and Israeli withdrawal.",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Canada Quietly Builds First Dedicated Foreign Intelligence Service",
-      "category": "World",
-      "importance_score": 80,
-      "published_at": "2026-12-10T18:01:01Z",
-      "neutral_summary": "Canadian Prime Minister Carney disclosed that Canada has been quietly developing its first-ever dedicated foreign spy agency. Previously, Canada was the only G7 nation without an independent external intelligence service comparable to the CIA or MI6, relying instead on allied intelligence sharing.",
-      "coverage_comparison": "Covered exclusively by BBC World in this batch, which underscores the historic shift in Canada's national security posture within the G7.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Canada has been quietly building its first ever foreign spy service, Carney says",
-          "angle": "Highlights the significance of Canada shedding its status as the sole G7 member without a dedicated foreign intelligence agency.",
-          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Iran Enters Public Shutdown Over Flu Outbreak and Gas Shortages",
-      "category": "World",
-      "importance_score": 80,
-      "published_at": "2026-12-09T12:49:43Z",
-      "neutral_summary": "Iranian authorities have implemented a public shutdown due to a severe flu outbreak combined with widespread natural gas shortages. Officials have warned citizens that winter conditions will be exacerbated by damage to gas infrastructure from U.S. strikes.",
-      "coverage_comparison": "Single-source reporting from BBC World pairs the public health crisis of a seasonal flu surge with energy supply disruptions attributed by Iranian leaders to U.S. military attacks.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Iran in public shutdown over flu outbreak and gas shortages",
-          "angle": "Links the domestic public shutdown to both a flu outbreak and infrastructure damage from U.S. strikes.",
-          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Belgian Prime Minister Bart De Wever Resigns Over Budget Deadlock",
-      "category": "World",
-      "importance_score": 78,
+      "importance_score": 76,
       "published_at": "2026-12-12T19:03:04Z",
-      "neutral_summary": "Belgian Prime Minister Bart De Wever resigned after months of unsuccessful negotiations over the country's national budget. His departure leaves Belgium facing renewed political uncertainty as coalition talks stall.",
-      "coverage_comparison": "BBC World is the sole outlet in this cycle reporting the resignation, framing it strictly around the prolonged failure to reach a fiscal agreement.",
+      "neutral_summary": "Belgian Prime Minister Bart De Wever has stepped down after months of unsuccessful negotiations over the country's national budget. His resignation plunges Belgium into renewed political uncertainty as coalition talks falter.",
+      "coverage_comparison": "Single-outlet report from BBC World focusing on the breakdown of budget negotiations as the trigger for De Wever's resignation.",
       "sources": [
         {
           "outlet": "BBC World",
           "headline": "Belgium's prime minister resigns after failed budget negotiations",
-          "angle": "Attributes De Wever's resignation directly to months of deadlocked budget talks.",
+          "angle": "Attributes De Wever's departure directly to months of deadlocked budget talks.",
           "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "topic_headline": "Syria Marks Two Years Since Fall of Assad Regime Amid Economic Hardship and Minority Concerns",
-      "category": "World",
-      "importance_score": 78,
-      "published_at": "2026-12-08T19:08:48Z",
-      "neutral_summary": "Syrians are marking the second anniversary of the ouster of Bashar al-Assad's regime with public celebrations tempered by severe economic hardship and unfulfilled pledges of international investment. Meanwhile, coastal minority communities continue to mourn past violence and express uncertainty about their future in the new Syria.",
-      "coverage_comparison": "Al Jazeera highlights public celebrations alongside persistent poverty and stalled foreign investment, BBC World focuses on the shift from early optimism to daily economic struggles, and NPR World centers on the anxieties and grief of minority groups along the Mediterranean coast.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Syrians celebrate two years since ouster of Assad dynasty",
-          "angle": "Contrasts anniversary celebrations with widespread poverty and unmet promises of international investment.",
-          "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss"
-        },
-        {
-          "outlet": "BBC World",
-          "headline": "Two years after Assad, optimism gives way to realism in Syria",
-          "angle": "Notes that despite improved security, many Syrians report that daily life has become harder than under the Assad regime.",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "NPR World",
-          "headline": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
-          "angle": "Examines the fears of Mediterranean coastal minorities who question their place in post-Assad Syria.",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Resistance Mobilizes as Germany's Far-Right AfD Prepares to Govern First State",
-      "category": "World",
-      "importance_score": 78,
-      "published_at": "2026-12-07T15:38:13Z",
-      "neutral_summary": "Ulrich Siegmund of the far-right Alternative for Germany (AfD) is poised to become the party's first state leader this week in Saxony-Anhalt. Ahead of the transition, immigrant communities, church groups, and civic organizations are mobilizing in opposition to the incoming administration.",
-      "coverage_comparison": "NPR World provides the sole report in this batch, centering its narrative on grassroots pushback from religious and immigrant communities rather than parliamentary maneuvering.",
-      "sources": [
-        {
-          "outlet": "NPR World",
-          "headline": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-          "angle": "Focuses on civic mobilization by churches and immigrants opposing Ulrich Siegmund's impending state leadership.",
-          "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
-        }
-      ]
-    },
-    {
-      "topic_headline": "US Military Disables LPG Tanker in Gulf of Oman",
-      "category": "World",
-      "importance_score": 78,
-      "published_at": "2026-12-07T08:07:35Z",
-      "neutral_summary": "The US military attacked and disabled a liquefied petroleum gas (LPG) tanker in the Gulf of Oman, according to US officials.",
-      "coverage_comparison": "Al Jazeera reports the incident concisely via a newsfeed video, noting the US military's statement that it disabled the vessel.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "US military attacks LPG tanker in Gulf of Oman",
-          "angle": "Reports the maritime military strike and the US claim of disabling the tanker.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Iran-Backed Houthis Claim Strike on Skyscraper in Saudi Capital Riyadh",
-      "category": "World",
-      "importance_score": 77,
-      "published_at": "2026-12-06T17:13:38Z",
-      "neutral_summary": "A skyscraper in Riyadh, Saudi Arabia, was struck in an attack claimed by Yemen's Iran-backed Houthi rebels. The strike marks a high-profile escalation in what observers describe as a new front in the broader Iran conflict.",
-      "coverage_comparison": "NPR World frames the strike in Riyadh as a significant regional escalation tied to the wider Iran war.",
-      "sources": [
-        {
-          "outlet": "NPR World",
-          "headline": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-          "angle": "Connects the high-profile Riyadh strike to the broader regional conflict involving Iran.",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Russia Warns Foreign Diplomats in Kyiv as Missile and Drone Strikes Escalate",
-      "category": "World",
-      "importance_score": 76,
-      "published_at": "2026-12-12T22:35:46Z",
-      "neutral_summary": "Russia warned that foreign diplomats remaining in Kyiv do so at their own peril as Moscow intensifies missile and jet-powered drone strikes on the Ukrainian capital. Recent attacks on central Kyiv have damaged embassies and heightened daily risks for residents and diplomatic staff.",
-      "coverage_comparison": "NPR World exclusively highlights the diplomatic dimension of the escalating strikes, focusing on embassy damage and Moscow's explicit warning to foreign missions.",
-      "sources": [
-        {
-          "outlet": "NPR World",
-          "headline": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
-          "angle": "Examines how intensifying Russian strikes on central Kyiv are directly affecting foreign embassies and diplomatic personnel.",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril"
-        }
-      ]
-    },
-    {
-      "topic_headline": "US Confirms FBI Director Kash Patel Made Unannounced Visit to Russia",
-      "category": "World",
-      "importance_score": 76,
-      "published_at": "2026-12-10T11:20:41Z",
-      "neutral_summary": "U.S. Attorney General Todd Blanche confirmed that FBI Director Kash Patel recently conducted an unannounced trip to Russia. The confirmation followed public speculation triggered by the sighting of a U.S. government aircraft in Moscow.",
-      "coverage_comparison": "Covered by BBC World, which focuses on the official confirmation after aviation tracking and plane sightings fueled rumors about the undisclosed trip.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-          "angle": "Emphasizes the secrecy surrounding the trip and how the sighting of a U.S. plane in Moscow forced official confirmation.",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "House Intelligence Panel Accuses CIA of Interfering With 'Havana Syndrome' Findings",
-      "category": "World",
-      "importance_score": 76,
-      "published_at": "2026-12-09T06:49:16Z",
-      "neutral_summary": "The U.S. House Intelligence Committee reported that intelligence officials interfered with medical investigations into 'Havana syndrome.' According to the panel, officials dismissed expert findings on brain injuries and mocked personnel suffering from the unexplained ailment.",
-      "coverage_comparison": "Single-source reporting from NPR World focuses on the committee's sharp critique of internal CIA conduct and the treatment of affected U.S. personnel.",
-      "sources": [
-        {
-          "outlet": "NPR World",
-          "headline": "House panel says CIA interfered with findings about 'Havana syndrome'",
-          "angle": "Emphasizes allegations that intelligence officials suppressed medical conclusions and disparaged victims.",
-          "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Report Finds UAE Trained Colombian Mercenaries to Fight for Sudan's RSF Militia",
-      "category": "World",
-      "importance_score": 76,
-      "published_at": "2026-12-08T09:43:55Z",
-      "neutral_summary": "A new investigative report alleges that the United Arab Emirates armed and trained Colombian mercenaries to fight alongside Sudan's Rapid Support Forces (RSF) militia. The findings have renewed scrutiny over the UAE's diplomatic standing and its bid for a top United Nations post.",
-      "coverage_comparison": "Single-source report from NPR World, linking the alleged mercenary training in Sudan's civil war directly to potential repercussions for the UAE's UN ambitions.",
-      "sources": [
-        {
-          "outlet": "NPR World",
-          "headline": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
-          "angle": "Connects the UAE's alleged military backing of Sudan's RSF to heightened scrutiny of its bid for the UN's top job.",
-          "url": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds"
-        }
-      ]
-    },
-    {
-      "topic_headline": "UN Expands 2027 Global Aid Appeal to Reach 148 Million People Amid Ebola and El Nino",
-      "category": "World",
-      "importance_score": 76,
-      "published_at": "2026-12-07T18:18:48Z",
-      "neutral_summary": "The United Nations and its humanitarian partners have increased their 2027 aid appeal to target 148 million people across 41 countries. The expanded goal represents an increase of 13 million people over this year's target, driven by compounding crises including Ebola outbreaks and El Nino weather disruptions.",
-      "coverage_comparison": "Al Jazeera is the only outlet reporting the updated UN appeal in this feed, highlighting the specific drivers—Ebola and El Nino—behind the 13-million-person increase in humanitarian need.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "UN increases 2027 aid appeal citing Ebola and El Nino",
-          "angle": "Frames the expanded 41-country appeal around the dual pressures of infectious disease and climate events.",
-          "url": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Navi Pillay Defends Gaza Genocide Report While Accepting Nobel Peace Prize",
+      "topic_headline": "Nigerian Presidential Challenger Atiku Abubakar Survives Assassination Attempt",
       "category": "World",
       "importance_score": 75,
-      "published_at": "2026-12-10T22:04:32Z",
-      "neutral_summary": "During the Nobel Peace Prize ceremony in Oslo, Navi Pillay publicly defended a UN report characterizing Israeli actions in Gaza as genocide. The report had previously drawn sharp criticism from both the United States and Israel.",
-      "coverage_comparison": "Reported by Al Jazeera, which frames Pillay's Nobel acceptance speech around her defense of the contested UN findings.",
+      "published_at": "2026-12-13T12:12:04Z",
+      "neutral_summary": "Former Nigerian Vice President and presidential candidate Atiku Abubakar survived an assassination attempt ahead of January's national election, according to his party. Abubakar is preparing to challenge incumbent President Bola Tinubu in the upcoming vote.",
+      "coverage_comparison": "Single-outlet report from Al Jazeera relaying party statements on the security incident ahead of Nigeria's January election.",
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "headline": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
-          "angle": "Centers on Pillay's use of the Nobel platform in Oslo to stand by the UN report despite U.S. and Israeli objections.",
-          "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss"
+          "headline": "Nigerian presidential candidate survives assassination attempt, party says",
+          "angle": "Focuses on the party's claim of an assassination attempt on Tinubu's main challenger ahead of the January polls.",
+          "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss"
         }
       ]
     },
     {
-      "topic_headline": "New 'Perijove' COVID-19 Variant Detected Across 18 Countries and 30 US States",
+      "topic_headline": "Republicans Capture Final Two U.S. House Seats in Louisiana Runoffs",
       "category": "World",
-      "importance_score": 74,
-      "published_at": "2026-12-07T20:17:46Z",
-      "neutral_summary": "Health monitors are tracking a rapidly spreading COVID-19 strain dubbed the 'Perijove' variant. The variant has now been identified in at least 18 countries worldwide and across 30 states in the United States.",
-      "coverage_comparison": "Al Jazeera provides an explainer-style report on the variant's geographic footprint, emphasizing its rapid spread across North America and globally.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "What is the new ‘Perijove’ COVID variant and where has it spread?",
-          "angle": "Takes an informational approach to map the fast-growing variant's presence across 18 nations and 30 US states.",
-          "url": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Zelensky Warns UK of Escalating Russian Hybrid Attacks and Financial Market Targeting",
-      "category": "World",
-      "importance_score": 74,
-      "published_at": "2026-12-07T07:41:57Z",
-      "neutral_summary": "During a visit to the United Kingdom, Ukrainian President Volodymyr Zelensky warned British officials and the public that Russia will step up hybrid attacks and specifically target financial markets.",
-      "coverage_comparison": "BBC World leads with Zelensky's stark personal framing that Russia hates the UK to underscore the urgency of hybrid security threats.",
+      "importance_score": 75,
+      "published_at": "2026-12-13T11:33:40Z",
+      "neutral_summary": "Republicans have won the last two undecided U.S. House of Representatives seats of the 2026 midterms following Saturday runoff elections in Louisiana. The runoffs were required because no candidate secured an outright majority in November's general election.",
+      "coverage_comparison": "Single-outlet report from BBC World summarizing the conclusion of the 2026 U.S. midterm House races in Louisiana.",
       "sources": [
         {
           "outlet": "BBC World",
-          "headline": "Zelensky warns UK that Russia 'hates you'",
-          "angle": "Emphasizes Zelensky's direct warning about Russian hostility and threats to UK financial markets.",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+          "headline": "Republicans win last two House seats of midterms following Louisiana runoffs",
+          "angle": "Reports the finalization of House midterm results following Louisiana's majority-threshold runoffs.",
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "topic_headline": "Search Resumes for Missing Malaysia Airlines Flight MH370",
+      "topic_headline": "Targeted Attack at Milwaukee Mosque Leaves One Dead; Suspect Fatally Shot",
       "category": "World",
-      "importance_score": 73,
-      "published_at": "2026-12-07T07:39:15Z",
-      "neutral_summary": "Search operations have resumed for Malaysia Airlines Flight MH370, which vanished in 2014 and triggered one of the largest aviation searches in history. Families of those on board continue to hope the renewed effort will finally provide answers.",
-      "coverage_comparison": "BBC World centers the renewed maritime search on the emotional persistence of victims' families more than a decade after the plane's disappearance.",
+      "importance_score": 74,
+      "published_at": "2026-12-12T14:21:38Z",
+      "neutral_summary": "One person was killed in what authorities describe as a targeted attack on the Muslim community at a mosque in Milwaukee. The 19-year-old suspect, who was wearing body armor bearing a swastika, was fatally shot at the scene by an armed individual.",
+      "coverage_comparison": "Single-outlet report from BBC World detailing the extremist symbols worn by the suspect and the intervention that ended the attack.",
       "sources": [
         {
           "outlet": "BBC World",
-          "headline": "Search for missing MH370 plane resumes as families cling to hope for answers",
-          "angle": "Focuses on the human impact and families' enduring hope as search efforts restart.",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+          "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "angle": "Highlights the suspect's swastika-marked body armor and the armed response at the mosque.",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "topic_headline": "US Senate Democratic Leader Chuck Schumer Announces He Will Not Seek Re-Election in 2028",
+      "topic_headline": "Hezbollah Explosives Case Referral Triggers Street Protests and Crisis in Beirut",
       "category": "World",
       "importance_score": 72,
-      "published_at": "2026-12-06T18:02:44Z",
-      "neutral_summary": "Incoming US Senate Majority Leader Chuck Schumer announced he will not run for re-election in 2028. Schumer, who first won elected office in 1974, stated it is time for him to pass the baton.",
-      "coverage_comparison": "BBC World notes Schumer's five-decade political career and his status as incoming Senate majority leader while reporting his planned 2028 retirement.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-          "angle": "Highlights Schumer's long political tenure since 1974 and his decision to step aside in 2028.",
-          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Gambian President Adama Barrow Wins Third Term in Tight Election",
-      "category": "World",
-      "importance_score": 70,
-      "published_at": "2026-12-07T07:09:40Z",
-      "neutral_summary": "Gambian President Adama Barrow secured a third term in office, narrowly defeating his main challenger and former vice president Ousainu Darboe, according to election results.",
-      "coverage_comparison": "BBC World focuses on the narrow electoral margin against Darboe, while Al Jazeera emphasizes that Barrow's third-term victory contradicts his earlier pledge to serve only a short transitional presidency.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Gambian president wins third term in tight election",
-          "angle": "Reports the close electoral race between Barrow and his former vice president Ousainu Darboe.",
-          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Gambia’s Barrow wins third term despite broken term-limit pledge",
-          "angle": "Critically notes Barrow's broken promise from nearly a decade ago to limit his presidency to a transitional term.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Belgian Murderer Escapes Prison by Swapping Clothes With Teenage Daughter",
-      "category": "World",
-      "importance_score": 68,
-      "published_at": "2026-12-07T19:55:59Z",
-      "neutral_summary": "Jessica Lancini, a 44-year-old inmate serving a 30-year sentence near Brussels for the 2019 murder of her ex-husband, escaped from a Belgian prison. Authorities say she walked out of the facility after trading clothes with her 15-year-old daughter during a visit.",
-      "coverage_comparison": "BBC World provides background on Lancini's 2019 conviction and 30-year sentence, while Al Jazeera focuses on the ages of the inmate and her 15-year-old daughter to underscore the audacity of the escape.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Belgian murderer swaps clothes with daughter to escape prison",
-          "angle": "Highlights the inmate's 30-year sentence and the 2019 murder of her ex-husband as context for the breakout.",
-          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Murderer swaps places with daughter to escape Belgian prison",
-          "angle": "Details the ages of the 44-year-old prisoner and her 15-year-old daughter in describing how she walked out.",
-          "url": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Princess Diana's 'Revenge Dress' Sets Auction Record in New York",
-      "category": "World",
-      "importance_score": 65,
-      "published_at": "2026-12-09T22:18:06Z",
-      "neutral_summary": "The black silk evening dress famously worn by the late Princess Diana in 1994 has sold for a record sum at a New York auction. The garment drew international attention at the time after then-Prince Charles publicly admitted to infidelity.",
-      "coverage_comparison": "Both outlets note the record-breaking sale, though BBC World reports a hammer price of $5.8 million while Al Jazeera cites a total of nearly $7.2 million inclusive of auction fees.",
+      "published_at": "2026-12-13T13:04:15Z",
+      "neutral_summary": "The referral of an explosives case linked to Hezbollah has sparked street protests and a political crisis in Beirut. Analysts say Hezbollah views the legal proceedings as an existential threat to its standing in Lebanon.",
+      "coverage_comparison": "Single-outlet feature from Al Jazeera analyzing the political stakes behind the Beirut demonstrations.",
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "headline": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
-          "angle": "Reports the total sale price including auction house fees as a world record.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss"
-        },
-        {
-          "outlet": "BBC World",
-          "headline": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-          "angle": "Focuses on the $5.8 million sale figure and the historical context of the dress.",
-          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
+          "headline": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
+          "angle": "Explores analyst perspectives on why Hezbollah perceives the case referral as an existential challenge.",
+          "url": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss"
         }
       ]
     },
     {
-      "topic_headline": "Malaysia Conducts Second Round of Migrant Repatriations to Myanmar",
-      "category": "World",
-      "importance_score": 65,
-      "published_at": "2026-12-07T06:18:48Z",
-      "neutral_summary": "Malaysia has begun a second round of repatriating Myanmar nationals back to their war-torn country. The deportations come just weeks after the UN's top court found Myanmar guilty of genocide.",
-      "coverage_comparison": "Al Jazeera underscores the human rights tension behind Malaysia's policy by noting the recent UN genocide ruling against Myanmar.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Malaysia sends migrants back to war-torn Myanmar",
-          "angle": "Presents a brief video report on the second wave of repatriations.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Malaysia sends more Myanmar nationals home in second repatriation round",
-          "angle": "Contextualizes the deportations against the UN court's recent genocide verdict against Myanmar.",
-          "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Indian Prime Minister Modi Arrives in Canada Amid Bilateral Talks and Sikh Protests",
-      "category": "India",
-      "importance_score": 88,
-      "published_at": "2026-12-12T00:30:06Z",
-      "neutral_summary": "Indian Prime Minister Narendra Modi arrived in Canada to strengthen bilateral strategic partnerships and cooperation across multiple sectors. The visit has drawn mixed reactions, with supporters welcoming renewed ties while Sikh activists protest outside rallies demanding accountability over the 2023 killing of a Sikh leader.",
-      "coverage_comparison": "The Hindu frames the trip around official diplomatic statements and bilateral partnership goals, whereas Al Jazeera focuses heavily on diaspora divisions, Sikh protesters' grievances, and claims that Canada is prioritizing trade over community safety.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "headline": "PM Modi arrives in Canada to further strengthen bilateral partnership across multiple areas",
-          "angle": "Emphasizes official Ministry of External Affairs statements about advancing the India-Canada Strategic Partnership.",
-          "url": "https://www.thehindu.com/news/national/pm-mod-in-canada-bilateral-partnership-across-multiple-areas/article71805930.ece"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Outside Modi rally in Canada, Sikh protesters demand accountability",
-          "angle": "Centers on Sikh activist demonstrations and criticism that Ottawa is prioritizing trade ties over safety and accountability.",
-          "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "India and Canada Conclude Negotiations on Comprehensive Trade Pact",
-      "category": "India",
-      "importance_score": 80,
-      "published_at": "2026-12-12T23:14:06Z",
-      "neutral_summary": "Following high-stakes talks between Indian Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney in Canada, both nations announced the conclusion of negotiations for a major trade pact. The agreement is expected to be formally signed next year during Carney's scheduled visit to India.",
-      "coverage_comparison": "The Hindu covers the breakthrough across both a dedicated news report and a live tour blog, pairing the diplomatic achievement with Modi's outreach to the Indian diaspora in Ottawa.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "headline": "India, Canada seal mega trade pact following Modi Carney talks",
-          "angle": "Details the conclusion of trade negotiations and the timeline for formal signing next year in India.",
-          "url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece"
-        },
-        {
-          "outlet": "The Hindu",
-          "headline": "PM Modi four-nation tour LIVE: Modi, Carney witness declaration on India-Canada trade pact",
-          "angle": "Integrates the trade declaration with Prime Minister Modi's wider four-nation tour and diaspora engagement in Canada.",
-          "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece"
-        }
-      ]
-    },
-    {
-      "topic_headline": "India and Czech Republic Elevate Ties to Strategic Partnership",
-      "category": "India",
-      "importance_score": 78,
-      "published_at": "2026-12-11T00:01:10Z",
-      "neutral_summary": "India and the Czech Republic have upgraded their bilateral relationship to a strategic partnership and set a five-year target to triple bilateral trade. Both nations signed seven agreements spanning nuclear energy, defence, health, sports, and mobility, while establishing new working groups on mining and education.",
-      "coverage_comparison": "Reported solely by The Hindu, which details the breadth of the seven sectoral agreements and the concrete trade expansion target.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "headline": "India, Czech Republic elevate ties to strategic partnership, set five-year goal to triple bilateral trade",
-          "angle": "Focuses on the institutional upgrade in diplomatic relations and the specific defence, nuclear, and trade frameworks agreed upon.",
-          "url": "https://www.thehindu.com/news/national/india-czech-republic-elevate-ties-to-strategic-partnership-set-five-year-goal-to-triple-bilateral-trade/article71802506.ece"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Indian State Assemblies Ratify Constitutional Amendment and Delimitation Bills Amid Political Debate",
+      "topic_headline": "Rahul Gandhi and M.K. Stalin Clash Over DMK Support for Delimitation Bill",
       "category": "India",
       "importance_score": 76,
-      "published_at": "2026-12-07T08:41:48Z",
-      "neutral_summary": "The Madhya Pradesh Assembly ratified the Constitution (132nd Amendment) Bill, 2026, intended to take effect for the 2029 general election, while the Assam Assembly ratified the Delimitation Bills. Supporters in Assam praised the women's quota provisions, whereas critics in opinion pieces argued the measures prioritize delimitation over women's representation.",
-      "coverage_comparison": "The Hindu pairs straight legislative reporting from Madhya Pradesh and Assam with a sharply critical op-ed questioning the political motives behind the delimitation and women's quota bills.",
+      "published_at": "2026-12-13T13:32:44Z",
+      "neutral_summary": "Opposition leader Rahul Gandhi criticized the DMK's backing of the delimitation Bill as a betrayal of Tamil interests, alleging an RSS-BJP effort to manipulate the electoral system. Tamil Nadu Chief Minister M.K. Stalin dismissed the accusation, calling Gandhi a 'scratched record.'",
+      "coverage_comparison": "Single-outlet report from The Hindu detailing the sharp rhetorical exchange between Congress and DMK leadership in Tamil Nadu.",
       "sources": [
         {
           "outlet": "The Hindu",
-          "headline": "Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026",
-          "angle": "Reports the ratification of the constitutional amendment ahead of the 2029 general election.",
-          "url": "https://www.thehindu.com/news/national/madhya-pradesh/madhya-pradesh-assembly-ratifies-constitution-132nd-amendment-bill-2026/article71786334.ece"
-        },
-        {
-          "outlet": "The Hindu",
-          "headline": "Assam Assembly ratifies Delimitation Bills",
-          "angle": "Covers Assam Finance Minister Ajanta Neog's defense of the bills as a milestone for women's empowerment.",
-          "url": "https://www.thehindu.com/news/national/assam/assam-assembly-ratifies-delimitation-bills/article71786207.ece"
-        },
-        {
-          "outlet": "The Hindu",
-          "headline": "Never about women; only delimitation",
-          "angle": "Offers an opinion critique alleging the ruling party uses corporate money and delimitation for electoral majorities.",
-          "url": "https://www.thehindu.com/opinion/op-ed/never-about-women-only-delimitation/article71784691.ece"
+          "headline": "Rahul Gandhi calls DMK’s support for delimitation Bill ‘biggest betrayal’ of Tamils; Stalin hits back",
+          "angle": "Covers the escalating war of words between Gandhi and Stalin over electoral delimitation and Tamil representation.",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/rahul-gandhi-calls-dmks-support-for-delimitation-bill-biggest-betrayal-of-tamils-stalin-hits-back/article71810584.ece"
         }
       ]
     },
     {
-      "topic_headline": "India Reports Significant Progress in Free Trade Talks With US and Canada",
-      "category": "India",
-      "importance_score": 75,
-      "published_at": "2026-12-07T19:52:55Z",
-      "neutral_summary": "Indian Foreign Secretary Vikram Misri informed a parliamentary panel that ongoing negotiations for free trade agreements (FTAs) with the United States and Canada are making significant progress. Misri also briefed the Standing Committee on External Affairs on the Prime Minister's recent four-nation tour, the West Asia conflict, and regional ties.",
-      "coverage_comparison": "The Hindu is the sole outlet covering the closed-door parliamentary briefing, placing the US and Canada trade negotiations alongside broader diplomatic updates on West Asia and neighboring countries.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "headline": "Talks on FTAs with U.S. and Canada making significant progress, Foreign Secretary tells House panel",
-          "angle": "Highlights trade optimism from Foreign Secretary Vikram Misri's broader foreign policy briefing to lawmakers.",
-          "url": "https://www.thehindu.com/news/national/talks-on-ftas-with-us-and-canada-making-significant-progress-foreign-secretary-tells-house-panel/article71788783.ece"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Nipah Virus Alert Issued in Telangana Following Contaminated Palm Toddy Cases",
-      "category": "India",
-      "importance_score": 75,
-      "published_at": "2026-12-07T07:06:04Z",
-      "neutral_summary": "Health authorities in Telangana, southern India, have issued a Nipah virus alert after new infections were detected. Officials linked the emerging cases to the consumption of contaminated palm toddy.",
-      "coverage_comparison": "Al Jazeera highlights the public health warning in southern India and specifies the suspected transmission source of contaminated palm toddy.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Nipah virus alert issued in southern India amid new infections",
-          "angle": "Focuses on the regional health alert in Telangana and its link to palm toddy consumption.",
-          "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "India-Bangladesh Water-Sharing Treaty Nears Expiration Without Renewal Deal",
-      "category": "India",
-      "importance_score": 74,
-      "published_at": "2026-12-11T00:42:04Z",
-      "neutral_summary": "A longstanding water-sharing treaty between India and Bangladesh is set to expire this week with no renewal agreement finalized. Bangladeshi officials have accused India of stalling negotiations over the pact.",
-      "coverage_comparison": "BBC World frames the looming expiration around Bangladesh's accusation that India is delaying talks, highlighting bilateral friction over shared water resources.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "India-Bangladesh water treaty set to expire with no deal in sight",
-          "angle": "Focuses on the impending deadline and Dhaka's allegations that New Delhi has stalled renewal negotiations.",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Maharashtra FDA Suspends Licences of 18 Food Establishments Including Zepto and BigBasket",
+      "topic_headline": "India's Supreme Court to Hear Plea Challenging Madras High Court Ruling",
       "category": "India",
       "importance_score": 72,
-      "published_at": "2026-12-09T22:04:55Z",
-      "neutral_summary": "The Maharashtra Food and Drug Administration has suspended the operating licences of 18 food establishments, including quick-commerce platforms Zepto and BigBasket. Authorities have also urged residents to report suspected food adulteration or safety violations through official state helplines and portals.",
-      "coverage_comparison": "Single-source reporting from The Hindu highlights the enforcement action against major delivery platforms alongside public guidance for reporting food safety violations.",
+      "published_at": "2026-12-13T13:30:00Z",
+      "neutral_summary": "The Supreme Court of India has agreed to hear a petition filed by a church group challenging a Madras High Court judgment that the petitioners say 'borders on hate speech.' The plea argues that constitutional functionaries must maintain judicial sobriety and avoid personal prejudice.",
+      "coverage_comparison": "Single-outlet report from The Hindu focusing on the constitutional arguments raised in the church group's Supreme Court petition.",
       "sources": [
         {
           "outlet": "The Hindu",
-          "headline": "Maharashtra FDA suspends licences of 18 food establishments including Zepto, BigBasket",
-          "angle": "Details the licence suspensions and provides official channels for citizen complaints on food safety.",
-          "url": "https://www.thehindu.com/news/cities/mumbai/maharashtra-fda-suspends-licences-of-18-food-establishments-including-zepto-bigbasket/article71796082.ece"
+          "headline": "Supreme Court to hear church group’s plea against Madras HC judgment that ‘borders on hate speech’",
+          "angle": "Quotes the petition's call for judicial sobriety and the exclusion of personal prejudice from court rulings.",
+          "url": "https://www.thehindu.com/news/national/sc-to-hear-church-groups-plea-against-madras-hc-judgment-that-borders-on-hate-speech/article71810612.ece"
         }
       ]
     },
     {
-      "topic_headline": "NIA Court Issues Proclamation Against Hafiz Saeed and Lakhvi in Headley Case",
-      "category": "India",
-      "importance_score": 70,
-      "published_at": "2026-12-08T19:01:45Z",
-      "neutral_summary": "An Indian National Investigation Agency (NIA) court has issued a formal proclamation against Lashkar-e-Taiba founder Hafiz Saeed, Zaki-ur-Rehman Lakhvi, and five other accused individuals in connection with the David Headley case. The court ordered them to appear by February 10, 2027, and directed that the notice be published in newspapers across both India and Pakistan.",
-      "coverage_comparison": "Single-source report from The Hindu, detailing the procedural directives of the NIA court, including the February 2027 appearance deadline and cross-border publication order.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "headline": "NIA court issues proclamation against Hafiz Saeed, Lakhvi and five others in Headley case",
-          "angle": "Focuses on the court's legal timeline and its mandate to circulate the proclamation in both Indian and Pakistani newspapers.",
-          "url": "https://www.thehindu.com/news/national/nia-court-issues-proclamation-against-hafiz-saeed-lakhvi-and-five-others-in-headley-case/article71793052.ece"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Indian Supreme Court Allows Bilkis Bano to Intervene in Convicts' Appeals",
-      "category": "India",
-      "importance_score": 70,
-      "published_at": "2026-12-07T07:48:47Z",
-      "neutral_summary": "The Supreme Court of India ruled that Bilkis Bano must be impleaded to contest appeals filed by two gang-rape convicts, affirming that a victim has the right to be heard. Bano had petitioned the court after the two convicts, who were granted bail, failed to include her in their appeal or provide her with case records.",
-      "coverage_comparison": "The Hindu emphasizes the Supreme Court's affirmation of victims' procedural rights in criminal appeals.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "headline": "Supreme Court allows Bilkis Bano to be impleaded to contest convicts’ appeal, says victim has to be heard",
-          "angle": "Focuses on the court's principle that victims must be heard and given access to appeal records.",
-          "url": "https://www.thehindu.com/news/national/supreme-court-allows-bilkis-bano-to-intervene-in-appeals-by-two-gangrape-convicts/article71785983.ece"
-        }
-      ]
-    },
-    {
-      "topic_headline": "US Charges Executives Over Diverting Nvidia AI Chips to China via Megaspeed",
-      "category": "Technology",
-      "importance_score": 92,
-      "published_at": "2026-12-08T18:58:15Z",
-      "neutral_summary": "The US Department of Justice has charged three men, including an executive linked to Singaporean firm Megaspeed, with conspiring to smuggle billions of dollars worth of Nvidia AI chips to China in violation of US export controls. The charges follow investigative reporting that previously alerted senior Nvidia executives to potential chip diversion.",
-      "coverage_comparison": "BBC World and Al Jazeera focus on the geopolitical scale of the export control violations and the Megaspeed executive's charges, whereas TechCrunch provides specific legal counts against the three men and highlights that Nvidia executives reportedly learned about the Megaspeed diversion issues from earlier media investigations.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "angle": "Emphasizes the multibillion-dollar scale of the alleged diversion and Megaspeed's central role in the Nvidia scandal.",
-          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "US government accuses executive of diverting Nvidia AI chips to China",
-          "angle": "Frames the indictment around the Department of Justice's broader effort to enforce US export controls against China.",
-          "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
-        },
-        {
-          "outlet": "TechCrunch",
-          "headline": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-          "angle": "Details the specific statutory charges, including violations of the Export Control Reform Act and conspiracy to defraud the US.",
-          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
-        },
-        {
-          "outlet": "TechCrunch",
-          "headline": "Nvidia keeps finding out about chip diversion from journalists",
-          "angle": "Questions Nvidia's internal oversight by noting that senior executives first learned of Megaspeed's issues from a 2025 New York Times report.",
-          "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "OpenAI and Anthropic Address Cryptography Vulnerabilities as Altman Speaks on AI Singularity",
-      "category": "Technology",
-      "importance_score": 84,
-      "published_at": "2026-12-07T04:47:15Z",
-      "neutral_summary": "OpenAI and Anthropic issued a joint statement downplaying immediate risks after their research uncovered weaknesses in certain cryptography standards, which reportedly raised concerns among federal security agencies. Following the disclosure, OpenAI CEO Sam Altman stated that humanity is on the eve of the singularity.",
-      "coverage_comparison": "TechCrunch focuses on the technical and national security reassurance from both AI labs, noting federal alarm over the findings. Al Jazeera frames the development around Altman's philosophical and futuristic remarks about the singularity, treating the cryptography disclosure as context.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
-          "angle": "Emphasizes Altman's dramatic statement on AI's trajectory in the wake of the cryptography disclosures.",
-          "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity?traffic_source=rss"
-        },
-        {
-          "outlet": "TechCrunch",
-          "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "angle": "Focuses on the joint statement by both AI companies to calm federal security concerns over encryption weaknesses.",
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Bezos's Blue Origin Raises $10 Billion in First External Funding Round",
-      "category": "Technology",
-      "importance_score": 82,
-      "published_at": "2026-12-07T18:37:57Z",
-      "neutral_summary": "Aerospace company Blue Origin has secured $10 billion in its first-ever external funding round, co-led by founder Jeff Bezos and Coatue. The round attracted major technology and financial backers, including Nvidia, OpenAI, and prominent Wall Street investment banks and venture capital firms.",
-      "coverage_comparison": "TechCrunch is the sole outlet covering this development so far, framing it as a landmark validation from both Silicon Valley tech giants and Wall Street institutions.",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "headline": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-          "angle": "Spotlights the high-profile roster of tech and financial investors joining Jeff Bezos in Blue Origin's first outside raise.",
-          "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Nvidia Faces Congressional Scrutiny, SEC Filing Criticism, and Legal Defense From Attorney General",
+      "topic_headline": "Former OpenAI and Anthropic Safety Insiders Lobby Lawmakers to Slow Frontier AI",
       "category": "Technology",
       "importance_score": 80,
-      "published_at": "2026-12-06T21:03:40Z",
-      "neutral_summary": "Nvidia is facing mounting scrutiny after CEO Jensen Huang repeatedly testified \"I do not recall\" and \"I don't know\" during a closed-door congressional hearing, which was subsequently lampooned by Saturday Night Live. In an SEC filing explaining a delayed quarterly report, Nvidia faulted its own leadership's \"tone at the top,\" though US Attorney General Todd Blanche publicly defended the company, stating he does not believe Nvidia committed any crimes.",
-      "coverage_comparison": "TechCrunch covers multiple angles of the Nvidia saga, contrasting the bipartisan congressional pressure and corporate governance admissions in SEC filings with Attorney General Todd Blanche's Sunday news show defense and late-night comedy satire.",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "headline": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-          "angle": "Highlights the pop-culture and political satire surrounding Huang's congressional appearance.",
-          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
-        },
-        {
-          "outlet": "TechCrunch",
-          "headline": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-          "angle": "Reports the US Attorney General's public defense of Nvidia across Sunday morning news programs.",
-          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
-        },
-        {
-          "outlet": "TechCrunch",
-          "headline": "Jensen Huang does not recall",
-          "angle": "Details the frequency of Huang's non-committal responses during closed-door congressional testimony.",
-          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
-        },
-        {
-          "outlet": "TechCrunch",
-          "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "angle": "Examines Nvidia's regulatory filing admitting leadership tone issues amid a delayed quarterly report.",
-          "url": "https://techcrunch.com/2026/12/05/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "DoorDash Data Breach Exposes Addresses of Over 273 Million Users",
-      "category": "Technology",
-      "importance_score": 79,
-      "published_at": "2026-12-07T14:33:53Z",
-      "neutral_summary": "A massive data breach affecting food delivery platform DoorDash has leaked the personal information of more than 273 million users. According to breach notification service Have I Been Pwned, the stolen dataset includes names, home and email addresses, and phone numbers.",
-      "coverage_comparison": "Reported exclusively by TechCrunch in this cycle, the coverage emphasizes the scale of the exposed user base and relies on verification from Have I Been Pwned regarding the specific types of personal data compromised.",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "headline": "DoorDash data breach leaks over 273M users’ addresses",
-          "angle": "Details the scope of the leaked personal records as verified by the Have I Been Pwned monitoring service.",
-          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "TikTok Becomes First Company Fined Under Australia's Under-16 Social Media Ban",
-      "category": "Technology",
-      "importance_score": 78,
-      "published_at": "2026-12-09T11:01:36Z",
-      "neutral_summary": "Australian regulators have fined TikTok 184,000 pounds for violating the country's restrictions barring users under the age of 16 from social media platforms. TikTok is the first technology company to face financial penalties under the legislation.",
-      "coverage_comparison": "Single-source coverage from BBC World frames the penalty as a landmark enforcement milestone for Australia's strict age-restriction law.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "TikTok first company to be fined under Australia's social media ban",
-          "angle": "Focuses on the precedent-setting nature of the fine against TikTok under Australia's under-16 ban.",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Six-Country Immigration Flaw Exposes Passports of Royals and Former Prime Ministers",
-      "category": "Technology",
-      "importance_score": 76,
-      "published_at": "2026-12-11T20:56:01Z",
-      "neutral_summary": "A security researcher uncovered vulnerabilities in the immigration systems of six countries, gaining access to millions of passports and visas. The exposed records reportedly include travel documents belonging to Prince Harry, Meghan Markle, and several former prime ministers.",
-      "coverage_comparison": "BBC World leads with the high-profile individuals affected by the breach while noting the underlying systemic flaws across six national immigration databases.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-          "angle": "Emphasizes the exposure of royal and political figures' passport details within a broader six-country cybersecurity flaw.",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Data Breach at Ryanair and Jet2 Exposes Information of 575,000 Passengers",
-      "category": "Technology",
-      "importance_score": 74,
-      "published_at": "2026-12-12T11:14:55Z",
-      "neutral_summary": "European airlines Ryanair and Jet2 disclosed a data breach affecting a combined 575,000 passengers. Ryanair reported roughly 500,000 customers were impacted, while Jet2 stated that limited personal data for 75,000 of its passengers was compromised.",
-      "coverage_comparison": "BBC World provides a concise breakdown of the breach figures reported by each carrier without broader industry speculation.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-          "angle": "Breaks down the specific passenger counts and scope of personal data compromised at both airlines.",
-          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Data of 1.7 Million Passengers Compromised in Singapore Changi Airport Hack",
-      "category": "Technology",
-      "importance_score": 74,
-      "published_at": "2026-12-10T11:25:53Z",
-      "neutral_summary": "Singapore's Changi Airport suffered a major cyberattack resulting in the theft of personal data belonging to 1.7 million passengers. Airport authorities have issued warnings urging affected travelers to stay vigilant against potential scam calls and phishing emails.",
-      "coverage_comparison": "Covered by BBC World, which highlights the scale of the breach and the immediate consumer scam risks facing travelers.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-          "angle": "Focuses on the volume of compromised passenger records and the airport's advisory against follow-on fraud.",
-          "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Nvidia Cuts CEO Jensen Huang's Base Salary to $1",
-      "category": "Technology",
-      "importance_score": 74,
-      "published_at": "2026-12-09T21:48:56Z",
-      "neutral_summary": "Nvidia disclosed in a regulatory filing after market close that it has reduced Chief Executive Officer Jensen Huang's salary to $1 through the end of the current fiscal year. The change was detailed in an 8-K notice submitted to the U.S. Securities and Exchange Commission.",
-      "coverage_comparison": "Single-source reporting from TechCrunch presents the compensation adjustment straightforwardly based on the company's post-close 8-K filing.",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "headline": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-          "angle": "Reports the factual details of the executive compensation change from Nvidia's regulatory filing.",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "The New York Times Sues SpaceXAI Over Alleged Copyright Infringement in Grok Training",
-      "category": "Technology",
-      "importance_score": 74,
-      "published_at": "2026-12-08T15:01:22Z",
-      "neutral_summary": "The New York Times has filed a lawsuit against SpaceXAI, alleging the company unlawfully used its copyrighted journalism to train the Grok artificial intelligence model. The legal action follows similar copyright lawsuits the publisher has previously filed against OpenAI, Microsoft, and Perplexity.",
-      "coverage_comparison": "Single-source report from TechCrunch, situating the SpaceXAI lawsuit within The New York Times' broader pattern of copyright litigation against major AI developers.",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "headline": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-          "angle": "Places the new lawsuit in the context of the publisher's ongoing legal campaign against OpenAI, Microsoft, and Perplexity.",
-          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Former OpenAI and Anthropic Safety Insiders Lobby Lawmakers for Frontier AI Regulation",
-      "category": "Technology",
-      "importance_score": 72,
       "published_at": "2026-12-12T18:00:00Z",
-      "neutral_summary": "Former safety employees from OpenAI and Anthropic are urging lawmakers to pass legislation that would slow frontier AI development. The insiders argue that intense commercial competition inside leading AI labs has undermined internal safety safeguards.",
-      "coverage_comparison": "TechCrunch frames the story around the clash between corporate competitive pressures and safety governance, spotlighting former insiders turning to legislative intervention.",
+      "neutral_summary": "Former safety researchers from OpenAI and Anthropic are urging lawmakers to pass legislation that would slow down frontier AI development. The insiders argue that intense commercial competition inside leading AI labs has compromised internal safety safeguards.",
+      "coverage_comparison": "Single-outlet report from TechCrunch focusing on the regulatory push by former AI safety employees against their former employers.",
       "sources": [
         {
           "outlet": "TechCrunch",
           "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-          "angle": "Focuses on whistleblowers' claims that market competition is eroding AI safety standards inside top labs.",
+          "angle": "Examines how former safety staffers are appealing to legislators due to competitive pressures undermining AI safety.",
           "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
         }
       ]
     },
     {
-      "topic_headline": "US Officials Weigh 'Soft Nationalization' of AI Amid Security Clearance Hurdles",
+      "topic_headline": "OpenAI Reportedly Misses November Revenue Targets Amid Slowdown",
+      "category": "Technology",
+      "importance_score": 77,
+      "published_at": "2026-12-12T17:27:55Z",
+      "neutral_summary": "OpenAI has reportedly experienced a significant slowdown in revenue growth, missing most of its financial targets for November. The shortfall raises questions about near-term monetization pace across the generative AI sector.",
+      "coverage_comparison": "Single-outlet report from TechCrunch highlighting financial headwinds and missed November revenue targets at OpenAI.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "OpenAI reportedly sees major revenue slowdown",
+          "angle": "Reports briefly on OpenAI missing the majority of its November revenue goals.",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Ryanair and Jet2 Confirm Data Breaches Affecting 575,000 Passengers",
+      "category": "Technology",
+      "importance_score": 74,
+      "published_at": "2026-12-12T11:14:55Z",
+      "neutral_summary": "European airlines Ryanair and Jet2 have disclosed data breaches impacting a combined 575,000 customers. Ryanair reported that roughly 500,000 passengers were affected, while Jet2 confirmed that limited personal data of 75,000 customers was compromised.",
+      "coverage_comparison": "Single-outlet report from BBC World detailing the scale of customer data exposure across both budget carriers.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "angle": "Breaks down the passenger breach figures disclosed separately by Ryanair and Jet2.",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Security Clearance Hurdles Complicate U.S. Push to 'Soft Nationalize' AI",
       "category": "Technology",
       "importance_score": 72,
       "published_at": "2026-12-11T16:05:06Z",
-      "neutral_summary": "US officials are exploring a soft nationalization of frontier artificial intelligence development, but the effort faces practical obstacles in obtaining security clearances for top researchers. Foreign citizenship, past drug use, and unconventional lifestyles among Silicon Valley talent could complicate vetting.",
-      "coverage_comparison": "TechCrunch examines the cultural and regulatory clash between national security clearance standards and the demographics of leading AI researchers.",
+      "neutral_summary": "U.S. officials exploring a 'soft nationalization' of frontier AI are running into practical obstacles over federal security clearances. Foreign citizenship, past drug use, and unconventional lifestyles among top Silicon Valley AI researchers could disqualify key talent from classified government work.",
+      "coverage_comparison": "Single-outlet report from TechCrunch examining the cultural and legal clash between Silicon Valley talent and federal security clearance standards.",
       "sources": [
         {
           "outlet": "TechCrunch",
           "headline": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-          "angle": "Highlights how Silicon Valley researcher backgrounds clash with federal security clearance requirements in any push toward AI nationalization.",
+          "angle": "Details how strict federal clearance rules clash with the backgrounds of sought-after frontier AI researchers.",
           "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
         }
       ]
     },
     {
-      "topic_headline": "Veteran Google Engineer Resigns Over AI Weapons and Development Pace",
-      "category": "Technology",
-      "importance_score": 72,
-      "published_at": "2026-12-10T21:14:59Z",
-      "neutral_summary": "After 14 years at Google, engineer Jeff Klingner publicly resigned, citing the company's shift away from its previous stance against building AI weapons. He also criticized what he described as Google's reckless pace of artificial intelligence development.",
-      "coverage_comparison": "Reported by TechCrunch, which frames the departure as an internal ethical protest against Google's evolving AI military policies and deployment speed.",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "headline": "Google engineer resigns over ‘reckless pace of AI development’",
-          "angle": "Details the 14-year veteran's public critique of Google's AI weapons reversal and safety culture.",
-          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Microsoft President Warns World Is on 'Borrowed Time' Over AI Safety",
-      "category": "Technology",
-      "importance_score": 72,
-      "published_at": "2026-12-08T17:47:05Z",
-      "neutral_summary": "Microsoft President Brad Smith has warned that global leaders are operating on borrowed time regarding artificial intelligence safety. Smith urged policymakers and industry figures not to wait for a catastrophic incident before implementing stronger safeguards.",
-      "coverage_comparison": "Single-source report from BBC World, spotlighting Smith's urgent call for proactive AI governance before a major crisis occurs.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "World on borrowed time with AI safety, Microsoft warns",
-          "angle": "Emphasizes Microsoft's warning against delaying AI regulation until a catastrophic event forces action.",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Anthropic Co-Founder Tom Brown Pledges Company Shares to Young American Children",
-      "category": "Technology",
-      "importance_score": 68,
-      "published_at": "2026-12-11T18:35:40Z",
-      "neutral_summary": "Anthropic co-founder Tom Brown announced an initiative to give every American child born between 2022 and 2026 a share of the AI company. The move aims to distribute equity from the artificial intelligence boom to a younger generation.",
-      "coverage_comparison": "TechCrunch presents the pledge as an unusual philanthropic effort by an AI founder to share startup equity broadly with young children.",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "headline": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-          "angle": "Frames the equity giveaway as a novel attempt to let young Americans participate financially in the AI boom.",
-          "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "AI Search Startup Exa Raises $500 Million at $7 Billion Valuation",
-      "category": "Technology",
-      "importance_score": 68,
-      "published_at": "2026-12-09T19:11:23Z",
-      "neutral_summary": "Exa, a search engine built for artificial intelligence agents, has raised $500 million in new funding at a $7 billion valuation, tripling its valuation in seven months. Having raised $750 million over that period, the startup stated its broadened mission is to organize all of the world's information.",
-      "coverage_comparison": "Single-source reporting from TechCrunch emphasizes the rapid pace of Exa's valuation growth and compares its newly stated mission to Google's early corporate ethos.",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "headline": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-          "angle": "Highlights investor enthusiasm for AI agent infrastructure and Exa's ambitious long-term mission.",
-          "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "AI Text Detectors Face Scrutiny Over Accuracy and Racial Bias",
-      "category": "Technology",
-      "importance_score": 68,
-      "published_at": "2026-12-06T16:32:36Z",
-      "neutral_summary": "The reliability of AI-writing detection tools is facing renewed criticism following a high-profile case in which a Zimbabwean literary award winner was falsely accused of using AI before being cleared. Separately, Pangram CEO Max Spero acknowledged that users should not treat his startup's AI detector as infallible.",
-      "coverage_comparison": "NPR World explores the human and cultural fallout of flawed AI detectors, raising questions about racial bias in literary awards, while TechCrunch covers the industry perspective through Pangram CEO's admission of his tool's limitations.",
-      "sources": [
-        {
-          "outlet": "NPR World",
-          "headline": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
-          "angle": "Examines racial bias and the real-world harm of false AI-writing accusations against a Zimbabwean author.",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
-        },
-        {
-          "outlet": "TechCrunch",
-          "headline": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-          "angle": "Reports on an AI detection startup chief publicly cautioning against overreliance on detection software.",
-          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Federal Reserve Raises US Interest Rates Despite White House Opposition",
-      "category": "Economy",
-      "importance_score": 92,
-      "published_at": "2026-12-09T21:02:37Z",
-      "neutral_summary": "The U.S. Federal Reserve voted to raise interest rates at its final policy meeting of the year, signaling that additional increases are likely in 2027. The move comes despite public criticism from President Donald Trump, who has argued that lower rates are needed to help manage government debt.",
-      "coverage_comparison": "BBC World emphasizes the central bank's forward guidance pointing to further rate hikes in 2027 and quotes Trump calling higher rates unfair, whereas Al Jazeera frames the decision more broadly around growing rhetorical pressure from the White House to cut rates.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-          "angle": "Highlights the likelihood of continued rate increases in 2027 and Trump's argument regarding national debt.",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "US Federal Reserve raises interest rates in final meeting of the year",
-          "angle": "Focuses on the year-end policy decision occurring against a backdrop of White House pressure for rate cuts.",
-          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Tesla and SpaceX Call Off Proposed Mega-Merger Over Valuation Disagreements",
+      "topic_headline": "India and Canada Finalize Bilateral Free Trade Deal to Slash Tariffs",
       "category": "Economy",
       "importance_score": 88,
-      "published_at": "2026-12-07T14:50:45Z",
-      "neutral_summary": "Elon Musk's electric vehicle maker Tesla and aerospace firm SpaceX have terminated discussions regarding a potential merger that would have ranked among the largest in corporate history. Following the breakdown in talks over valuation disagreements, Tesla confirmed it is dissolving the special committee established to oversee the deal.",
-      "coverage_comparison": "TechCrunch zeroes in on the corporate mechanics and financial friction behind the collapse, specifying valuation disagreements and the dissolution of Tesla's special committee. BBC World frames the story around the sheer scale of the abandoned deal, noting it would have been one of the largest mergers ever.",
+      "published_at": "2026-12-13T11:34:20Z",
+      "neutral_summary": "India and Canada have concluded negotiations on a bilateral free trade agreement that will cut or eliminate most tariffs between the two nations. Indian Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney both hailed the deal as a step toward renewed momentum in bilateral ties.",
+      "coverage_comparison": "BBC World frames the agreement primarily around Canadian Prime Minister Mark Carney's announcement on tariff elimination, whereas Al Jazeera provides an analytical breakdown of how both Modi and Carney's governments stand to gain economically and diplomatically.",
       "sources": [
         {
           "outlet": "BBC World",
-          "headline": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-          "angle": "Highlights the historic scale of the potential combination between Elon Musk's two flagship companies.",
-          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+          "headline": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+          "angle": "Reports straightforwardly on the conclusion of trade talks and Carney's commitment to eliminating most tariffs.",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "outlet": "TechCrunch",
-          "headline": "Tesla, SpaceX call off merger over disagreements on valuation",
-          "angle": "Focuses on the specific cause of the breakdown and Tesla's structural step to dissolve its special merger committee.",
-          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+          "outlet": "Al Jazeera",
+          "headline": "India, Canada announce trade deal: How do they each gain?",
+          "angle": "Examines the bilateral benefits and diplomatic reset hailed by both Prime Ministers Narendra Modi and Mark Carney.",
+          "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss"
         }
       ]
     },
     {
-      "topic_headline": "Netflix Secures US Men's World Cup Broadcast Rights in $3.5B-$4B Deal",
+      "topic_headline": "Trump Outlines 'Back to Basics' G20 Agenda Amid Global Economic Divisions",
       "category": "Economy",
-      "importance_score": 78,
-      "published_at": "2026-12-11T20:36:31Z",
-      "neutral_summary": "Streaming giant Netflix has won the US broadcasting rights for the men's FIFA World Cup, displacing longtime rights holder Fox. Sources cited by US media indicate Netflix is paying FIFA between $3.5 billion and $4 billion for the package.",
-      "coverage_comparison": "Al Jazeera provides the sole report in this cycle, framing the deal as a major financial and competitive shift in sports broadcasting at Fox's expense.",
+      "importance_score": 76,
+      "published_at": "2026-12-13T10:23:45Z",
+      "neutral_summary": "U.S. President Donald Trump has proposed a 'back to basics' framework for the upcoming G20 summit. However, some analysts warn the gathering may yield few concrete results due to global economic fragmentation driven by U.S. trade and foreign policies.",
+      "coverage_comparison": "Single-outlet analysis from Al Jazeera contrasting Trump's streamlined G20 framing with expert skepticism over multilateral outcomes.",
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "headline": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
-          "angle": "Highlights the estimated $3.5B-$4B price tag and the loss of rights for incumbent broadcaster Fox.",
-          "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss"
+          "headline": "Trump sets a ‘back to basics’ approach for G20 summit",
+          "angle": "Highlights expert warnings that the summit risks being inconsequential due to policy-driven global splintering.",
+          "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss"
         }
       ]
     },
     {
-      "topic_headline": "Wall Street Launches 23-Hour-a-Day Trading Access in Asia",
+      "topic_headline": "Chinese Refiner Declares Peak Oil Demand, Raising Questions for Gulf Producers",
       "category": "Economy",
-      "importance_score": 75,
-      "published_at": "2026-12-07T04:25:00Z",
-      "neutral_summary": "A new 23-hour-a-day Wall Street trading schedule has launched in Asia, enabling investors in major Asian financial hubs to trade US equities during their local daytime working hours.",
-      "coverage_comparison": "BBC World frames the market expansion around the practical convenience it brings to Asian retail and institutional investors trading US shares.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-          "angle": "Highlights how extended trading hours integrate US equity markets into Asian working days.",
-          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "The New York Times Agrees to Acquire Film Social Platform Letterboxd for $330 Million",
-      "category": "Economy",
-      "importance_score": 71,
-      "published_at": "2026-12-07T14:35:25Z",
-      "neutral_summary": "The New York Times is acquiring Letterboxd, the social networking platform for film enthusiasts to rate and discuss movies, in a $330 million deal. Following the acquisition, Letterboxd will continue to operate with free access alongside its existing paid subscription tiers.",
-      "coverage_comparison": "TechCrunch reports the acquisition with a focus on the $330 million price tag and reassurances to users that Letterboxd's freemium business model will remain intact.",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "headline": "The New York Times is acquiring Letterboxd for $330M",
-          "angle": "Emphasizes the acquisition valuation and continuity of Letterboxd's free and paid user tiers.",
-          "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "OpenAI Annualized Revenue Reportedly Reaches $50 Billion Amid Billing Issues",
-      "category": "Economy",
-      "importance_score": 71,
-      "published_at": "2026-12-05T00:14:47Z",
-      "neutral_summary": "OpenAI's annualized revenue is reportedly hovering around $50 billion, though quarterly revenue growth appeared stagnant. The company attributed part of the plateau to billing issues affecting its two new frontier models while noting potential improvements in advertising revenue.",
-      "coverage_comparison": "TechCrunch examines the financial nuances behind OpenAI's $50 billion run rate, balancing stagnant quarterly growth against technical billing glitches and emerging ad revenue.",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "headline": "OpenAI’s annualized revenue reportedly hovers at $50B",
-          "angle": "Analyzes the factors behind OpenAI's stagnant quarterly revenue despite its $50B annualized pace.",
-          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Poverty Rises in Argentina Despite Falling Inflation Under President Milei",
-      "category": "Economy",
-      "importance_score": 70,
-      "published_at": "2026-12-12T20:51:05Z",
-      "neutral_summary": "Argentina is experiencing a renewed rise in poverty even as inflation rates decline under President Javier Milei's economic policies. The worsening poverty figures arrive with less than a year remaining before the country's next elections.",
-      "coverage_comparison": "Al Jazeera pairs macroeconomic data on falling inflation with on-the-ground hardship, framing the trend as a growing political vulnerability ahead of upcoming elections.",
+      "importance_score": 74,
+      "published_at": "2026-12-13T10:42:33Z",
+      "neutral_summary": "A major Chinese refiner has stated that China's oil demand has peaked, signaling a potential structural shift in global energy markets. The assessment poses long-term economic questions for oil-exporting nations in the Gulf and Latin America that have relied on Chinese consumption growth.",
+      "coverage_comparison": "Single-outlet analysis from Al Jazeera examining the geopolitical and economic fallout for Gulf exporters if Chinese oil demand plateaus.",
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "headline": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
-          "angle": "Contrasts President Milei's progress on inflation with rising poverty and its potential electoral impact.",
-          "url": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Brazil Issues First Latin American Panda Bonds in China",
-      "category": "Economy",
-      "importance_score": 70,
-      "published_at": "2026-12-10T23:07:06Z",
-      "neutral_summary": "Brazil has become the first Latin American country to issue yuan-denominated panda bonds in China, deepening financial and economic ties between the two nations. The move adds to ongoing discussions about whether alternative sovereign financing mechanisms can reduce reliance on the U.S. dollar.",
-      "coverage_comparison": "Covered by Al Jazeera, which examines the geopolitical and currency implications of Brazil's debt issuance for U.S. dollar dominance.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
-          "angle": "Explores Brazil's milestone bond issuance through the lens of Sino-Latin American economic alignment and de-dollarization.",
-          "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Rocket Money to Pay $27.5 Million to Settle FTC Subscription Claims",
-      "category": "Economy",
-      "importance_score": 68,
-      "published_at": "2026-12-10T21:58:08Z",
-      "neutral_summary": "Personal finance app Rocket Money has agreed to pay $27.5 million to resolve Federal Trade Commission allegations regarding deceptive cancellation practices. Regulators alleged that despite marketing itself as a tool to cancel unwanted subscriptions, the platform forced users through up to 15 screens to cancel its own service.",
-      "coverage_comparison": "Reported by TechCrunch, which underscores the irony of a subscription-cancellation app facing regulatory penalties over dark-pattern cancellation hurdles.",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "headline": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
-          "angle": "Highlights the contradiction between Rocket Money's consumer-friendly branding and the complex cancellation flow cited by the FTC.",
-          "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Invest Telangana Global Summit Launches 13 New Industrial Policies",
-      "category": "Economy",
-      "importance_score": 67,
-      "published_at": "2026-12-07T08:41:46Z",
-      "neutral_summary": "Telangana Chief Minister Revanth Reddy is unveiling 13 new policies at the Invest Telangana Global Summit in Hyderabad, with Union Defence Minister Rajnath Singh attending to inaugurate the Experience Telangana exhibition.",
-      "coverage_comparison": "The Hindu provides live coverage highlighting state-center collaboration between Chief Minister Revanth Reddy and Union Defence Minister Rajnath Singh at the investment summit.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "headline": "Invest Telangana Global Summit in Hyderabad LIVE: CM Revanth Reddy will unveil 13 new policies",
-          "angle": "Tracks policy announcements and high-profile state and federal participation at the Hyderabad summit.",
-          "url": "https://www.thehindu.com/news/national/telangana/invest-telangana-global-summit-hyderabad-live-updates-december-7-2026/article71785729.ece"
+          "headline": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+          "angle": "Evaluates the consequences of China's peak oil demand for Gulf and Latin American producers.",
+          "url": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss"
         }
       ]
     }
