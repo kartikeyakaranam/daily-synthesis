@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 13, 2026 • 23:00 UTC",
+  "generated_at": "December 15, 2026 • 03:56 UTC",
   "last_mode": "refresh",
-  "editor_brief": "Midday developments center on shifting diplomatic alliances as world leaders gather in Miami for the G20 summit alongside fresh domestic headlines in India, Japan, and the United States. Meanwhile, technology and business coverage highlights growing user demands for AI safety, efforts to curb illicit chip smuggling, and SpiceJet's urgent push to stabilize its finances.",
+  "editor_brief": "Fresh diplomatic and economic developments lead the midday update as India and the United States announce a substantial conclusion to interim trade deal negotiations alongside a spike in Indian retail inflation. Meanwhile, major breaking news spans a coal mine explosion trapping dozens in West Bengal, a deadly earthquake in northwestern China, Israel's approval of an October 7 inquiry, and a Microsoft outage disrupting global services and aviation.",
   "stories": [
     {
       "topic_headline": "Deadly Explosions at Weapons Factory Near Belgrade Kill 13 and Injure Over 1,700",
@@ -40,6 +40,72 @@
           "headline": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
           "angle": "Centers on human-interest testimonies from shaken local communities and widespread destruction kilometers from the site.",
           "url": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Israel's New Cabinet Approves Independent Inquiry Into October 7 Attack",
+      "category": "World",
+      "importance_score": 86,
+      "published_at": "2026-12-14T16:03:02Z",
+      "neutral_summary": "Israel's newly formed government, led by Prime Minister Gadi Eisenkot, has approved an independent investigation into the intelligence and security failures surrounding the October 7, 2023 Hamas-led attack. It marks the first official state inquiry into the authorities' lapses three years after the assault.",
+      "coverage_comparison": "NPR World frames the decision explicitly as a political break from former Prime Minister Benjamin Netanyahu, while BBC World emphasizes the historical significance of Israel investigating its own security failures for the first time.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "angle": "Highlights that this is the first time Israel will formally investigate the failures enabling the 2023 attack.",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+          "angle": "Frames the probe as a sharp policy reversal by new Prime Minister Gadi Eisenkot after years of delay.",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Putin Defends Ukraine War at G20 as Russia Confirms Holiday Ceasefires",
+      "category": "World",
+      "importance_score": 85,
+      "published_at": "2026-12-15T00:57:29Z",
+      "neutral_summary": "Addressing G20 leaders via video link, Russian President Vladimir Putin denied that the conflict in Ukraine constitutes an invasion and criticized Western sanctions, drawing calls from leaders like Andy Burnham to end the killing immediately. Separately, Moscow confirmed Christmas and New Year ceasefires in Ukraine that could provide six days of respite if observed.",
+      "coverage_comparison": "BBC World separates the diplomatic confrontation at the G20 from the operational announcement of holiday ceasefires, highlighting both Putin's defiance on the global stage and the tentative prospect of brief winter pauses in fighting.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+          "angle": "Captures Putin's virtual G20 remarks rejecting Western sanctions and characterization of the war.",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+          "angle": "Notes the potential for six total days of respite across December and January if the truces hold.",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Strong Earthquake in Northwestern China Kills Over 60 People",
+      "category": "World",
+      "importance_score": 84,
+      "published_at": "2026-12-14T15:03:43Z",
+      "neutral_summary": "A strong earthquake in a rural area of northwestern China's Gansu province has killed at least 61 to 62 people and injured more than 120, collapsing homes and buildings. Rescue teams have been searching for trapped survivors in freezing weather conditions as search operations near completion.",
+      "coverage_comparison": "BBC World emphasizes the harsh freezing weather hampering rescue efforts for those still believed trapped, whereas NPR World cites Chinese state media reporting that rescuers have largely completed their search and notes the injury toll.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "angle": "Focuses on the Gansu location, collapsed structures, and sub-zero conditions complicating survival.",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+          "angle": "Cites state media figures on fatalities and injuries while noting the search phase is winding down.",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
         }
       ]
     },
@@ -282,6 +348,34 @@
       ]
     },
     {
+      "topic_headline": "Over 50 Workers Feared Trapped After Coal Mine Explosion in West Bengal",
+      "category": "India",
+      "importance_score": 88,
+      "published_at": "2026-12-15T03:17:39Z",
+      "neutral_summary": "More than 50 workers remain trapped underground following an explosion at a coal mine near Asansol in West Bengal, with rescue operations hampered by toxic and flammable gases after 24 hours. Tensions have escalated outside the Chinakuri mine as anxious families clashed with police and accused operators of neglecting safety precautions, prompting prohibitory orders.",
+      "coverage_comparison": "BBC World provides a concise international overview of the rescue race, whereas The Hindu delivers granular local reporting on toxic gas hazards, exact trapped worker estimates, and escalating clashes between families and police.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Bengal mine explosion LIVE updates: 57 feared trapped after 24 hours; rescuers battle toxic gases",
+          "angle": "Focuses on ongoing rescue challenges posed by toxic and flammable gases inside the Asansol mine.",
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "headline": "Patience wears thin as families wait for answers on workers trapped in Bengal mine",
+          "angle": "Details the human toll, safety allegations against mine operators, and police clashes with protesting relatives.",
+          "url": "https://www.thehindu.com/news/national/west-bengal/sleepless-night-anxious-wait-families-keep-vigil-as-48-workers-remain-trapped-in-asansol-mine/article71812671.ece"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "Race to find survivors as dozens feared trapped in India coal mine",
+          "angle": "Summarizes the scale of the disaster and the urgent effort to reach over 50 trapped miners.",
+          "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Rahul Gandhi and M.K. Stalin Clash Over DMK Support for Delimitation Bill",
       "category": "India",
       "importance_score": 76,
@@ -336,6 +430,28 @@
       ]
     },
     {
+      "topic_headline": "Microsoft Cloud and 365 Outages Disrupt European Services and Ground 287 IndiGo Flights",
+      "category": "Technology",
+      "importance_score": 83,
+      "published_at": "2026-12-15T02:50:55Z",
+      "neutral_summary": "Microsoft experienced major service disruptions affecting Microsoft 365 applications—including Teams, SharePoint, and OneDrive—primarily in Europe, alongside a global Azure outage that hit aviation systems. In India, carrier IndiGo canceled 287 flights, directly impacting 51,264 passengers before check-in systems were restored.",
+      "coverage_comparison": "TechCrunch focuses on Microsoft's active investigation into the 365 suite outage affecting European enterprise users, while The Hindu quantifies the real-world consumer impact of the Azure failure on Indian air travel.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "IndiGo cancels 287 flights after Microsoft outage",
+          "angle": "Details the Civil Aviation Ministry's figures on passenger disruptions, rebookings, and refunds following the Azure outage.",
+          "url": "https://www.thehindu.com/news/national/indigo-check-in-systems-restored-after-global-microsoft-azure-outage-says-ministry-of-civil-aviation/article71813260.ece"
+        },
+        {
+          "outlet": "TechCrunch",
+          "headline": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+          "angle": "Covers Microsoft's troubleshooting of widespread Teams, SharePoint, and OneDrive disruptions in Europe.",
+          "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+        }
+      ]
+    },
+    {
       "topic_headline": "Former OpenAI and Anthropic Safety Insiders Lobby Lawmakers to Slow Frontier AI",
       "category": "Technology",
       "importance_score": 80,
@@ -352,6 +468,28 @@
       ]
     },
     {
+      "topic_headline": "OpenAI Unveils 'Skydive' Voice Interface for High-Speed Computer Control",
+      "category": "Technology",
+      "importance_score": 78,
+      "published_at": "2026-12-15T02:58:24Z",
+      "neutral_summary": "OpenAI has launched Skydive, a new AI interface that enables users to control computers directly through voice commands. The company claims the tool operates more than ten times faster than its previous computer-use capabilities.",
+      "coverage_comparison": "Al Jazeera highlights the dramatic tenfold speed improvement touted by ChatGPT's creator, while TechCrunch frames Skydive around the direct user experience of speaking to OpenAI models to operate a machine.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "OpenAI launches AI interface for controlling computer by voice",
+          "angle": "Emphasizes OpenAI's performance claim that Skydive runs over 10 times faster than prior tools.",
+          "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
+        },
+        {
+          "outlet": "TechCrunch",
+          "headline": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "angle": "Describes how Skydive lets users command their computers directly by speaking to OpenAI's models.",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        }
+      ]
+    },
+    {
       "topic_headline": "OpenAI Reportedly Misses November Revenue Targets Amid Slowdown",
       "category": "Technology",
       "importance_score": 77,
@@ -364,6 +502,28 @@
           "headline": "OpenAI reportedly sees major revenue slowdown",
           "angle": "Reports briefly on OpenAI missing the majority of its November revenue goals.",
           "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Oracle Defends AI Spending After Microsoft Winds Down Cloud GPU Contract",
+      "category": "Technology",
+      "importance_score": 74,
+      "published_at": "2026-12-15T01:06:42Z",
+      "neutral_summary": "Oracle confirmed that Microsoft wound down a major cloud contract, but stated it immediately resold the abandoned GPUs at a profit. The database giant also pushed back against market skepticism over its AI infrastructure spending, asserting it is fully funded through 2030 despite a gap between capital expenditures and current revenue.",
+      "coverage_comparison": "TechCrunch examines Oracle's defensive posture from two angles: turning Microsoft's contract exit into a profitable GPU resale and reassuring investors about its long-term AI capital funding.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+          "angle": "Reports Oracle's claim that it profited after Microsoft ended a major cloud computing contract.",
+          "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
+        },
+        {
+          "outlet": "TechCrunch",
+          "headline": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+          "angle": "Highlights Oracle's funding assurances alongside lingering gaps between capital expenditures and revenue.",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
         }
       ]
     },
@@ -432,6 +592,40 @@
       ]
     },
     {
+      "topic_headline": "India and U.S. Announce Substantial Conclusion to Interim Trade Deal Talks",
+      "category": "Economy",
+      "importance_score": 92,
+      "published_at": "2026-12-15T03:48:58Z",
+      "neutral_summary": "Prime Minister Narendra Modi and U.S. President Donald Trump oversaw the announcement of a substantial conclusion to negotiations for the first phase of a bilateral trade agreement aimed at doubling bilateral trade to $500 billion by 2030. While government officials hailed the pact as a historic milestone for India's growth, the opposition Congress party criticized the agreement as opaque and heavily tilted toward U.S. interests.",
+      "coverage_comparison": "The Hindu covers the announcement across multiple angles, pairing enthusiastic official reactions from Modi, Trump, and Commerce Minister Piyush Goyal with sharp domestic political criticism from the Congress party regarding the deal's lack of transparency.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "India, U.S. announce ‘substantial conclusion in the negotiations for an interim trade deal’",
+          "angle": "Reports the core diplomatic milestone and Modi's framing of the pact as a new chapter in bilateral ties.",
+          "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "headline": "Nobody can play PM Modi in a movie, he has to play the role, says Donald Trump",
+          "angle": "Highlights the personal rapport and informal banter between Trump and Modi during their bilateral talks.",
+          "url": "https://www.thehindu.com/news/national/nobody-can-play-pm-modi-in-a-movie-he-has-to-play-the-role-says-donald-trump/article71816477.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "headline": "India-U.S. trade deal: High on intent, opaque in content, heavily in favour of U.S. on extent, says Congress",
+          "angle": "Presents the opposition's critique that the agreement lacks clear details and disproportionately favors Washington.",
+          "url": "https://www.thehindu.com/news/national/congress-reaction-india-us-trade-deal-pm-modi-donald-trump/article71816449.ece"
+        },
+        {
+          "outlet": "The Hindu",
+          "headline": "India-U.S. trade deal: Historic day, moment in time to be remembered for India’s growth journey, says Piyush Goyal",
+          "angle": "Emphasizes the government's economic optimism and the $500 billion bilateral trade target by 2030.",
+          "url": "https://www.thehindu.com/news/national/india-us-trade-deal-union-commerce-minister-piyush-goyal/article71816416.ece"
+        }
+      ]
+    },
+    {
       "topic_headline": "India and Canada Finalize Bilateral Free Trade Deal to Slash Tariffs",
       "category": "Economy",
       "importance_score": 88,
@@ -450,6 +644,22 @@
           "headline": "India, Canada announce trade deal: How do they each gain?",
           "angle": "Examines the bilateral benefits and diplomatic reset hailed by both Prime Ministers Narendra Modi and Mark Carney.",
           "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "India's Retail Inflation Climbs to 25-Month High of 6.2% in November",
+      "category": "Economy",
+      "importance_score": 79,
+      "published_at": "2026-12-15T02:48:06Z",
+      "neutral_summary": "India's Consumer Price Index rose to a 25-month high of 6.2% in November 2026, reflecting broadening price pressures across categories. Meanwhile, wholesale inflation edged down slightly due to lower oil prices, though it remained in double digits.",
+      "coverage_comparison": "The Hindu contrasts the steady upward march of broad-based retail inflation with the slight cooling in wholesale prices driven by softer oil costs.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
+          "angle": "Analyzes the divergence between rising consumer price inflation and still-elevated wholesale inflation.",
+          "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece"
         }
       ]
     },
