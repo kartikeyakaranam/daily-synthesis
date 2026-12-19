@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 19, 2026 • 05:39 UTC",
-  "last_mode": "daily",
-  "editor_brief": "Global headlines today center on major legal and political reckoning, including Luigi Mangione's 35-year prison sentence, Philippine Vice President Sara Duterte's impeachment removal, and an impending leadership vacuum at the United Nations. Meanwhile, escalating geopolitical tensions from Crimea to East Asia coincide with heightened scrutiny over AI safety, cybersecurity threats, and major industrial disasters in India.",
+  "generated_at": "December 19, 2026 • 13:28 UTC",
+  "last_mode": "refresh",
+  "editor_brief": "Middle East security dynamics dominate today's fresh developments, with the UN Security Council outlining UNIFIL's phased withdrawal from Lebanon and Iraq moving to disarm Iran-backed Kataib Hezbollah forces. Meanwhile, El Nino-driven weather extremes are causing severe disruptions in Fiji and Ecuador, while tech and policy debates continue over AI search tools, autonomous vehicles, and youth social media regulation.",
   "stories": [
     {
       "topic_headline": "Luigi Mangione Sentenced to Over 35 Years for Killing Healthcare CEO",
@@ -98,6 +98,28 @@
       ]
     },
     {
+      "topic_headline": "UN Security Council Approves Phased Withdrawal of Peacekeepers From Lebanon",
+      "category": "World",
+      "importance_score": 85,
+      "published_at": "2026-12-19T11:20:58Z",
+      "neutral_summary": "The United Nations Security Council has adopted a resolution to phase out the UNIFIL peacekeeping mission in Lebanon over the next year while allowing certain residual activities to continue after its mandate ends. The decision marks the beginning of the end for a 48-year peacekeeping presence along Lebanon's southern border.",
+      "coverage_comparison": "BBC World focuses on the procedural Security Council vote and the operational transition period, whereas Al Jazeera frames the withdrawal through a historical lens, highlighting UNIFIL's 48-year tenure and past deadly attacks on its forces.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+          "angle": "Focuses on the UN Security Council resolution details and the timeline for winding down operations.",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+          "angle": "Emphasizes the historical toll and legacy of the nearly five-decade-long peacekeeping mission.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Philippines Vice President Sara Duterte Accepts Removal After Impeachment Conviction",
       "category": "World",
       "importance_score": 85,
@@ -120,6 +142,34 @@
       ]
     },
     {
+      "topic_headline": "US Advances $7 Billion Weapons Deal for Israel as Gaza Strikes and Aid Challenges Persist",
+      "category": "World",
+      "importance_score": 84,
+      "published_at": "2026-12-19T11:03:33Z",
+      "neutral_summary": "Washington is moving forward with a proposed $7 billion weapons transfer to Israel ahead of a meeting between President Donald Trump and Israel's new prime minister. Meanwhile, Israeli airstrikes continue in central Gaza amid winter conditions and restricted aid, prompting World Central Kitchen founder Jose Andres to warn that reconstruction cannot wait.",
+      "coverage_comparison": "Al Jazeera pairs diplomatic reporting on the US arms package with on-the-ground coverage of civilian casualties and aid curbs in Gaza, while NPR centers on Jose Andres's firsthand humanitarian assessment of Gaza's reconstruction needs.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Proposed $7bn US weapons deal for Israel: What we know",
+          "angle": "Examines the timing and scope of the major US arms transfer ahead of bilateral talks.",
+          "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+          "angle": "Reports on ongoing civilian fatalities, winter hardships, and limited humanitarian aid access in Gaza.",
+          "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
+          "angle": "Focuses on humanitarian logistics and the urgent need to rebuild Gaza based on Jose Andres's visit.",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account"
+        }
+      ]
+    },
+    {
       "topic_headline": "Japan Approves Major Defense Spending Boost Citing China Challenge",
       "category": "World",
       "importance_score": 83,
@@ -132,6 +182,34 @@
           "headline": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
           "angle": "Highlights Japan's characterization of China as a strategic challenge and Beijing's sharp rebuke.",
           "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Iraq Moves to Disarm Kataib Hezbollah Amid Pushback From Iranian Scholar",
+      "category": "World",
+      "importance_score": 82,
+      "published_at": "2026-12-19T12:35:33Z",
+      "neutral_summary": "Iraqi Prime Minister Ali al-Zaidi's government has dissolved three Popular Mobilization Forces brigades linked to Kataib Hezbollah and seized weapons as fighters withdrew from their stronghold in Jurf al-Nasr, allowing displaced residents to return. The disarmament campaign has drawn sharp criticism from a senior Iranian scholar, who accused the Iraqi leader of lacking legitimacy and bowing to US pressure.",
+      "coverage_comparison": "Al Jazeera provides multi-faceted coverage across news, analysis, and video, contrasting the humanitarian relief of returning Iraqi civilians with the geopolitical tension between Baghdad, Tehran, and Washington.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+          "angle": "Highlights Tehran-aligned backlash against Baghdad's crackdown on Iran-backed militias.",
+          "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
+          "angle": "Focuses on the local civilian impact as families return to Jurf al-Nasr following the militia's exit.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+          "angle": "Analyzes the political timing and mechanics behind Prime Minister al-Zaidi's dissolution of three PMF brigades.",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss"
         }
       ]
     },
@@ -212,6 +290,28 @@
       ]
     },
     {
+      "topic_headline": "El Nino Triggers Severe Drought in Fiji and Deadly Floods in Ecuador",
+      "category": "World",
+      "importance_score": 76,
+      "published_at": "2026-12-19T10:17:20Z",
+      "neutral_summary": "Extreme weather linked to El Nino is causing widespread emergencies across the Pacific and South America. Fiji has extended its state of disaster as drought pushes over 65% of its monitored water sources to critical levels, while intense El Nino storms in western Ecuador have triggered floods leaving at least 11 people dead and others missing.",
+      "coverage_comparison": "BBC World emphasizes infrastructure and resource scarcity in Fiji's prolonged drought, while Al Jazeera reports on the immediate human toll and rescue efforts following flash flooding in Ecuadorian coastal towns.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Fiji extends state of disaster as El Niño fuels severe drought",
+          "angle": "Highlights the threat to national water supplies as drought conditions worsen across Fiji.",
+          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Powerful floods leave 11 dead and more missing in Ecuador",
+          "angle": "Details the casualties and storm damage in the western Ecuadorian towns of San Vicente and Manta.",
+          "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "West Bengal Coal Mine Explosion Death Toll Reaches 42 as Rescue Operations Continue",
       "category": "India",
       "importance_score": 87,
@@ -240,6 +340,22 @@
           "headline": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased persons",
           "angle": "Explains the scale of the cleanup and its role in preventing unauthorized welfare access.",
           "url": "https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Indian Child Rights Body Advocates Regulation Over Ban for Youth Social Media Safety",
+      "category": "India",
+      "importance_score": 74,
+      "published_at": "2026-12-19T12:59:04Z",
+      "neutral_summary": "India's National Commission for Protection of Child Rights (NCPCR) stated that safeguarding children on social media requires stricter regulation rather than an outright ban. Chairperson Valeti Premchand said the commission expects full cooperation from technology companies to ensure compliance with child safety measures.",
+      "coverage_comparison": "Single-outlet report from The Hindu detailing the NCPCR's policy stance and its reliance on tech industry cooperation for enforcement.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Regulation, not ban needed to safeguard children on social media: NCPCR",
+          "angle": "Presents the child rights panel's preference for regulatory frameworks and platform accountability over prohibition.",
+          "url": "https://www.thehindu.com/news/national/regulation-not-ban-needed-to-safeguard-children-on-social-media-ncpcr/article71835090.ece"
         }
       ]
     },
@@ -326,6 +442,22 @@
       ]
     },
     {
+      "topic_headline": "OpenAI Adds Live Video Chat Capability to ChatGPT",
+      "category": "Technology",
+      "importance_score": 78,
+      "published_at": "2026-12-18T16:00:00Z",
+      "neutral_summary": "OpenAI has introduced a live video chat feature to ChatGPT, allowing users to stream their surroundings through a smartphone camera. The update enables the AI assistant to analyze visual inputs in real time and provide answers based on what it sees.",
+      "coverage_comparison": "Single-outlet report from TechCrunch focusing on the practical consumer utility of real-time multimodal interaction.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "OpenAI adds live video chat to ChatGPT",
+          "angle": "Explains how the camera-based feature expands ChatGPT's real-time visual assistance capabilities.",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+        }
+      ]
+    },
+    {
       "topic_headline": "AdvancedMD Takes Healthcare Software Offline for 65,000 Providers Over Security Issue",
       "category": "Technology",
       "importance_score": 77,
@@ -342,6 +474,38 @@
       ]
     },
     {
+      "topic_headline": "Tesla Cybercab Crashes in Texas Amid Robotaxi Service Expansion",
+      "category": "Technology",
+      "importance_score": 75,
+      "published_at": "2026-12-17T22:55:45Z",
+      "neutral_summary": "A Tesla Cybercab was involved in a single-vehicle crash in Texas inside a recently expanded robotaxi service area. Authorities and company details indicate the incident did not result in any injuries.",
+      "coverage_comparison": "Single-outlet report from TechCrunch situating the minor incident within the broader context of Tesla's aggressive autonomous fleet expansion.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+          "angle": "Notes the timing of the crash as Tesla scales its autonomous service footprint in Texas.",
+          "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "EFF Urges Google to Allow Opt-Out of AI Search Summaries, Releases Browser Tool",
+      "category": "Technology",
+      "importance_score": 72,
+      "published_at": "2026-12-18T22:19:44Z",
+      "neutral_summary": "The Electronic Frontier Foundation (EFF) has called on Google to give users an official option to disable AI-generated summaries in Search. Alongside its advocacy, the digital rights organization launched a free browser extension designed to strip AI summaries from both Google and Bing search results.",
+      "coverage_comparison": "Single-outlet report from TechCrunch emphasizing digital rights advocacy and user control over forced AI integration in search engines.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "angle": "Highlights the EFF's dual approach of pressuring Google on policy while offering users an immediate technical workaround.",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+        }
+      ]
+    },
+    {
       "topic_headline": "Indian Deep Tech Startups Face Sharp Funding Drop Amid VC Risk Aversion",
       "category": "Economy",
       "importance_score": 74,
@@ -354,6 +518,22 @@
           "headline": "India’s deep tech ambitions collide with its VCs’ risk appetite",
           "angle": "Contrasts India's deep tech goals with a 53% drop in first-time startup funding.",
           "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Andhra Pradesh Plans SEBI-Supervised Social Stock Exchange",
+      "category": "Economy",
+      "importance_score": 70,
+      "published_at": "2026-12-19T13:08:38Z",
+      "neutral_summary": "Andhra Pradesh Chief Minister Chandrababu Naidu announced that the state government is working on a plan to establish a Social Stock Exchange. The proposed entity is intended to operate under the supervision of the Securities and Exchange Board of India (SEBI) as part of the state's broader push for economic development and governance.",
+      "coverage_comparison": "Single-outlet report from The Hindu highlighting the state government's financial initiative and its alignment with SEBI oversight.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Andhra Pradesh govt. working out a plan to set up Social Stock Exchange, says Chief Minister Chandrababu Naidu",
+          "angle": "Frames the proposed exchange as a key pillar of the state's economic and governance agenda.",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-govt-working-out-a-plan-to-set-up-social-stock-exchange-says-chief-minister-chandrababu-naidu/article71835095.ece"
         }
       ]
     }
