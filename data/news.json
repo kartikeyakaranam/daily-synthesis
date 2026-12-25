@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 24, 2026 • 06:38 UTC",
-  "last_mode": "daily",
-  "editor_brief": "A fragile 48-hour Christmas ceasefire has taken effect between Russia and Ukraine alongside a six-month extension of the U.S.-China trade truce, offering brief diplomatic respites amid ongoing tensions in the Middle East and Eastern Europe. Meanwhile, rapid advances in autonomous AI agents and robotaxis are colliding with urgent calls for federal oversight and heightened cybersecurity defenses.",
+  "generated_at": "December 25, 2026 • 15:00 UTC",
+  "last_mode": "refresh",
+  "editor_brief": "Fresh midday developments highlight deadly violence and humanitarian crises across South Asia and Africa, alongside Pope Leo XIV's Christmas appeal for peace in Gaza, Sudan, and Ukraine. Meanwhile, technology and economic stories focus on regulatory pushback against Meta's smart glasses in Europe, a child safety settlement by Roblox, and cyberattack preparedness driving cash demand in Canada.",
   "stories": [
     {
       "topic_headline": "Two-Day Christmas Ceasefire Begins Between Russia and Ukraine After Heavy Strikes",
@@ -22,6 +22,28 @@
           "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
           "angle": "Highlights the 48-hour timeframe, preceding casualties, and President Trump's call for both sides to honor the truce.",
           "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Suicide Bombing at Funeral in Northwestern Pakistan Kills Dozens",
+      "category": "World",
+      "importance_score": 88,
+      "published_at": "2026-12-24T15:31:12Z",
+      "neutral_summary": "A suicide bomber detonated an explosive vest among mourners at a funeral in northwestern Pakistan's Khyber Pakhtunkhwa province. Officials described the attack as one of the deadliest in the country in recent years, with dozens killed and around 20 others wounded.",
+      "coverage_comparison": "NPR reports a higher confirmed toll of 27 dead and 20 wounded while emphasizing the scale of the attack in recent years, whereas BBC World cites at least 19 killed and notes local media warnings that the toll could rise further.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "angle": "Focuses on the initial casualty count of at least 19 in Khyber Pakhtunkhwa and warns of a potential increase.",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+          "angle": "Reports a higher death toll of 27 and frames the bombing as one of Pakistan's deadliest recent attacks.",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
         }
       ]
     },
@@ -82,6 +104,28 @@
       ]
     },
     {
+      "topic_headline": "Pope Leo XIV Laments War Suffering and AI Risks in Christmas Message",
+      "category": "World",
+      "importance_score": 84,
+      "published_at": "2026-12-25T14:29:32Z",
+      "neutral_summary": "In his traditional Christmas Day blessing, Pope Leo XIV called for an awakening of global conscience over the suffering of civilians in Ukraine, Gaza, and Sudan. He also cautioned against the growing threat of artificial intelligence and society's focus on profit over collective well-being.",
+      "coverage_comparison": "NPR highlights the Pope's focus on the plight of children enduring darkness and cold in conflict zones, while Al Jazeera additionally emphasizes his critique of artificial intelligence and profit-driven priorities.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+          "angle": "Pairs the Pope's plea for conflict zones with his warning about artificial intelligence and greed.",
+          "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "angle": "Centers on the Pope's humanitarian appeal for children affected by war in Ukraine, Gaza, and Sudan.",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+        }
+      ]
+    },
+    {
       "topic_headline": "Saudi Forces Intercept Houthi Missile and Drones Amid Escalating Regional Fighting",
       "category": "World",
       "importance_score": 84,
@@ -100,6 +144,28 @@
           "headline": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
           "angle": "Places the interceptions within a broader regional conflict narrative alongside tanker fires in the Strait of Hormuz.",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Bangladesh on Alert as Ousted Leader Sheikh Hasina Threatens Return",
+      "category": "World",
+      "importance_score": 82,
+      "published_at": "2026-12-25T10:48:41Z",
+      "neutral_summary": "Tensions are rising in Bangladesh after ousted Prime Minister Sheikh Hasina insisted she could return to the country at any time, despite having been sentenced to death for crimes against humanity. Authorities have reinforced border security amid fears of unrest and diplomatic strain with India, where she has been residing.",
+      "coverage_comparison": "Al Jazeera focuses on Bangladesh's physical security preparations and diplomatic tensions with India over Hasina's potential return, while BBC World emphasizes public fears of violence and the legal backdrop of her death sentence.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+          "angle": "Examines heightened border security and the diplomatic implications for Bangladesh and India.",
+          "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC World",
+          "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "angle": "Focuses on domestic anxiety over potential violence and Hasina's defiance of her conviction.",
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -126,6 +192,22 @@
       ]
     },
     {
+      "topic_headline": "Floods in DR Congo's Capital Kinshasa Kill at Least 115 People",
+      "category": "World",
+      "importance_score": 78,
+      "published_at": "2026-12-24T23:14:26Z",
+      "neutral_summary": "Severe flooding in Kinshasa, the capital of the Democratic Republic of the Congo, has killed at least 115 people this week. Officials reported that victims died from drowning, electrocution, and collapsing buildings.",
+      "coverage_comparison": "Single-outlet coverage from BBC World provides a straightforward casualty report detailing the causes of death without broader political or infrastructure analysis.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "DR Congo floods kill at least 115 in Kinshasa",
+          "angle": "Reports the official death toll of 115 and outlines the immediate causes of fatalities in Kinshasa.",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "North Korea's Kim Jong Un Calls for Further Nuclear Force Expansion in 2027",
       "category": "World",
       "importance_score": 77,
@@ -138,6 +220,28 @@
           "headline": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
           "angle": "Contextualizes the year-end policy announcement within North Korea's 2026 missile testing campaign.",
           "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Sudan Reports Clashes With RSF Fighters Crossing Border From Ethiopia",
+      "category": "World",
+      "importance_score": 76,
+      "published_at": "2026-12-25T12:05:27Z",
+      "neutral_summary": "Sudan's military stated that it clashed with Rapid Support Forces (RSF) fighters who allegedly crossed into Gadarif state from Ethiopian territory. The army said it thwarted the cross-border assault, though the incident raises concerns of wider regional escalation.",
+      "coverage_comparison": "Al Jazeera covers the development across both a written report and a video newsfeed, consistently framing the clashes as a regional escalation while attributing the cross-border accusation to Sudan's army.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Sudan accuses RSF of launching attacks from Ethiopia",
+          "angle": "Video report summarizing the Sudanese military's accusation of RSF cross-border attacks in Gadarif.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+          "angle": "Written report detailing the army's claim of thwarting the incursion and the risk of regional tensions.",
+          "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss"
         }
       ]
     },
@@ -310,6 +414,22 @@
       ]
     },
     {
+      "topic_headline": "Indian Parliamentary Panel Seeks Clarity on National Museum Demolition",
+      "category": "India",
+      "importance_score": 66,
+      "published_at": "2026-12-25T14:50:06Z",
+      "neutral_summary": "A Rajya Sabha parliamentary committee has sought clarification regarding plans for the demolition of the National Museum in New Delhi. The Committee on Government Assurances is reviewing whether ministries have fulfilled commitments made during parliamentary proceedings.",
+      "coverage_comparison": "Single-outlet coverage from The Hindu focuses on the procedural oversight role of the Rajya Sabha committee in holding ministries accountable to past assurances.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Parliamentary panel seeks clarity on National Museum demolition",
+          "angle": "Explains the Rajya Sabha Committee on Government Assurances' oversight regarding the National Museum's fate.",
+          "url": "https://www.thehindu.com/news/cities/Delhi/parliamentary-panel-seeks-clarity-on-national-museum-demolition/article71856612.ece"
+        }
+      ]
+    },
+    {
       "topic_headline": "Centre Says No Consultations Held With Karnataka Over Bharat Taxi Launch",
       "category": "India",
       "importance_score": 65,
@@ -344,6 +464,28 @@
           "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
           "angle": "Highlights the scale of autonomous agent deployment inside Anthropic and the challenges faced by human staff.",
           "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Dutch Court Bans Sale of Meta Smart Glasses Over Public Privacy Concerns",
+      "category": "Technology",
+      "importance_score": 80,
+      "published_at": "2026-12-24T16:40:54Z",
+      "neutral_summary": "A court in the Netherlands has prohibited the sale of Meta's internet-connected smart glasses due to concerns over public privacy and bystanders' inability to opt out of recordings. Meta stated it plans to appeal the ruling, arguing the decision misjudges its privacy safeguards.",
+      "coverage_comparison": "BBC World adopts a neutral tone centered on Meta's appeal and defense of its privacy protections, whereas TechCrunch uses more provocative framing by referring to the devices as 'pervert glasses' and highlighting bystander consent issues.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Sale of Meta smart glasses banned in Netherlands",
+          "angle": "Highlights Meta's plan to appeal the Dutch ban and its claim that the ruling misassessed product privacy.",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "TechCrunch",
+          "headline": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+          "angle": "Emphasizes the court's privacy rationale regarding unconsented public recording using blunt, critical framing.",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
         }
       ]
     },
@@ -430,6 +572,22 @@
       ]
     },
     {
+      "topic_headline": "Roblox Agrees to $75 Million Settlement in Texas Child Safety Lawsuit",
+      "category": "Technology",
+      "importance_score": 70,
+      "published_at": "2026-12-24T15:40:17Z",
+      "neutral_summary": "Gaming platform Roblox has agreed to pay $75 million to settle a child safety lawsuit brought by the state of Texas. As part of the settlement, the company must implement new safeguards to protect minors from online predators and inappropriate content.",
+      "coverage_comparison": "Single-outlet coverage from TechCrunch focuses on the financial size of the penalty and the mandatory safety reforms imposed on the platform.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "Roblox to pay $75M to settle Texas child safety lawsuit",
+          "angle": "Highlights the $75 million settlement figure and the required child protection measures.",
+          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+        }
+      ]
+    },
+    {
       "topic_headline": "FTC Sues Roblox Over Alleged Misrepresentation of Child Safety Controls",
       "category": "Technology",
       "importance_score": 67,
@@ -496,6 +654,22 @@
           "headline": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
           "angle": "Examines both Beijing's threat of retaliation and the potential technical delays for Chinese AI labs.",
           "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Canada Sees Surge in Cash Demand After Cyberattack Warning",
+      "category": "Economy",
+      "importance_score": 72,
+      "published_at": "2026-12-24T19:16:27Z",
+      "neutral_summary": "Canadians have increased cash withdrawals after officials in Ottawa advised residents to keep physical currency on hand in case a cyberattack or digital outage disrupts online banking. Some residents reported difficulties withdrawing cash amid the sudden spike in demand.",
+      "coverage_comparison": "Single-outlet reporting from BBC World links the localized cash shortages directly to the federal government's cybersecurity preparedness advisory.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Demand for cash jumps in Canada after cyber-attack warning",
+          "angle": "Details consumer withdrawal difficulties following Ottawa's warning to prepare for potential digital banking outages.",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
