@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 25, 2026 • 15:00 UTC",
+  "generated_at": "December 26, 2026 • 14:27 UTC",
   "last_mode": "refresh",
-  "editor_brief": "Fresh midday developments highlight deadly violence and humanitarian crises across South Asia and Africa, alongside Pope Leo XIV's Christmas appeal for peace in Gaza, Sudan, and Ukraine. Meanwhile, technology and economic stories focus on regulatory pushback against Meta's smart glasses in Europe, a child safety settlement by Roblox, and cyberattack preparedness driving cash demand in Canada.",
+  "editor_brief": "Midday developments are dominated by the collapse of the Christmas truce in Ukraine as Russia resumes missile strikes, alongside a deadly Boko Haram assault on Chadian forces near the Niger border. Elsewhere, geopolitical tensions are rising around Cuba and Finland, while Pakistan has banned Al Jazeera and Europe marks a milestone year for startup unicorns.",
   "stories": [
     {
       "topic_headline": "Two-Day Christmas Ceasefire Begins Between Russia and Ukraine After Heavy Strikes",
@@ -22,6 +22,56 @@
           "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
           "angle": "Highlights the 48-hour timeframe, preceding casualties, and President Trump's call for both sides to honor the truce.",
           "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Russia Resumes Missile Strikes Across Ukraine After Christmas Truce Ends",
+      "category": "World",
+      "importance_score": 92,
+      "published_at": "2026-12-26T13:05:14Z",
+      "neutral_summary": "Russia launched renewed missile strikes across Ukraine immediately following the expiration of a temporary Christmas ceasefire. The attacks targeted Kyiv, Zaporizhzhia, and Odesa, killing at least one person, injuring 13 others, and knocking out water supplies across large parts of the Ukrainian capital.",
+      "coverage_comparison": "BBC World provides broader geographic casualty figures across Kyiv, Zaporizhzhia, and Odesa, while NPR World focuses specifically on the disruption of Kyiv's water infrastructure.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "angle": "Reports casualty figures in Kyiv and notes simultaneous attacks in Zaporizhzhia and Odesa.",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "angle": "Emphasizes the civilian infrastructure impact as missile strikes cut water supplies to much of Kyiv.",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Boko Haram Attack Kills 56 Chadian Soldiers Near Niger Border",
+      "category": "World",
+      "importance_score": 88,
+      "published_at": "2026-12-26T11:32:03Z",
+      "neutral_summary": "A Boko Haram assault on a military patrol in the Lake Chad region near the Niger border has killed 56 Chadian soldiers, according to Chad's army. Chadian officials also stated that 200 Boko Haram fighters were killed during the clash amid a broader resurgence of militant violence in West Africa.",
+      "coverage_comparison": "BBC World and NPR World emphasize the broader regional context of cross-border jihadist threats in West Africa, whereas Al Jazeera highlights the Chadian military's claim of killing 200 militants during the patrol clash.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "angle": "Frames the attack as part of a wider resurgence of jihadist violence across several West African nations.",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Boko Haram attack kills dozens of Chadian soldiers",
+          "angle": "Focuses on the transborder security threat posed by Nigeria-based armed groups to neighboring Chad.",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Chad says 56 soldiers killed in Boko Haram attack",
+          "angle": "Highlights the Chadian army's assertion that 200 Boko Haram fighters were also killed in the fighting.",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
         }
       ]
     },
@@ -104,6 +154,34 @@
       ]
     },
     {
+      "topic_headline": "US Warship Spotted Near Cuba as China Condemns Washington's Threats",
+      "category": "World",
+      "importance_score": 84,
+      "published_at": "2026-12-26T12:17:42Z",
+      "neutral_summary": "Tensions between Washington and Havana have escalated after the USS Hershel 'Woody' Williams was spotted near Cuban waters following recent US military drills near Guantanamo Bay and renewed threats from President Trump. China's foreign ministry has condemned the US posture, demanding Washington stop threatening Cuba as analysts warn of potential military scenarios.",
+      "coverage_comparison": "Coverage comes exclusively from Al Jazeera across multiple dispatches, pairing maritime tracking of the US warship with geopolitical analysis of potential military action and Beijing's diplomatic pushback.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+          "angle": "Details the sighting of the USS Hershel 'Woody' Williams near Cuban waters after recent drills near Guantanamo Bay.",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "As the US threatens Cuba, what are the possible scenarios?",
+          "angle": "Cites analysts who assess that the possibility of US military action against Cuba in the near future is 'very real'.",
+          "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "China says US must ‘stop threatening Cuba’",
+          "angle": "Reports China's foreign ministry condemnation of US rhetoric and military posturing toward Havana.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Pope Leo XIV Laments War Suffering and AI Risks in Christmas Message",
       "category": "World",
       "importance_score": 84,
@@ -144,6 +222,22 @@
           "headline": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
           "angle": "Places the interceptions within a broader regional conflict narrative alongside tanker fires in the Strait of Hormuz.",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Ebola Death Toll Surpasses 7,000 in DR Congo Amid Ongoing Conflict",
+      "category": "World",
+      "importance_score": 82,
+      "published_at": "2026-12-26T11:35:49Z",
+      "neutral_summary": "The Ebola outbreak in the Democratic Republic of the Congo has surpassed 7,000 deaths, with the fatality ratio exceeding 50 percent. The World Health Organization warned that ongoing armed fighting in the country's eastern region is severely hampering containment and medical response efforts.",
+      "coverage_comparison": "Reported solely by Al Jazeera in this cycle, the article centers on WHO warnings connecting the high mortality rate to security instability in eastern DR Congo.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Ebola death toll surpasses 7,000 in DR Congo",
+          "angle": "Highlights the over-50-percent fatality rate and the WHO's warning that conflict in the east is obstructing containment.",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
         }
       ]
     },
@@ -192,6 +286,22 @@
       ]
     },
     {
+      "topic_headline": "Finland Accuses Russia of New Airspace Violation Days After Missile Shootdown",
+      "category": "World",
+      "importance_score": 78,
+      "published_at": "2026-12-26T13:50:26Z",
+      "neutral_summary": "Finland has accused Russia of a fresh territorial airspace violation just days after Finnish forces shot down an unidentified object suspected to be a missile near the Russian border. Finland's defence minister stated the government takes the incident seriously and has launched a formal investigation.",
+      "coverage_comparison": "Only BBC World covers this follow-up development, linking the newly reported airspace breach directly to the earlier shootdown incident.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "angle": "Focuses on the Finnish defence minister's response and the launch of an official investigation into the suspected territorial violation.",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Floods in DR Congo's Capital Kinshasa Kill at Least 115 People",
       "category": "World",
       "importance_score": 78,
@@ -220,6 +330,22 @@
           "headline": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
           "angle": "Contextualizes the year-end policy announcement within North Korea's 2026 missile testing campaign.",
           "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Pakistan Bans Al Jazeera Network Over Coverage of Militant Attack",
+      "category": "World",
+      "importance_score": 76,
+      "published_at": "2026-12-26T07:05:51Z",
+      "neutral_summary": "Pakistani authorities have banned the Al Jazeera network from operating in the country, citing in part the broadcaster's reporting on a recent militant attack. Al Jazeera condemned the decision, stating that the ban undermines press freedom.",
+      "coverage_comparison": "BBC World reports the ban with an emphasis on the press freedom dispute between Islamabad and the Qatari broadcaster.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Al Jazeera network banned from operating in Pakistan",
+          "angle": "Notes the Pakistani government's link to militant attack coverage and highlights Al Jazeera's warning on press freedom.",
+          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -414,6 +540,22 @@
       ]
     },
     {
+      "topic_headline": "BJP-SAD Alliance Wins Chandigarh Municipal Polls as AAP Suffers Setback",
+      "category": "India",
+      "importance_score": 70,
+      "published_at": "2026-12-26T14:10:09Z",
+      "neutral_summary": "The BJP-SAD alliance has secured a majority in the Chandigarh Municipal Corporation elections, winning 18 of the 35 contested wards. The Aam Aadmi Party (AAP) won only two wards, raising concerns for the party ahead of the upcoming Assembly election in neighboring Punjab.",
+      "coverage_comparison": "The Hindu frames the municipal results as a significant political warning sign for AAP's prospects in Punjab's upcoming state assembly polls.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Chandigarh Municipal poll results: BJP-SAD alliance wins 18 of 35 wards",
+          "angle": "Interprets AAP's two-ward showing as an alarming signal for the ruling party in Punjab ahead of Assembly elections.",
+          "url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-poll-results-final-on-december-26-2026/article71858452.ece"
+        }
+      ]
+    },
+    {
       "topic_headline": "Indian Parliamentary Panel Seeks Clarity on National Museum Demolition",
       "category": "India",
       "importance_score": 66,
@@ -544,6 +686,22 @@
       ]
     },
     {
+      "topic_headline": "AI Researchers Turn to 'Pace-Quitting' Amid Growing Safety Concerns",
+      "category": "Technology",
+      "importance_score": 74,
+      "published_at": "2026-12-25T23:25:29Z",
+      "neutral_summary": "A growing number of artificial intelligence researchers resigned from leading labs in 2026 over concerns that the speed of AI development is outpacing safety safeguards. The trend, dubbed 'pace-quitting,' has fueled calls for stronger regulatory oversight ahead of 2027.",
+      "coverage_comparison": "TechCrunch frames the departures as an industry-wide cultural shift that could influence future regulation of superintelligence development.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "2026 was the year AI pace-quitting became a thing",
+          "angle": "Connects researcher resignations over safety fears to mounting momentum for AI regulation heading into 2027.",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        }
+      ]
+    },
+    {
       "topic_headline": "Autonomous Vehicle Makers Accelerate Commercial Robotaxi Deliveries and Expansions",
       "category": "Technology",
       "importance_score": 73,
@@ -670,6 +828,22 @@
           "headline": "Demand for cash jumps in Canada after cyber-attack warning",
           "angle": "Details consumer withdrawal difficulties following Ottawa's warning to prepare for potential digital banking outages.",
           "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Europe Mints 57 New Tech Unicorns in 2026",
+      "category": "Economy",
+      "importance_score": 68,
+      "published_at": "2026-12-25T23:45:00Z",
+      "neutral_summary": "European startups achieved a notable milestone in 2026, with 57 new companies reaching a valuation of $1 billion or more. The pace averaged more than one new unicorn per week across the continent over the course of the year.",
+      "coverage_comparison": "TechCrunch presents the figure as a year-end retrospective highlighting sustained venture capital momentum in Europe's tech ecosystem.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "A look back at the European unicorns of 2026",
+          "angle": "Highlights the rate of more than one new European unicorn per week throughout 2026.",
+          "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
         }
       ]
     },
