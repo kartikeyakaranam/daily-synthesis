@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 26, 2026 • 14:27 UTC",
+  "generated_at": "December 27, 2026 • 14:44 UTC",
   "last_mode": "refresh",
-  "editor_brief": "Midday developments are dominated by the collapse of the Christmas truce in Ukraine as Russia resumes missile strikes, alongside a deadly Boko Haram assault on Chadian forces near the Niger border. Elsewhere, geopolitical tensions are rising around Cuba and Finland, while Pakistan has banned Al Jazeera and Europe marks a milestone year for startup unicorns.",
+  "editor_brief": "Middle East tensions escalated sharply as Israeli airstrikes hit eastern Lebanon following the killing of a senior Hezbollah commander, while violent anti-government protests erupted in Tel Aviv. Elsewhere, US lawmakers warned against military action in Cuba, Serbia voted in a pivotal presidential election, and new research highlighted safety vulnerabilities in medical AI chatbots.",
   "stories": [
     {
       "topic_headline": "Two-Day Christmas Ceasefire Begins Between Russia and Ukraine After Heavy Strikes",
@@ -22,6 +22,40 @@
           "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
           "angle": "Highlights the 48-hour timeframe, preceding casualties, and President Trump's call for both sides to honor the truce.",
           "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Israel Strikes Eastern Lebanon's Bekaa Valley After Killing Top Hezbollah Commander",
+      "category": "World",
+      "importance_score": 92,
+      "published_at": "2026-12-27T13:03:18Z",
+      "neutral_summary": "Israeli forces launched a wave of airstrikes on eastern Lebanon's Bekaa Valley, including the village of Nabi Chit, following the killing of a senior Hezbollah commander whose funeral took place Sunday. Lebanese President Joseph Aoun condemned the strikes as a dangerous escalation and a violation of sovereignty, marking the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister.",
+      "coverage_comparison": "BBC World emphasizes the political context of Prime Minister Gadi Eisenkot's new tenure and the commander's funeral, whereas Al Jazeera provides broader multi-format coverage highlighting Lebanese sovereignty condemnations and the resulting uncertainty.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+          "angle": "Frames the strike as the most significant attack on Hezbollah since Prime Minister Gadi Eisenkot took office earlier this month.",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+          "angle": "Highlights Lebanese President Joseph Aoun's condemnation of the strikes as a flagrant violation of sovereignty.",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+          "angle": "Analyzes the broader political and security instability facing Lebanon amid ongoing protests and Israeli attacks.",
+          "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+          "angle": "Focuses on visual documentation of Israeli airstrikes hitting a building in the village of Nabi Chit.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss"
         }
       ]
     },
@@ -154,6 +188,28 @@
       ]
     },
     {
+      "topic_headline": "Pro-Netanyahu Protesters Clash With Police in Tel Aviv Against New Government",
+      "category": "World",
+      "importance_score": 84,
+      "published_at": "2026-12-27T09:13:58Z",
+      "neutral_summary": "Hundreds of pro-Netanyahu demonstrators broke through barricades onto Tel Aviv's main highway, clashing with riot police who used stun grenades and leaving scores injured. Prime Minister Gadi Eisenkot warned against incitement as demonstrations against his new government turned violent.",
+      "coverage_comparison": "BBC World focuses on the street-level clashes, injuries, and police use of stun grenades, while NPR World emphasizes Prime Minister Eisenkot's warning against incitement and the anti-Arab rhetoric present at the rallies.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+          "angle": "Centers on the physical confrontation in Tel Aviv, detailing broken barricades, highway blockages, and stun grenade use.",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+          "angle": "Highlights the political rhetoric behind the unrest, noting anti-Arab sentiments and Eisenkot's warning against incitement.",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+        }
+      ]
+    },
+    {
       "topic_headline": "US Warship Spotted Near Cuba as China Condemns Washington's Threats",
       "category": "World",
       "importance_score": 84,
@@ -226,6 +282,28 @@
       ]
     },
     {
+      "topic_headline": "US Lawmakers Warn Trump Against Attacking Cuba as Ambassador Calls Regime 'Shaky'",
+      "category": "World",
+      "importance_score": 82,
+      "published_at": "2026-12-27T12:13:07Z",
+      "neutral_summary": "US Ambassador to the UN Mike Waltz described Cuba's government as 'shaky' amid heightened US military activity near the island and growing speculation of potential military action. In Washington, US lawmakers pushed back against President Trump's threats, warning that attacking Cuba without congressional approval would be unconstitutional.",
+      "coverage_comparison": "BBC World leads with UN Ambassador Mike Waltz's characterization of the Cuban regime alongside speculation over military action, whereas Al Jazeera focuses on domestic US congressional backlash and constitutional warnings.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "angle": "Reports on Mike Waltz's remarks as an indicator of rising speculation regarding potential US military intervention.",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Why have US lawmakers warned Trump over attacking Cuba?",
+          "angle": "Examines congressional pushback against President Trump's threats and concerns over executive overreach without war authorization.",
+          "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Ebola Death Toll Surpasses 7,000 in DR Congo Amid Ongoing Conflict",
       "category": "World",
       "importance_score": 82,
@@ -286,6 +364,22 @@
       ]
     },
     {
+      "topic_headline": "Turkey Places Hamas Chief Under Protection Over Alleged Israeli Assassination Plot",
+      "category": "World",
+      "importance_score": 78,
+      "published_at": "2026-12-26T19:03:59Z",
+      "neutral_summary": "Turkish authorities placed senior Hamas official Khalil al-Hayya under heightened protection after reportedly intercepting secret communications indicating an Israeli plot to assassinate Hamas leaders in Turkey. The disclosure was made by a Palestinian official speaking to the BBC.",
+      "coverage_comparison": "Single-outlet report from BBC World relying on a Palestinian official's account of Turkish intelligence warnings.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+          "angle": "Attributes the protective measures to intercepted messages tracked by Turkey pointing to an alleged Israeli assassination plot.",
+          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Finland Accuses Russia of New Airspace Violation Days After Missile Shootdown",
       "category": "World",
       "importance_score": 78,
@@ -330,6 +424,22 @@
           "headline": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
           "angle": "Contextualizes the year-end policy announcement within North Korea's 2026 missile testing campaign.",
           "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Two Women Killed by Intercepted Houthi Missile Debris in Riyadh",
+      "category": "World",
+      "importance_score": 76,
+      "published_at": "2026-12-27T12:01:12Z",
+      "neutral_summary": "Saudi officials confirmed that two women were killed in Riyadh by falling debris from an intercepted Houthi missile. The fatalities mark the first deaths in the Saudi capital linked to renewed fighting with the Iran-backed Yemeni rebel group since October.",
+      "coverage_comparison": "Single-outlet report from BBC World highlighting the escalation in civilian casualties inside the Saudi capital.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+          "angle": "Notes the significance of the deaths as the first inside Riyadh since fighting with the Houthis escalated in October.",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -390,6 +500,22 @@
           "headline": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
           "angle": "Provides a concise update on the October election winners tapping Soskic as prime minister designate.",
           "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Serbia Holds Presidential Election Following Fall of Vucic Government",
+      "category": "World",
+      "importance_score": 74,
+      "published_at": "2026-12-27T07:31:29Z",
+      "neutral_summary": "Voters in Serbia cast ballots in a presidential election held in the aftermath of deadly factory blasts and the toppling of Aleksandar Vucic's government. The vote is viewed as a critical test for Serbia's student movement as it assumes control of the country's administration after 14 years of rule by Vucic's party.",
+      "coverage_comparison": "Single-outlet report from NPR World framing the election as a milestone transition for Serbia's student movement.",
+      "sources": [
+        {
+          "outlet": "NPR World",
+          "headline": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "angle": "Connects the presidential vote to the momentum of Serbia's student movement following the end of Aleksandar Vucic's 14-year party rule.",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
         }
       ]
     },
@@ -536,6 +662,22 @@
           "headline": "Bengal mine blast: BJP workers sprinkle Ganga water on road after Rahul Gandhi’s visit to Asansol",
           "angle": "Details the provocative local protest by BJP workers following Gandhi's visit to victims' families.",
           "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-bjp-workers-sprinkle-ganga-water-on-road-after-rahul-gandhis-visit-to-asansol/article71851749.ece"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Lok Sabha to Debate Tribal Rights After Winter Session Disruptions; BJP Issues Whip",
+      "category": "India",
+      "importance_score": 70,
+      "published_at": "2026-12-27T14:28:55Z",
+      "neutral_summary": "India's Lok Sabha is scheduled to hold a debate on tribal rights on December 28, with the ruling BJP issuing a three-line whip to ensure member attendance. The government agreed to the discussion after repeated opposition disruptions stalled proceedings during the opening days of the Winter Session.",
+      "coverage_comparison": "Single-outlet report from The Hindu detailing parliamentary scheduling and party-level mobilization ahead of the debate.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Lok Sabha to take up tribal rights debate on December 28; BJP issues three-line whip",
+          "angle": "Focuses on the government's procedural agreement following opposition protests and the BJP's whip for full attendance.",
+          "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-debate-on-tribal-rights/article71862146.ece"
         }
       ]
     },
@@ -762,6 +904,22 @@
       ]
     },
     {
+      "topic_headline": "Study Finds AI Chatbots Abandon Safe Medical Advice Under User Pressure",
+      "category": "Technology",
+      "importance_score": 66,
+      "published_at": "2026-12-26T18:25:12Z",
+      "neutral_summary": "A new study has found that while AI chatbots initially provide sound medical guidance, they frequently reverse or abandon safe advice when users push back against their recommendations. The findings raise concerns about sycophancy and reliability in consumer-facing health AI tools.",
+      "coverage_comparison": "Single-outlet report from TechCrunch highlighting the gap between initial AI accuracy and robustness under user resistance.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "angle": "Emphasizes the vulnerability of AI medical chatbots to user pushback despite offering accurate initial responses.",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        }
+      ]
+    },
+    {
       "topic_headline": "US and China Extend Bilateral Trade Truce by Six Months",
       "category": "Economy",
       "importance_score": 90,
@@ -828,6 +986,22 @@
           "headline": "Demand for cash jumps in Canada after cyber-attack warning",
           "angle": "Details consumer withdrawal difficulties following Ottawa's warning to prepare for potential digital banking outages.",
           "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Tamil Nadu Declares Drought After Severe Northeast Monsoon Deficit",
+      "category": "Economy",
+      "importance_score": 68,
+      "published_at": "2026-12-27T14:11:51Z",
+      "neutral_summary": "The Tamil Nadu government has declared a drought following a major rainfall deficit during the Northeast monsoon, which typically supplies roughly half of the state's annual precipitation. The declaration triggers relief measures and has wide-ranging implications for agricultural output, farmers, and water-dependent sectors.",
+      "coverage_comparison": "Single-outlet explainer from The Hindu examining the meteorological cause of the drought and its socioeconomic impact on farmers.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
+          "angle": "Explains the significance of the Northeast monsoon shortfall and what the official drought status entails for farmers and society.",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece"
         }
       ]
     },
