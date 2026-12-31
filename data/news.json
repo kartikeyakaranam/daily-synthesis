@@ -1,7 +1,7 @@
 {
-  "generated_at": "December 31, 2026 • 07:09 UTC",
-  "last_mode": "daily",
-  "editor_brief": "Global coverage today is dominated by escalating tensions following U.S. military strikes on Cuba and a fragile New Year ceasefire between Russia and Ukraine. Meanwhile, Washington enacted a sweeping ban on Chinese automobiles, India constituted its Fifth Delimitation Commission amid opposition pushback, and tech leaders faced scrutiny over AI safety, leaked executive remarks, and massive cyberattack losses.",
+  "generated_at": "December 31, 2026 • 15:35 UTC",
+  "last_mode": "refresh",
+  "editor_brief": "Midday developments are dominated by escalating military tensions between the United States and Iran, alongside a deadly avalanche in Himalayan Kashmir that has claimed dozens of lives. Elsewhere, a state-level inquiry in New Mexico has uncovered new failures in the Jeffrey Epstein case, while Turkey signals a potential return to the F-35 program and India faces localized protests and trade strikes.",
   "stories": [
     {
       "topic_headline": "U.S. Military Strikes on Cuba Spark International Condemnation and Domestic Debate",
@@ -80,6 +80,22 @@
       ]
     },
     {
+      "topic_headline": "Iran Warns It Is 'Locked and Loaded' Amid Reports Trump Weighs Major Strikes",
+      "category": "World",
+      "importance_score": 92,
+      "published_at": "2026-12-31T12:33:17Z",
+      "neutral_summary": "Iran has issued a stern warning that its forces are 'locked and loaded' following reports that U.S. President Donald Trump discussed resuming major combat operations during a Wednesday meeting. Global oil prices jumped more than 6% in response to the heightened threat of military escalation.",
+      "coverage_comparison": "BBC World is the sole outlet in this batch covering the immediate market and diplomatic fallout, linking Tehran's warning directly to both White House deliberations and the sharp spike in crude oil prices.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "angle": "Connects geopolitical brinkmanship between Washington and Tehran directly to the 6% surge in global oil prices.",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "Russia and Ukraine Observe Brief New Year Ceasefire Following Prisoner Swap",
       "category": "World",
       "importance_score": 92,
@@ -102,6 +118,34 @@
       ]
     },
     {
+      "topic_headline": "New Mexico Inquiry Details Unchecked Abuses at Epstein's Zorro Ranch",
+      "category": "World",
+      "importance_score": 85,
+      "published_at": "2026-12-31T13:55:28Z",
+      "neutral_summary": "A New Mexico legislative commission has released the findings of a first-of-its-kind state-level inquiry into Jeffrey Epstein's abuses at his Zorro Ranch property. The report sharply criticizes past law enforcement failures, alleging Epstein exploited sex offender registry loopholes and that a UK woman was trafficked to the ranch.",
+      "coverage_comparison": "BBC World leads with the specific allegation involving a trafficked UK woman and the historic nature of the state inquiry, while Al Jazeera focuses on Epstein's exploitation of registry loopholes and NPR World frames the report around missed investigative opportunities.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+          "angle": "Emphasizes the UK connection and notes the commission's scathing critique of past law enforcement failures.",
+          "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+          "angle": "Frames the New Mexico report as a chronicle of missed chances that allowed Epstein's abuse to go unchecked for years.",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
+          "angle": "Breaks down the report's core findings, highlighting how Epstein exploited sex offender registry loopholes.",
+          "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "U.S. Exits UNESCO, Leaving $757 Million in Unpaid Dues",
       "category": "World",
       "importance_score": 79,
@@ -114,6 +158,38 @@
           "headline": "Inside the US exit from UNESCO and the $757m left unpaid",
           "angle": "Emphasizes the $757 million debt and the geopolitical irony of leaving three years after rejoining to counter China.",
           "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Turkey Expects Return to U.S. F-35 Program After S-400 Removal",
+      "category": "World",
+      "importance_score": 78,
+      "published_at": "2026-12-31T11:29:04Z",
+      "neutral_summary": "Ankara has announced that it expects the United States to lift sanctions and reinstate Turkey into the F-35 fighter jet program now that Russian S-400 air defense systems have been removed from the country. The S-400 acquisition had previously triggered U.S. defense restrictions and strained NATO ties.",
+      "coverage_comparison": "Al Jazeera provides the sole report on this diplomatic shift, presenting it from Ankara's perspective as a straightforward expectation of sanctions relief following the removal of the Russian hardware.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Turkiye expects return to F-35 programme after removal of S-400s",
+          "angle": "Focuses on Ankara's expectation that Washington will lift restrictions now that the S-400 systems have left Turkish territory.",
+          "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Tour Bus Plunges Down Slope in Turkey, Killing 23",
+      "category": "World",
+      "importance_score": 74,
+      "published_at": "2026-12-31T11:08:35Z",
+      "neutral_summary": "A tour bus traveling to Georgia for New Year's celebrations crashed in Turkey, plunging 50 meters down a slope. The accident killed 23 people and left 25 others injured.",
+      "coverage_comparison": "BBC World is the only outlet in this cycle reporting the crash, delivering a concise factual account of the casualties and the passengers' holiday destination.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+          "angle": "Reports the casualty figures and notes the bus was bound for Georgia for New Year's celebrations.",
+          "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -230,6 +306,34 @@
       ]
     },
     {
+      "topic_headline": "Deadly Avalanche Buries Remote Kashmir Village, Killing Dozens",
+      "category": "India",
+      "importance_score": 90,
+      "published_at": "2026-12-31T13:29:33Z",
+      "neutral_summary": "A massive avalanche struck a remote village in Kashmir's Gurez Valley on Thursday, burying homes and triggering ongoing search and rescue operations. While initial reports cited at least 31 fatalities with dozens missing, an Indian minister later stated that at least 65 people had been killed in the disaster.",
+      "coverage_comparison": "NPR World and Al Jazeera lead with the higher death toll of at least 65 cited by an Indian minister, whereas BBC World's report cites an earlier figure of at least 31 dead and emphasizes ongoing rescue efforts for dozens still missing.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "angle": "Focuses on the active search and rescue operations and an earlier casualty count of 31 dead and dozens missing.",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "angle": "Highlights the official statement from an Indian minister confirming a higher death toll of at least 65 in Indian-controlled Kashmir.",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Dozens killed after avalanche buries village in Kashmir",
+          "angle": "Identifies the affected area specifically as Kashmir's Gurez Valley while reporting the at least 65 fatalities.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "topic_headline": "India Constitutes Fifth Delimitation Commission Amid Opposition Criticism",
       "category": "India",
       "importance_score": 84,
@@ -270,6 +374,22 @@
           "headline": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
           "angle": "Covers the initial discovery of the body, the lack of witnesses along the corridor, and ABVP demands for a time-bound inquiry.",
           "url": "https://www.thehindu.com/news/cities/Delhi/jnu-student-found-dead-with-head-injury-at-barak-hostel-police-probe-under-way/article71872087.ece"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Aspiring Teachers Protest in Prayagraj Over Alleged AI-Generated Exam Paper",
+      "category": "India",
+      "importance_score": 68,
+      "published_at": "2026-12-31T13:28:29Z",
+      "neutral_summary": "Hundreds of aspiring teachers have staged protests in the Indian city of Prayagraj over allegations that their examination question papers were generated by artificial intelligence. The demonstrations highlight growing friction over the use of automated tools in public recruitment testing.",
+      "coverage_comparison": "Al Jazeera highlights the story via a video newsfeed focusing on the scale of the student demonstrations and the novel AI angle, which is not covered by the other outlets in this batch.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Protests rock Indian city over ‘AI-generated exam paper’",
+          "angle": "Spotlights the intersection of public sector job protests in India and grievances over AI-generated testing materials.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss"
         }
       ]
     },
@@ -372,6 +492,22 @@
       ]
     },
     {
+      "topic_headline": "Prediction Market Kalshi Faces Scrutiny Over Alleged Edge for Select Players",
+      "category": "Technology",
+      "importance_score": 65,
+      "published_at": "2026-12-30T18:49:46Z",
+      "neutral_summary": "Prediction market platform Kalshi is facing scrutiny following a Wall Street Journal investigation suggesting that some participants hold a significant trading advantage over ordinary users. Kalshi maintains that its platform offers a fair playing field for all participants.",
+      "coverage_comparison": "TechCrunch summarizes the Wall Street Journal's findings with a consumer-focused tech lens, questioning whether the rapidly growing prediction market truly treats retail users fairly.",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "headline": "Is Kalshi stacked against the little guy?",
+          "angle": "Contrasts Kalshi's assurances of fairness with investigative reporting that certain players enjoy a major edge.",
+          "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+        }
+      ]
+    },
+    {
       "topic_headline": "XPeng CEO Predicts Humanoid Robots Will Outpace Car Profits Within Four Years",
       "category": "Technology",
       "importance_score": 64,
@@ -416,6 +552,22 @@
           "headline": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
           "angle": "Highlights the massive $647 million financial loss and earlier website shutdown resulting from the breach.",
           "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Indian Cotton Traders and Ginning Mills Plan Nationwide Strike Over GST Rules",
+      "category": "Economy",
+      "importance_score": 70,
+      "published_at": "2026-12-31T15:24:05Z",
+      "neutral_summary": "Cotton traders and ginning mills across India are preparing for a four-day nationwide strike beginning January 1. The industry groups are protesting a proposed self e-invoicing system under new Goods and Services Tax (GST) Reverse Charge Mechanism regulations, warning it will increase compliance burdens and operational hurdles.",
+      "coverage_comparison": "The Hindu provides dedicated domestic economic coverage, detailing the specific tax mechanism behind the dispute and the operational concerns raised by industry stakeholders.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Cotton traders, ginning mills gear up for four-day nationwide strike from January 1",
+          "angle": "Explains the industry's opposition to the new GST Reverse Charge Mechanism e-invoicing rules.",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/cotton-traders-ginning-mills-gear-up-for-four-day-nationwide-strike-from-january-1/article71877187.ece"
         }
       ]
     }
