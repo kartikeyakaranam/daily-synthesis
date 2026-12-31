@@ -1,437 +1,421 @@
 {
-  "generated_at": "December 30, 2026 • 07:08 UTC",
+  "generated_at": "December 31, 2026 • 07:09 UTC",
   "last_mode": "daily",
-  "editor_brief": "Geopolitical tensions dominate today's news as the United States faces widespread international condemnation at the UN over military strikes on Cuba while Washington and Havana offer conflicting accounts of diplomatic talks. Meanwhile, major cybersecurity and technology stories emerge alongside the Cuban crisis, including a significant AI code breach at Google, record North Korean cryptocurrency thefts, and shifting political and weather developments across India.",
+  "editor_brief": "Global coverage today is dominated by escalating tensions following U.S. military strikes on Cuba and a fragile New Year ceasefire between Russia and Ukraine. Meanwhile, Washington enacted a sweeping ban on Chinese automobiles, India constituted its Fifth Delimitation Commission amid opposition pushback, and tech leaders faced scrutiny over AI safety, leaked executive remarks, and massive cyberattack losses.",
   "stories": [
     {
-      "topic_headline": "US Military Strikes on Cuba Spark UN Condemnation, Diplomatic Rift, and Domestic Debate",
+      "topic_headline": "U.S. Military Strikes on Cuba Spark International Condemnation and Domestic Debate",
       "category": "World",
       "importance_score": 98,
-      "published_at": "2026-12-30T06:20:15Z",
-      "neutral_summary": "Following US military strikes on a naval shipyard in Havana, the United Nations Security Council held an emergency meeting where the UN chief and several nations criticized the action as a violation of international law. President Donald Trump suggested Iran may have supplied weaponry to Cuba and claimed Secretary of State Marco Rubio is holding talks with Cuban leaders, which Havana denied. Domestically, US Democrats are pushing a war powers measure to curb military funding while suspiciously timed Polymarket trades prior to the strikes have raised insider trading concerns.",
-      "coverage_comparison": "BBC World highlights the widening rift between the US and its European allies as well as congressional pushback from Democrats. NPR World emphasizes the stark contrast between international condemnation, celebratory reactions in Miami, daily life in Havana, and suspicious prediction-market trading. Al Jazeera focuses on the live diplomatic back-and-forth, noting Cuba's explicit denial of Trump's claims that talks are underway.",
+      "published_at": "2026-12-31T06:28:33Z",
+      "neutral_summary": "Following U.S. military strikes on a naval shipyard in Havana, Cuban President Miguel Díaz-Canel vowed defiance while President Donald Trump promised a 'free Cuba' to Latin American allies. International criticism from the UN and leaders like Brazil's president has mounted, alongside skepticism from lawmakers and experts regarding Washington's claims about Cuba's drone threat.",
+      "coverage_comparison": "NPR provides extensive on-the-ground, historical, and domestic U.S. political context, contrasting UN condemnation with celebrations in Miami and questioning the administration's drone justification. BBC focuses on Díaz-Canel's defiant rhetoric and the 2028 U.S. election implications for JD Vance and Marco Rubio, while Al Jazeera emphasizes Latin American pushback and argues in an opinion piece that Cuba will not mirror Venezuela.",
       "sources": [
         {
-          "outlet": "BBC World",
-          "headline": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-          "angle": "Focuses on Trump's justification for the strike and the UN chief's warning that it violated international law.",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+          "outlet": "Al Jazeera",
+          "headline": "Cuba is no Venezuela",
+          "angle": "Frames the strikes through a skeptical geopolitical lens, arguing the Trump administration cannot easily replicate its Venezuela strategy in Havana.",
+          "url": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+          "angle": "Highlights regional diplomatic pushback against Washington's stated justification for the military action.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss"
         },
         {
           "outlet": "BBC World",
-          "headline": "Cuba backlash puts distance between US and European allies",
-          "angle": "Examines how the emergency UN meeting exposed diplomatic friction between Washington and European partners.",
-          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+          "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+          "angle": "Examines how potential 2028 Republican presidential contenders must balance support for Trump's actions with an isolationist-leaning base.",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
         },
         {
           "outlet": "BBC World",
-          "headline": "Cubans tell of anxiety and fears over what could follow US strikes",
-          "angle": "Captures local uncertainty and fear in Cuba following the strike on the Havana shipyard.",
-          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+          "headline": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+          "angle": "Centers on the Cuban leadership's defiant response two days after the U.S. strike on a Havana shipyard.",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "outlet": "BBC World",
-          "headline": "Democrats push war powers measure after Trump's strikes on Cuba",
-          "angle": "Details domestic political opposition in the US Congress and threats to restrict military funding.",
-          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+          "outlet": "NPR World",
+          "headline": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+          "angle": "Notes growing congressional scrutiny over whether Cuba posed an imminent threat warranting military strikes.",
+          "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+          "angle": "Reports on Trump's vow to drive Communism out of the hemisphere during a meeting with regional allies.",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+          "angle": "Cites defense and regional experts casting doubt on the capabilities of Cuba's drone program.",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Five moments that defined the U.S.-Cuba relationship",
+          "angle": "Places the Havana strikes in historical context, comparing the escalation to early 1960s tensions.",
+          "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Historian shares what Cubans want for the island's future",
+          "angle": "Explores Cuban and Cuban-American perspectives on the island's future through an interview with historian Ada Ferrer.",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future"
         },
         {
           "outlet": "NPR World",
           "headline": "UN Condemns U.S. Strikes while Miami cheers",
-          "angle": "Contrasts growing global diplomatic criticism with supportive reactions among Cuban Americans in Miami.",
+          "angle": "Contrasts growing international condemnation at the UN with celebratory reactions among Cuban exiles in Miami.",
           "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
         },
         {
           "outlet": "NPR World",
           "headline": "Life goes on in Havana the day after",
-          "angle": "Profiles the working-class Casablanca neighborhood near the targeted shipyard amid ongoing basic shortages.",
+          "angle": "Focuses on daily life and existing shortages in Casablanca, the working-class Havana neighborhood near the targeted shipyard.",
           "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes"
-        },
-        {
-          "outlet": "NPR World",
-          "headline": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-          "angle": "Reports on US Ambassador Mike Waltz's defense of the strikes as homeland protection despite allied skepticism.",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
-        },
-        {
-          "outlet": "NPR World",
-          "headline": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-          "angle": "Investigates anomalous prediction-market bets placed hours before the missiles struck.",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
-        },
-        {
-          "outlet": "NPR World",
-          "headline": "U.S. strike on Cuba draws global criticism",
-          "angle": "Summarizes immediate international calls for restraint following the attack.",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-          "angle": "Highlights Cuba's denial of bilateral talks and rejection of US claims about offensive weapons.",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Trump says Rubio holding daily talks with Cuba after US strikes",
-          "angle": "Covers Trump's assertion that Secretary of State Marco Rubio is delivering US terms to Cuban officials.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
         }
       ]
     },
     {
-      "topic_headline": "Yemen's Houthis Claim Attacks on Saudi Energy Sites as Coalition Strikes Workshops",
+      "topic_headline": "Russia and Ukraine Observe Brief New Year Ceasefire Following Prisoner Swap",
+      "category": "World",
+      "importance_score": 92,
+      "published_at": "2026-12-31T06:49:42Z",
+      "neutral_summary": "A temporary New Year ceasefire between Russia and Ukraine appears to be holding after taking effect following a prisoner exchange. The brief truce, scheduled to last until the evening of January 1, comes immediately after deadly strikes by both sides.",
+      "coverage_comparison": "BBC emphasizes that the truce appears to be holding in the wake of recent deadly strikes, whereas Al Jazeera highlights the preceding prisoner swap as the immediate precursor to the brief pause in fighting.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "New year ceasefire between Russia and Ukraine appears to hold",
+          "angle": "Focuses on the stability of the truce and its expiration timeline on January 1 following deadly attacks.",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+          "angle": "Links the start of the temporary ceasefire directly to a prior prisoner exchange between the two nations.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "U.S. Exits UNESCO, Leaving $757 Million in Unpaid Dues",
+      "category": "World",
+      "importance_score": 79,
+      "published_at": "2026-12-31T05:07:34Z",
+      "neutral_summary": "The United States has exited UNESCO, leaving behind $757 million in unpaid financial obligations. The withdrawal occurs just three years after Washington rejoined the United Nations cultural and educational agency in an effort to counter China's influence.",
+      "coverage_comparison": "Al Jazeera frames the exit around the massive financial shortfall left behind and the reversal of Washington's recent diplomatic strategy to counterbalance China.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Inside the US exit from UNESCO and the $757m left unpaid",
+          "angle": "Emphasizes the $757 million debt and the geopolitical irony of leaving three years after rejoining to counter China.",
+          "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Al Jazeera Cameraman Killed in Drone Strike on Hotel in Sudan",
       "category": "World",
       "importance_score": 74,
-      "published_at": "2026-12-30T02:30:36Z",
-      "neutral_summary": "Yemen's Houthi movement claimed responsibility for attacks on Saudi energy facilities and issued warnings regarding Red Sea ports. In response, the Saudi-led coalition stated it conducted strikes against Houthi ballistic missile and drone workshops inside Yemen.",
-      "coverage_comparison": "Single-outlet report from Al Jazeera balancing claims from both the Houthi movement and the Saudi-led coalition.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-          "angle": "Reports on renewed cross-border escalation between Houthi forces and the Saudi-led coalition.",
-          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Sudan's War in 2026 Marked by Drone Casualties, Surge in Food Costs, and Mass Aid Needs",
-      "category": "World",
-      "importance_score": 70,
-      "published_at": "2026-12-30T05:46:39Z",
-      "neutral_summary": "A year-end assessment of Sudan's ongoing conflict reveals that drone strikes caused the highest number of confirmed civilian deaths in 2026. Meanwhile, food prices have nearly quadrupled and 33.7 million people across the country are now in need of humanitarian assistance.",
-      "coverage_comparison": "Single-outlet analytical report from Al Jazeera quantifying the human and economic toll of Sudan's war in 2026.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-          "angle": "Uses statistical data to illustrate the devastating impact of drone warfare and soaring food inflation.",
-          "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Mongolia Enthrones 11-Year-Old Boy as Top Buddhist Leader Amid Chinese Criticism",
-      "category": "World",
-      "importance_score": 70,
-      "published_at": "2026-12-30T02:07:07Z",
-      "neutral_summary": "An 11-year-old boy recognized by the Dalai Lama in 2023 has been formally enthroned as Mongolia's top Buddhist spiritual leader in the Bogd lineage. The ceremony has drawn criticism from Beijing, underscoring the ongoing geopolitical dispute between China and the Dalai Lama over the selection of Tibetan Buddhist leaders.",
-      "coverage_comparison": "BBC World emphasizes the religious lineage and the Dalai Lama's earlier recognition of the child, while NPR World foregrounds China's criticism and the broader political struggle over Buddhist succession.",
+      "published_at": "2026-12-31T06:32:41Z",
+      "neutral_summary": "Al Jazeera cameraman Al-Tayeb Hassan was killed in a drone strike on a hotel in Sudan, according to the network. The fatal strike occurred amid reports of multiple explosions across the city of Gedaref.",
+      "coverage_comparison": "BBC World reports the death based on Al Jazeera's confirmation, situating the hotel strike within broader reports of explosions across Gedaref.",
       "sources": [
         {
           "outlet": "BBC World",
-          "headline": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-          "angle": "Focuses on the child's recognition by the Dalai Lama and his place in the Bogd lineage.",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+          "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "angle": "Reports the killing of journalist Al-Tayeb Hassan and notes wider explosions in Gedaref city.",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Over 30 Christians Beheaded in Mozambique Attacks, Bishop Says",
+      "category": "World",
+      "importance_score": 73,
+      "published_at": "2026-12-31T01:16:09Z",
+      "neutral_summary": "More than 30 Christians were beheaded in recent attacks in Mozambique, according to a local bishop. The killings have prompted widespread international condemnation.",
+      "coverage_comparison": "BBC World relies on the bishop's account for the casualty figure and notes the global diplomatic condemnation that followed.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Bishop says more than 30 Christians beheaded in Mozambique",
+          "angle": "Conveys the scale of the violence via a local church leader and highlights international condemnation.",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Antonio Guterres Bids Farewell as UN Secretary-General",
+      "category": "World",
+      "importance_score": 72,
+      "published_at": "2026-12-31T04:54:22Z",
+      "neutral_summary": "United Nations Secretary-General Antonio Guterres has delivered his farewell message as he concludes his tenure at the helm of the global body. His departure marks a leadership transition at the UN amid ongoing international conflicts and funding challenges.",
+      "coverage_comparison": "Al Jazeera presents Guterres's departure in a video newsfeed format, marking the end of his term.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Antonio Guterres bids farewell as the UN Secretary-General",
+          "angle": "Marks the ceremonial conclusion of Guterres's tenure as the head of the United Nations.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "UNIFIL Peacekeeping Mandate in Lebanon Ends with Withdrawal Set for 2027",
+      "category": "World",
+      "importance_score": 71,
+      "published_at": "2026-12-31T03:03:33Z",
+      "neutral_summary": "UN Secretary-General Antonio Guterres praised the UNIFIL peacekeeping mission in Lebanon as its formal mandate came to an end. Despite the mandate's expiration, peacekeepers will complete their phased withdrawal from Lebanon by the end of 2027.",
+      "coverage_comparison": "Al Jazeera highlights Guterres's commendation of the mission while clarifying the extended 2027 timeline for full withdrawal.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+          "angle": "Focuses on the end of UNIFIL's mandate and the logistics of its upcoming withdrawal through 2027.",
+          "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Papuan Leaders Urge Peace Talks After Riots Kill at Least 62 in Indonesia",
+      "category": "World",
+      "importance_score": 70,
+      "published_at": "2026-12-31T02:33:12Z",
+      "neutral_summary": "Papuan leaders are calling for peace negotiations after recent riots killed at least 62 people in Indonesia's Papua region. The latest outbreak of violence is rooted in a decades-long conflict dating back to the end of Dutch colonial rule.",
+      "coverage_comparison": "Al Jazeera contextualizes the 62 deaths within the long-running post-colonial struggle in Papua and amplifies calls for dialogue.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
+          "angle": "Connects the recent deadly riots to historical grievances since the end of Dutch rule and highlights calls for peace talks.",
+          "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Brazil Supreme Court Justice Rejects Bolsonaro's Sentence Reduction Bid",
+      "category": "World",
+      "importance_score": 69,
+      "published_at": "2026-12-31T02:27:02Z",
+      "neutral_summary": "Brazilian Supreme Court Justice Alexandre de Moraes has rejected former President Jair Bolsonaro's request to reduce his 27-year prison sentence. Bolsonaro had sought to lower the term to 22 years under a newly enacted law.",
+      "coverage_comparison": "Al Jazeera reports the judicial denial straightforwardly, noting the specific legal mechanism Bolsonaro's team tried to invoke.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+          "angle": "Details Justice Alexandre de Moraes's refusal to apply a new law to shorten Bolsonaro's 27-year sentence.",
+          "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "California Postpones Rose Parade for First Time in 137-Year History Due to Storm",
+      "category": "World",
+      "importance_score": 66,
+      "published_at": "2026-12-31T02:19:56Z",
+      "neutral_summary": "California's iconic New Year's Day Rose Parade has been postponed due to a relentless storm. It marks the first weather-related postponement in the flower-float parade's 137-year history.",
+      "coverage_comparison": "BBC World emphasizes the historic nature of the weather disruption, noting the parade's unbroken 137-year streak.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "California's Rose Parade postponed for first time ever over relentless storm",
+          "angle": "Focuses on the unprecedented weather cancellation of a 137-year-old American New Year's tradition.",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "India Constitutes Fifth Delimitation Commission Amid Opposition Criticism",
+      "category": "India",
+      "importance_score": 84,
+      "published_at": "2026-12-31T06:53:23Z",
+      "neutral_summary": "The Indian government has constituted the Fifth Delimitation Commission to redraw Lok Sabha and Assembly constituencies, chaired by retired Supreme Court judge Satish Chandra Sharma with Chief Election Commissioner Gyanesh Kumar as an ex-officio member. While government sources defended the serving CEC's inclusion as a longstanding norm, the Congress party criticized the panel as a 'pre-cooked exercise.'",
+      "coverage_comparison": "The Hindu covers both the government's procedural defense of the commission's composition and the Congress party's political objection, linking the timing to Parliament's recent approval of the 33% women's quota legislation.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "headline": "Serving CEC on delimitation panel has been norm since Independence, say government sources",
+          "angle": "Presents the government's rationale and historical precedent for including the serving Chief Election Commissioner on the panel.",
+          "url": "https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece"
         },
         {
-          "outlet": "NPR World",
-          "headline": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-          "angle": "Highlights the political tension between China and the Dalai Lama over Tibetan Buddhist leadership.",
-          "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+          "outlet": "The Hindu",
+          "headline": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
+          "angle": "Highlights the opposition's skepticism toward the commission's independence and notes its connection to the 2029 women's quota rollout.",
+          "url": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece"
         }
       ]
     },
     {
-      "topic_headline": "Severe Storms Kill Four in US Northeast as West Coast Prepares for Rough Weather",
-      "category": "World",
-      "importance_score": 58,
-      "published_at": "2026-12-30T02:28:36Z",
-      "neutral_summary": "Severe winter storms have killed four people in the northeastern United States, causing widespread power outages and flooded roads across regions still recovering from earlier bad weather. Meanwhile, forecasters warn that the US West Coast is bracing for its own bout of severe weather.",
-      "coverage_comparison": "Single-outlet report from BBC World tracking the coast-to-coast impact of late-December US storms.",
+      "topic_headline": "JNU Student Murdered in Hostel Room; Roommate Arrested and Confesses",
+      "category": "India",
+      "importance_score": 72,
+      "published_at": "2026-12-31T07:03:15Z",
+      "neutral_summary": "A third-year B.Tech student from Andhra Pradesh, Ravi Teja, was found murdered with a head injury inside his room at Jawaharlal Nehru University's Barak Hostel. Police subsequently arrested his 20-year-old roommate, who confessed to killing him with dumbbells following a month of frequent arguments and physical altercations.",
+      "coverage_comparison": "The Hindu's initial report focused on the mystery of no weapon being recovered, silent corridors, and ABVP student protests, while its follow-up details the roommate's arrest, confession, and the alleged dispute over room access.",
       "sources": [
         {
-          "outlet": "BBC World",
-          "headline": "Four dead after storms in US northeast as West Coast braces for severe weather",
-          "angle": "Highlights fatalities, infrastructure disruptions in the Northeast, and incoming West Coast risks.",
-          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "One Killed, Five Injured in California Sikh Temple Shooting",
-      "category": "World",
-      "importance_score": 56,
-      "published_at": "2026-12-29T14:27:41Z",
-      "neutral_summary": "A shooting at a Sikh temple in California left one person dead and five others injured. Local police stated that the incident appears to be isolated and that there is currently no evidence indicating the Sikh community was intentionally targeted.",
-      "coverage_comparison": "Single-outlet report from BBC World relaying initial casualty figures and police assessments of motive.",
-      "sources": [
+          "outlet": "The Hindu",
+          "headline": "JNU hostel murder: Roommate arrested; confesses to killing Andhra student with dumbbells after month of fights",
+          "angle": "Details the police breakthrough, the accused roommate's confession, and the history of altercations leading to the attack.",
+          "url": "https://www.thehindu.com/news/cities/Delhi/jnu-murder-roommate-confesses-to-killing-btech-student-with-dumbbells-after-month-of-frequent-fights/article71875148.ece"
+        },
         {
-          "outlet": "BBC World",
-          "headline": "One dead and five injured after California Sikh temple shooting",
-          "angle": "Notes police statements that the attack appears isolated rather than a targeted hate crime.",
-          "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+          "outlet": "The Hindu",
+          "headline": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
+          "angle": "Covers the initial discovery of the body, the lack of witnesses along the corridor, and ABVP demands for a time-bound inquiry.",
+          "url": "https://www.thehindu.com/news/cities/Delhi/jnu-student-found-dead-with-head-injury-at-barak-hostel-police-probe-under-way/article71872087.ece"
         }
       ]
     },
     {
-      "topic_headline": "US Arrests Businessman Accused of Bribery Linked to Venezuela's Maduro",
-      "category": "World",
-      "importance_score": 55,
-      "published_at": "2026-12-30T01:13:25Z",
-      "neutral_summary": "United States authorities have arrested Walid Badih El Hage, a businessman with alleged ties to former Venezuelan leader Nicolas Maduro. The US Department of Justice has charged him with bribery to secure government contracts during Maduro's tenure.",
-      "coverage_comparison": "Single-outlet report from Al Jazeera detailing the DOJ bribery charges.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-          "angle": "Focuses on the DOJ's bribery allegations tied to contracts awarded under Maduro.",
-          "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Truck Crash in Central Nigeria Kills at Least 41 People",
-      "category": "World",
-      "importance_score": 54,
-      "published_at": "2026-12-30T04:05:12Z",
-      "neutral_summary": "At least 41 people have died after a truck carrying livestock, goods, and more than 100 passengers crashed in central Nigeria.",
-      "coverage_comparison": "Single-outlet newsfeed report from Al Jazeera on the fatal road accident.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "At least 41 killed in truck crash in central Nigeria",
-          "angle": "Reports the death toll and the overloaded condition of the vehicle carrying both passengers and cargo.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Adoption Rights Campaigner Philomena Lee Dies",
-      "category": "World",
-      "importance_score": 50,
-      "published_at": "2026-12-30T05:07:00Z",
-      "neutral_summary": "Philomena Lee, the Irish adoption rights campaigner whose decades-long search for the son she was forced to give up inspired the Oscar-nominated film Philomena, has died. Her advocacy helped drive real-world reforms for adoptees and birth mothers.",
-      "coverage_comparison": "Single-outlet obituary from BBC World highlighting her personal story and lasting policy impact.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Adoption rights campaigner Philomena Lee dies",
-          "angle": "Celebrates her advocacy legacy and the cultural impact of her life story.",
-          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Indian Parliament Debates Disruptions as Government Warns El Nino Threatens Rabi Crops",
+      "topic_headline": "Madurai Central Prison Normalcy Restored After Riot as Political Criticism Mounts",
       "category": "India",
       "importance_score": 68,
-      "published_at": "2026-12-30T07:02:04Z",
-      "neutral_summary": "On the seventh day of India's Parliament Winter Session, Lok Sabha Speaker Om Birla warned he would name MPs who disrupt proceedings during obituary references. Separately, the government informed Parliament that very strong El Nino conditions persisting through March-May 2027 could adversely affect Rabi season wheat, mustard, and lentil crops.",
-      "coverage_comparison": "Single-outlet live coverage from The Hindu combining procedural warnings from the Speaker with critical agricultural forecasts.",
+      "published_at": "2026-12-31T06:51:17Z",
+      "neutral_summary": "Order has been restored at Madurai Central Prison, with remand block cells unlocked under police reinforcement following recent inmate riots. In the political fallout, BJP leader Nainar Nagenthran accused the TVK-led Tamil Nadu government of administrative failure and demanded Chief Minister C. Joseph Vijay's resignation.",
+      "coverage_comparison": "The Hindu separates the operational update on police reinforcements and cell reopenings from the sharp partisan attack by opposition leader Nainar Nagenthran.",
       "sources": [
         {
           "outlet": "The Hindu",
-          "headline": "Parliament Winter Session Day 7 LIVE: Will name MPs who disrupt House during obituary references, says Speaker Om Birla",
-          "angle": "Covers parliamentary discipline warnings alongside government disclosures on El Nino's threat to winter crops.",
-          "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Lakshadweep Residents Protest Cargo Regulations as Shop Shelves Empty",
-      "category": "India",
-      "importance_score": 65,
-      "published_at": "2026-12-30T06:05:55Z",
-      "neutral_summary": "Residents in India's union territory of Lakshadweep are protesting after new regulations imposed by the BJP-appointed administrator disrupted supply chains and left shop shelves empty. The rules mandate additional clearances for boats transporting goods to the islands.",
-      "coverage_comparison": "Single-outlet report from Al Jazeera highlighting local protests and the administrative origin of the cargo curbs.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
-          "angle": "Links the supply shortages directly to new boat clearance rules enacted by the island administrator.",
-          "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Telangana Assembly Adopts Resolution Opposing Centre's Delimitation Legislation",
-      "category": "India",
-      "importance_score": 64,
-      "published_at": "2026-12-30T05:58:33Z",
-      "neutral_summary": "The Telangana Legislative Assembly has adopted a resolution calling for the rollback of the central government's delimitation legislation. Chief Minister A. Revanth Reddy moved the resolution, warning that the proposed exercise would create inequalities among Indian states.",
-      "coverage_comparison": "Single-outlet report from The Hindu focusing on state-level legislative pushback against federal constituency redrawing.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "headline": "Telangana opposes delimitation by the Centre as CM moves resolution seeking its roll back",
-          "angle": "Highlights Chief Minister Reddy's argument that delimitation will disadvantage certain states.",
-          "url": "https://www.thehindu.com/news/national/telangana/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation/article71871452.ece"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Severe Snowfall and Avalanche Leave Five Missing in Himachal Pradesh",
-      "category": "India",
-      "importance_score": 60,
-      "published_at": "2026-12-30T06:19:14Z",
-      "neutral_summary": "Heavy snowfall in Himachal Pradesh has triggered an avalanche in Chamba district that left five people missing and forced the closure of 326 roads across the state. Authorities have issued a red alert for avalanches in Lahaul and Spiti district and closed all government and private educational institutions.",
-      "coverage_comparison": "Single-outlet report from The Hindu detailing emergency alerts, road closures, and search efforts.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "headline": "Himachal snowfall: Five missing in Chamba avalanche; 326 roads closed across State",
-          "angle": "Focuses on the immediate human impact, transport disruptions, and district-level red alerts.",
-          "url": "https://www.thehindu.com/news/national/himachal-pradesh/himachal-pradesh-snowfall-avalanche-chamba-alert-lahaul-spiti/article71871518.ece"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Over 1.12 Crore Names Added to Uttar Pradesh Voter Roll During Revision",
-      "category": "India",
-      "importance_score": 52,
-      "published_at": "2026-12-30T06:32:02Z",
-      "neutral_summary": "Uttar Pradesh's Chief Electoral Officer announced that at least 1.12 crore names were added to the state's voter list during the claims and objections period. The Special Summary Revision 2027 began on November 17 with the publication of the draft electoral roll.",
-      "coverage_comparison": "Single-outlet report from The Hindu citing official electoral revision figures.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "headline": "At least 1.12 crore names added to U.P. voter list during claims and objections period: CEO",
-          "angle": "Provides official statistics on voter additions under the Special Summary Revision 2027.",
-          "url": "https://www.thehindu.com/news/national/uttar-pradesh/at-least-112-crore-names-added-to-up-voter-list-during-claims-and-objections-period-ceo/article71871612.ece"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Google Reports Theft of Cutting-Edge Gemini AI Code in Christmas Cyberattack",
-      "category": "Technology",
-      "importance_score": 85,
-      "published_at": "2026-12-30T06:03:52Z",
-      "neutral_summary": "Google disclosed that hackers stole proprietary code from its Gemini artificial intelligence models during a breach over the Christmas period. The incident is part of a broader surge in cyberattacks targeting advanced AI systems and has prompted calls for greater transparency regarding the scope of the compromise.",
-      "coverage_comparison": "BBC World places the breach within a wider trend of cyberattacks linked to the rise of advanced AI systems, whereas Al Jazeera specifically names the Gemini AI models and notes growing demands for Google to clarify the nature of the theft.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Google says cutting-edge AI code stolen in Christmas hack",
-          "angle": "Frames the breach as part of an escalating wave of cyberattacks tied to advanced AI development.",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+          "headline": "Madurai Central Prison riot: Normality returns, cells unlocked in remand blocks",
+          "angle": "Provides an administrative and security update on the return to normalcy inside the prison.",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/madurai-central-prison-riot-normality-returns-cells-unlocked-in-remand-blocks/article71875151.ece"
         },
         {
-          "outlet": "Al Jazeera",
-          "headline": "Google says hackers stole code from Gemini AI models",
-          "angle": "Focuses on the specific targeting of Gemini models and calls for clearer disclosure from Google.",
-          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
+          "outlet": "The Hindu",
+          "headline": "Madurai Central Prison riots expose TVK-led government’s administrative failure: Nainar Nagenthran",
+          "angle": "Highlights opposition demands for the Chief Minister's resignation over perceived law-and-order failures.",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/madurai-central-prison-riots-expose-tvk-led-governments-administrative-failure-nainar-nagenthran/article71875244.ece"
         }
       ]
     },
     {
-      "topic_headline": "North Korea Stole Record $7 Billion in Cryptocurrency in 2026, Seoul Says",
-      "category": "Technology",
-      "importance_score": 76,
-      "published_at": "2026-12-30T04:59:25Z",
-      "neutral_summary": "South Korea's intelligence agency reported that North Korean hackers stole a record $7 billion in cryptocurrency over the course of 2026, including a major October heist targeting Binance. Seoul also warned that Pyongyang is preparing to deploy AI-driven cyberattacks in the coming year.",
-      "coverage_comparison": "Single-outlet report from Al Jazeera detailing South Korean intelligence findings and future AI-enabled cyber threats.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-          "angle": "Highlights the record scale of the 2026 thefts and Seoul's warning about upcoming AI-driven attacks.",
-          "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Megaspeed Faces Criminal Charges in Singapore Over $162M Nvidia Chip Transfer",
-      "category": "Technology",
-      "importance_score": 66,
-      "published_at": "2026-12-28T21:24:37Z",
-      "neutral_summary": "Singaporean authorities have filed criminal charges against Megaspeed over the alleged illegal transfer of approximately $162 million worth of servers containing Nvidia chips. The prosecution is separate from an ongoing US export investigation, with the company scheduled to return to court in late February.",
-      "coverage_comparison": "Single-outlet report from TechCrunch detailing the legal escalation in Singapore regarding restricted AI hardware.",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "headline": "Megaspeed now faces criminal charges in Singapore",
-          "angle": "Emphasizes the criminal charges in Singapore as distinct from the parallel US export-control probe.",
-          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "AI Sector Faces 2027 Shifts: Falling Usage Costs, Security Risks, and Internal Doubts",
-      "category": "Technology",
+      "topic_headline": "Madhya Pradesh Leads India with 65 Tiger Deaths in 2026",
+      "category": "India",
       "importance_score": 65,
-      "published_at": "2026-12-30T00:02:26Z",
-      "neutral_summary": "Industry reports ahead of 2027 point to growing tension between public optimism and operational realities in artificial intelligence. While private remarks by Meta's chief AI officer diverged from the company's sunny public narrative, analysts predict AI usage will become cheaper even as building frontier models grows costlier, infrastructure consolidates, and cybersecurity demands rise.",
-      "coverage_comparison": "TechCrunch provides a multi-angle look at the AI industry, contrasting Meta's internal skepticism with broader 2027 forecasts on pricing, startup competition against OpenAI, and worker cybersecurity challenges.",
+      "published_at": "2026-12-31T07:01:42Z",
+      "neutral_summary": "Madhya Pradesh recorded 65 tiger deaths in 2026, the highest of any Indian state, followed by Maharashtra and Tamil Nadu. According to National Tiger Conservation Authority data, however, nationwide tiger fatalities in 2026 remain lower than the 174 deaths recorded in 2025.",
+      "coverage_comparison": "The Hindu balances the state-level concern in Madhya Pradesh against the broader national trend showing a year-over-year decline in tiger mortality.",
       "sources": [
         {
-          "outlet": "TechCrunch",
-          "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-          "angle": "Reveals a gap between Meta's public AI messaging and private assessments by Alexandr Wang.",
-          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+          "outlet": "The Hindu",
+          "headline": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
+          "angle": "Cites NTCA figures to highlight Madhya Pradesh's top ranking while noting a national decrease compared to 2025.",
+          "url": "https://www.thehindu.com/news/national//article71875600.ece"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Analysts and Investors Forecast Rising AI Spending and Shifting Economics in 2027",
+      "category": "Technology",
+      "importance_score": 78,
+      "published_at": "2026-12-31T05:52:50Z",
+      "neutral_summary": "Experts, investors, and investment banks predict that artificial intelligence spending will continue to surge in 2027 alongside wider workplace deployment of AI agents. Industry observers also anticipate that AI will become cheaper for end-users while infrastructure consolidation and rising development costs put pricing pressure on frontier labs.",
+      "coverage_comparison": "Al Jazeera focuses on macroeconomic spending forecasts, workplace agent adoption, and heightened security threats, whereas TechCrunch examines the divergence between falling inference prices for users and escalating build costs for AI labs.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "AI in 2027: What experts and investment banks predict",
+          "angle": "Summarizes investment bank and expert projections on surging AI capital expenditure, workplace agents, and security risks.",
+          "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss"
         },
         {
           "outlet": "TechCrunch",
           "headline": "AI will get cheaper to use, and pricier to build, in 2027",
-          "angle": "Predicts falling inference prices alongside rising capital costs and consolidation among frontier labs.",
+          "angle": "Focuses on venture and founder perspectives regarding infrastructure consolidation and margin pressure on frontier AI labs.",
           "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
-        },
-        {
-          "outlet": "TechCrunch",
-          "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
-          "angle": "Examines how AI is pressuring junior developers while increasing demand for cybersecurity defenders.",
-          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
-        },
-        {
-          "outlet": "TechCrunch",
-          "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-          "angle": "Offers strategic advice for startups competing as major labs expand into adjacent markets.",
-          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
         }
       ]
     },
     {
-      "topic_headline": "Australian Magazine Pulls Award-Winning Writer's Stories Over AI Allegations",
+      "topic_headline": "Meta AI Chief Apologizes After Leaked Audio Reveals Slur and Critical Remarks",
       "category": "Technology",
-      "importance_score": 48,
-      "published_at": "2026-12-30T05:09:28Z",
-      "neutral_summary": "An Australian literary journal has removed published stories by award-winning writer Kailum Graves following allegations that the works were generated using artificial intelligence. The magazine described the claims as troubling.",
-      "coverage_comparison": "Single-outlet report from BBC World illustrating growing friction over AI-generated content in literary publishing.",
+      "importance_score": 76,
+      "published_at": "2026-12-30T15:32:19Z",
+      "neutral_summary": "Meta's chief AI officer Alexandr Wang apologized after leaked audio captured him using a slur and calling humans 'stupid.' Wang stated that his remarks were taken out of context, though the leak exposed a sharp contrast between Meta's optimistic public messaging on AI and private executive assessments.",
+      "coverage_comparison": "BBC World leads with Wang's apology and his claim that the audio was taken out of context, while TechCrunch contrasts his private cynicism with Meta's sunny public narrative about AI.",
       "sources": [
         {
           "outlet": "BBC World",
-          "headline": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-          "angle": "Focuses on the literary journal's decision to retract the work amid AI authorship concerns.",
-          "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
+          "headline": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "angle": "Focuses on the specific offensive language in the leak and Wang's subsequent public apology.",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "TechCrunch",
+          "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "angle": "Frames the leak as a credibility gap between Meta's public AI optimism and internal executive candor.",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
         }
       ]
     },
     {
-      "topic_headline": "China Likely to Prioritize US Trade Stability Despite Export-Control Rhetoric",
-      "category": "Economy",
-      "importance_score": 62,
-      "published_at": "2026-12-29T10:00:00Z",
-      "neutral_summary": "A former longtime Chinese envoy to the United States indicated that Beijing is likely to push back against proposed US technology export-control bills while seeking to preserve overall stability in bilateral relations.",
-      "coverage_comparison": "Single-outlet interview from NPR World offering diplomatic insight into Beijing's measured response to US tech restrictions.",
+      "topic_headline": "Snapchat Owner Agrees to Up to $500 Million U.S. Child Safety Settlement",
+      "category": "Technology",
+      "importance_score": 75,
+      "published_at": "2026-12-30T18:02:06Z",
+      "neutral_summary": "Snapchat's parent company has agreed to pay up to $500 million to settle U.S. child safety claims. As part of the agreement, the platform will roll out new protections, including daily screen-time limits for teenagers in certain U.S. states.",
+      "coverage_comparison": "BBC World pairs the financial size of the settlement with the concrete product changes, such as teen screen-time limits, mandated by the agreement.",
       "sources": [
         {
-          "outlet": "NPR World",
-          "headline": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-          "angle": "Suggests Beijing values relationship stability over escalation despite opposing US tech export curbs.",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response"
+          "outlet": "BBC World",
+          "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "angle": "Details both the up to $500 million settlement figure and the new teen screen-time restrictions.",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "topic_headline": "XPeng Sees Robotics Outpacing Auto Profits as Nvidia Expands AI and Robotics Bets",
-      "category": "Economy",
-      "importance_score": 58,
+      "topic_headline": "XPeng CEO Predicts Humanoid Robots Will Outpace Car Profits Within Four Years",
+      "category": "Technology",
+      "importance_score": 64,
       "published_at": "2026-12-29T20:15:00Z",
-      "neutral_summary": "XPeng CEO He Xiaopeng stated that the company's humanoid robotics division could become more profitable than its automotive business within three to four years. The outlook aligns with massive capital flows into physical AI, including Nvidia's investments in more than 100 AI and robotics startups since 2023.",
-      "coverage_comparison": "TechCrunch pairs executive profitability projections from a Chinese EV maker with a broader analysis of Nvidia's venture-style investments across AI labs and robotics.",
+      "neutral_summary": "XPeng founder and CEO He Xiaopeng stated that he expects the company's humanoid robotics division to generate more profit than its automotive business within three to four years. The projection underscores growing commercial ambition among electric vehicle makers pivoting toward embodied AI.",
+      "coverage_comparison": "TechCrunch draws on an exclusive interview with XPeng's CEO to spotlight how EV manufacturers are positioning robotics as a primary profit driver.",
       "sources": [
         {
           "outlet": "TechCrunch",
           "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
-          "angle": "Reports on XPeng's three-to-four-year timeline for humanoid robotics profitability.",
+          "angle": "Highlights He Xiaopeng's bold financial timeline for humanoid robotics overtaking XPeng's core car business.",
           "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
-        },
+        }
+      ]
+    },
+    {
+      "topic_headline": "Trump Signs Legislation Banning Chinese Vehicles from U.S. Market",
+      "category": "Economy",
+      "importance_score": 88,
+      "published_at": "2026-12-31T05:26:06Z",
+      "neutral_summary": "U.S. President Donald Trump has signed legislation banning Chinese cars from the American market. The measure marks one of Washington's most significant interventions in the automotive sector in decades, driven by national security and domestic employment concerns.",
+      "coverage_comparison": "Covered solely by BBC World in this cycle, the report frames the ban as a historic trade and industrial policy shift aimed at protecting U.S. jobs and national security.",
+      "sources": [
         {
-          "outlet": "TechCrunch",
-          "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-          "angle": "Catalogs how Nvidia has deployed its earnings into over 100 startups in AI and robotics.",
-          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+          "outlet": "BBC World",
+          "headline": "Trump signs legislation to ban Chinese cars from US market",
+          "angle": "Highlights the historic scale of the automotive ban and attributes it to Washington's national security and labor concerns.",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Woolworths Reports $647 Million Financial Hit from Cyberattack",
+      "category": "Economy",
+      "importance_score": 76,
+      "published_at": "2026-12-31T01:52:39Z",
+      "neutral_summary": "Australian supermarket giant Woolworths disclosed that a recent cyberattack cost the company $647 million. The retailer was forced to shut down its website earlier this month after hackers breached its systems.",
+      "coverage_comparison": "BBC World reports the financial toll straight from the retailer's disclosure, underscoring the operational disruption caused by the website shutdown.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+          "angle": "Highlights the massive $647 million financial loss and earlier website shutdown resulting from the breach.",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
