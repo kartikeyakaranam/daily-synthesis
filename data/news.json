@@ -1,573 +1,437 @@
 {
-  "generated_at": "December 31, 2026 • 15:35 UTC",
-  "last_mode": "refresh",
-  "editor_brief": "Midday developments are dominated by escalating military tensions between the United States and Iran, alongside a deadly avalanche in Himalayan Kashmir that has claimed dozens of lives. Elsewhere, a state-level inquiry in New Mexico has uncovered new failures in the Jeffrey Epstein case, while Turkey signals a potential return to the F-35 program and India faces localized protests and trade strikes.",
+  "generated_at": "January 01, 2027 • 07:32 UTC",
+  "last_mode": "daily",
+  "editor_brief": "As the world welcomes 2027, geopolitical tensions dominate the headlines following US military strikes on Cuba, escalating trade tariffs, and a fragile New Year ceasefire between Russia and Ukraine. Meanwhile, a deadly avalanche in Indian-controlled Kashmir has prompted massive rescue operations, while severe winter storms batter California and the technology sector reckons with both rapid AI investment and high-profile setbacks.",
   "stories": [
     {
-      "topic_headline": "U.S. Military Strikes on Cuba Spark International Condemnation and Domestic Debate",
+      "topic_headline": "International Fallout and Domestic Scrutiny Grow After US Military Strikes on Cuba",
       "category": "World",
-      "importance_score": 98,
-      "published_at": "2026-12-31T06:28:33Z",
-      "neutral_summary": "Following U.S. military strikes on a naval shipyard in Havana, Cuban President Miguel Díaz-Canel vowed defiance while President Donald Trump promised a 'free Cuba' to Latin American allies. International criticism from the UN and leaders like Brazil's president has mounted, alongside skepticism from lawmakers and experts regarding Washington's claims about Cuba's drone threat.",
-      "coverage_comparison": "NPR provides extensive on-the-ground, historical, and domestic U.S. political context, contrasting UN condemnation with celebrations in Miami and questioning the administration's drone justification. BBC focuses on Díaz-Canel's defiant rhetoric and the 2028 U.S. election implications for JD Vance and Marco Rubio, while Al Jazeera emphasizes Latin American pushback and argues in an opinion piece that Cuba will not mirror Venezuela.",
+      "importance_score": 95,
+      "published_at": "2027-01-01T07:06:38Z",
+      "neutral_summary": "Following recent US military strikes on Cuba, President Donald Trump said Washington is working to evacuate stranded Americans while claiming Israeli intelligence warned of potential Cuban retaliation against his Florida estate, an assertion denied by Israel's former prime minister. Meanwhile, US lawmakers and defense experts have questioned the administration's justification regarding Cuba's drone capabilities, as North Korean leader Kim Jong Un urged Havana to defend its sovereignty.",
+      "coverage_comparison": "BBC focuses on ground-level conditions in Havana, evacuation efforts, and the Israeli denial of Trump's intelligence claim, whereas NPR emphasizes domestic skepticism from US lawmakers and experts challenging the drone threat rationale. Al Jazeera frames the crisis through a geopolitical lens, highlighting international condemnation from North Korea and criticizing Latin American governments for failing to unite against US intervention.",
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "headline": "Cuba is no Venezuela",
-          "angle": "Frames the strikes through a skeptical geopolitical lens, arguing the Trump administration cannot easily replicate its Venezuela strategy in Havana.",
-          "url": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Brazil’s president dismisses US claims about Cuba’s drone programme",
-          "angle": "Highlights regional diplomatic pushback against Washington's stated justification for the military action.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss"
+          "outlet": "BBC World",
+          "headline": "'The toughest year for Cubans' - BBC reports from Havana",
+          "angle": "Highlights daily hardships and heightened tensions on the streets of Havana following the US strikes.",
+          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
         },
         {
           "outlet": "BBC World",
-          "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-          "angle": "Examines how potential 2028 Republican presidential contenders must balance support for Trump's actions with an isolationist-leaning base.",
-          "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "BBC World",
-          "headline": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-          "angle": "Centers on the Cuban leadership's defiant response two days after the U.S. strike on a Havana shipyard.",
-          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "NPR World",
-          "headline": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-          "angle": "Notes growing congressional scrutiny over whether Cuba posed an imminent threat warranting military strikes.",
-          "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
+          "headline": "Trump says US working to get stranded Americans out of Cuba",
+          "angle": "Covers US evacuation efforts alongside disputed intelligence claims regarding Cuban threats to Trump's Florida property.",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
         },
         {
           "outlet": "NPR World",
           "headline": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-          "angle": "Reports on Trump's vow to drive Communism out of the hemisphere during a meeting with regional allies.",
+          "angle": "Focuses on Trump's diplomatic rhetoric vowing to drive Communism out of the hemisphere with regional allies.",
           "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
         },
         {
           "outlet": "NPR World",
           "headline": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-          "angle": "Cites defense and regional experts casting doubt on the capabilities of Cuba's drone program.",
+          "angle": "Scrutinizes the administration's military justification by citing analysts who doubt Cuba posed an imminent drone threat.",
           "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
         },
         {
-          "outlet": "NPR World",
-          "headline": "Five moments that defined the U.S.-Cuba relationship",
-          "angle": "Places the Havana strikes in historical context, comparing the escalation to early 1960s tensions.",
-          "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
+          "outlet": "Al Jazeera",
+          "headline": "Latin America’s failure to stand together on Cuba emboldens Trump",
+          "angle": "Presents an opinion critique arguing that regional acquiescence to US interventionism threatens Latin American sovereignty.",
+          "url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss"
         },
         {
-          "outlet": "NPR World",
-          "headline": "Historian shares what Cubans want for the island's future",
-          "angle": "Explores Cuban and Cuban-American perspectives on the island's future through an interview with historian Ada Ferrer.",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future"
-        },
-        {
-          "outlet": "NPR World",
-          "headline": "UN Condemns U.S. Strikes while Miami cheers",
-          "angle": "Contrasts growing international condemnation at the UN with celebratory reactions among Cuban exiles in Miami.",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
-        },
-        {
-          "outlet": "NPR World",
-          "headline": "Life goes on in Havana the day after",
-          "angle": "Focuses on daily life and existing shortages in Casablanca, the working-class Havana neighborhood near the targeted shipyard.",
-          "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes"
+          "outlet": "Al Jazeera",
+          "headline": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+          "angle": "Reports on North Korea's diplomatic backing of Havana and Pyongyang's parallel emphasis on its own missile defenses.",
+          "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss"
         }
       ]
     },
     {
-      "topic_headline": "Iran Warns It Is 'Locked and Loaded' Amid Reports Trump Weighs Major Strikes",
+      "topic_headline": "Russia and Ukraine Observe Fragile New Year Ceasefire Alongside Prisoner Exchanges",
       "category": "World",
-      "importance_score": 92,
+      "importance_score": 90,
+      "published_at": "2027-01-01T06:01:15Z",
+      "neutral_summary": "Russia and Ukraine entered a 48-hour New Year ceasefire and conducted further prisoner exchanges, even as both sides accused each other of truce violations and Kyiv reported three fatalities on the first day. In New Year addresses, Russian President Vladimir Putin praised his country's war effort and vowed victory, while Ukrainian President Volodymyr Zelenskyy urged citizens to remain resilient.",
+      "coverage_comparison": "BBC emphasizes the fragility of the truce by noting reported casualties and mutual violation claims alongside the prisoner swap, while NPR places the ceasefire in a broader holiday timeline noting a prior Christmas truce and a planned Orthodox Christmas pause. Al Jazeera contrasts the battlefield pause with the defiant New Year speeches of Putin and Zelenskyy.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "angle": "Notes that the 48-hour truce is largely holding while highlighting claims of violations and three reported deaths in Ukraine.",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "angle": "Contextualizes the two-day truce between the recent Christmas ceasefire and an upcoming Orthodox Christmas ceasefire in January.",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Putin hails war effort as Russians wish for peace",
+          "angle": "Covers President Putin's New Year address thanking Russians for supporting the war and promising victory.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+          "angle": "Focuses on President Zelenskyy's New Year message rallying Ukrainians to continue resisting Russia's invasion.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Oil Prices Surge as Iran Issues Warning Amid Reports of Potential US Strikes",
+      "category": "World",
+      "importance_score": 85,
       "published_at": "2026-12-31T12:33:17Z",
-      "neutral_summary": "Iran has issued a stern warning that its forces are 'locked and loaded' following reports that U.S. President Donald Trump discussed resuming major combat operations during a Wednesday meeting. Global oil prices jumped more than 6% in response to the heightened threat of military escalation.",
-      "coverage_comparison": "BBC World is the sole outlet in this batch covering the immediate market and diplomatic fallout, linking Tehran's warning directly to both White House deliberations and the sharp spike in crude oil prices.",
+      "neutral_summary": "Global oil prices jumped more than 6% following reports that President Donald Trump discussed resuming major US combat operations against Iran during a Wednesday meeting. In response, Tehran warned that its forces are 'locked and loaded' against any potential attack.",
+      "coverage_comparison": "BBC World links the military escalation directly to global energy market volatility, emphasizing both Tehran's deterrent rhetoric and the immediate 6% spike in crude prices.",
       "sources": [
         {
           "outlet": "BBC World",
           "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "angle": "Connects geopolitical brinkmanship between Washington and Tehran directly to the 6% surge in global oil prices.",
+          "angle": "Connects reported White House deliberations on major combat operations with Iran's military warning and a sharp rise in oil prices.",
           "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "topic_headline": "Russia and Ukraine Observe Brief New Year Ceasefire Following Prisoner Swap",
+      "topic_headline": "Sudan Conflict Spreads Toward Ethiopian Border After Deadly Hotel Drone Strike",
       "category": "World",
-      "importance_score": 92,
-      "published_at": "2026-12-31T06:49:42Z",
-      "neutral_summary": "A temporary New Year ceasefire between Russia and Ukraine appears to be holding after taking effect following a prisoner exchange. The brief truce, scheduled to last until the evening of January 1, comes immediately after deadly strikes by both sides.",
-      "coverage_comparison": "BBC emphasizes that the truce appears to be holding in the wake of recent deadly strikes, whereas Al Jazeera highlights the preceding prisoner swap as the immediate precursor to the brief pause in fighting.",
+      "importance_score": 84,
+      "published_at": "2027-01-01T07:10:27Z",
+      "neutral_summary": "Fears of a wider regional conflict are growing after Sudan accused the paramilitary Rapid Support Forces (RSF) of launching drone attacks from Ethiopian territory. Earlier, a drone strike on a hotel in the eastern city of Gedaref killed Al Jazeera cameraman Al-Tayeb Hassan amid multiple explosions.",
+      "coverage_comparison": "BBC focuses on the targeted killing of the Al Jazeera journalist and explosions in Gedaref, while Al Jazeera emphasizes the broader geopolitical escalation as fighting shifts toward the Ethiopian border.",
       "sources": [
         {
           "outlet": "BBC World",
-          "headline": "New year ceasefire between Russia and Ukraine appears to hold",
-          "angle": "Focuses on the stability of the truce and its expiration timeline on January 1 following deadly attacks.",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "angle": "Reports on the death of journalist Al-Tayeb Hassan in a hotel strike amid multiple blasts in Gedaref.",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
         },
         {
           "outlet": "Al Jazeera",
-          "headline": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-          "angle": "Links the start of the temporary ceasefire directly to a prior prisoner exchange between the two nations.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss"
+          "headline": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+          "angle": "Analyzes Sudanese allegations of cross-border RSF drone launches from Ethiopia and the risk of regional spillover.",
+          "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss"
         }
       ]
     },
     {
-      "topic_headline": "New Mexico Inquiry Details Unchecked Abuses at Epstein's Zorro Ranch",
+      "topic_headline": "Tornado and Powerful Storm Disrupt New Year Celebrations Across Southern California",
       "category": "World",
-      "importance_score": 85,
-      "published_at": "2026-12-31T13:55:28Z",
-      "neutral_summary": "A New Mexico legislative commission has released the findings of a first-of-its-kind state-level inquiry into Jeffrey Epstein's abuses at his Zorro Ranch property. The report sharply criticizes past law enforcement failures, alleging Epstein exploited sex offender registry loopholes and that a UK woman was trafficked to the ranch.",
-      "coverage_comparison": "BBC World leads with the specific allegation involving a trafficked UK woman and the historic nature of the state inquiry, while Al Jazeera focuses on Epstein's exploitation of registry loopholes and NPR World frames the report around missed investigative opportunities.",
+      "importance_score": 78,
+      "published_at": "2027-01-01T02:52:11Z",
+      "neutral_summary": "A powerful winter storm has upended New Year celebrations across California, spawning a tornado in Los Angeles. Forecasters warn that Southern California faces continued excessive rainfall, high winds, and potential flooding.",
+      "coverage_comparison": "BBC highlights the specific impact of the Los Angeles tornado and ongoing flood risks for Southern California, while NPR includes the storm's disruption of holiday plans in its broader daily news roundup.",
+      "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Tornado hits LA as powerful storm upends California New Year celebrations",
+          "angle": "Focuses on the rare Los Angeles tornado and ongoing severe weather warnings for rainfall and flooding.",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+          "angle": "Summarizes the storm's statewide disruption to New Year festivities as part of its morning briefing.",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker"
+        }
+      ]
+    },
+    {
+      "topic_headline": "World Welcomes 2027 Amid Celebrations, Regional Cancellations, and Geopolitical Uncertainty",
+      "category": "World",
+      "importance_score": 75,
+      "published_at": "2027-01-01T07:18:58Z",
+      "neutral_summary": "Cities worldwide rang in 2027 with fireworks and festivities, including Abuja's first-ever official New Year fireworks display and celebrations across India, Auckland, London, and New York. However, Jammu and Kashmir canceled its programs due to the Gurez avalanche, while analysts noted 2027 begins amid heightened global instability following US interventions in Latin America.",
+      "coverage_comparison": "Al Jazeera and The Hindu focus on visual festivities, national greetings, and local cancellations in Kashmir, whereas NPR adopts a forward-looking analytical tone examining what US military actions in 2026 signal for global order in 2027.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Photos: World welcomes 2027 with fireworks, music and tradition",
+          "angle": "Showcases global New Year celebrations across major cities from Auckland and Hong Kong to Berlin and New York.",
+          "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Nigerian capital welcomes 2027 with first New Year fireworks",
+          "angle": "Highlights Abuja's milestone first official New Year fireworks show.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss"
+        },
+        {
+          "outlet": "The Hindu",
+          "headline": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
+          "angle": "Combines Indian New Year coverage and PM Modi's message with news of Kashmir event cancellations after the Gurez avalanche.",
+          "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+        },
+        {
+          "outlet": "NPR World",
+          "headline": "The year ahead: What the world can expect in 2027",
+          "angle": "Reflects on 2026's US military interventions in Venezuela and Cuba to forecast geopolitical risks for 2027.",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027"
+        }
+      ]
+    },
+    {
+      "topic_headline": "New Mexico Inquiry Alleges UK Woman Was Trafficked to Epstein Ranch and Faults Law Enforcement",
+      "category": "World",
+      "importance_score": 74,
+      "published_at": "2026-12-31T12:23:21Z",
+      "neutral_summary": "A New Mexico state legislative commission investigating Jeffrey Epstein's activities has alleged that a UK woman was trafficked to his New Mexico ranch. The inquiry—the first state-level investigation of its kind—sharply criticized law enforcement for missed opportunities that allowed Epstein's abuse to go unchecked for years.",
+      "coverage_comparison": "BBC highlights the cross-border allegation involving a UK victim and the unprecedented nature of the state inquiry, while NPR emphasizes the report's findings on systemic law enforcement failures.",
       "sources": [
         {
           "outlet": "BBC World",
           "headline": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-          "angle": "Emphasizes the UK connection and notes the commission's scathing critique of past law enforcement failures.",
+          "angle": "Focuses on the allegation of a trafficked UK woman and the commission's scathing critique of past law enforcement failures.",
           "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
         },
         {
           "outlet": "NPR World",
           "headline": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-          "angle": "Frames the New Mexico report as a chronicle of missed chances that allowed Epstein's abuse to go unchecked for years.",
+          "angle": "Summarizes the New Mexico report's revelation of how Epstein's abuse went unchecked for years.",
           "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker"
+        }
+      ]
+    },
+    {
+      "topic_headline": "Disarmament Drives Spark Political Rift in Iraq and Protests in Beirut",
+      "category": "World",
+      "importance_score": 72,
+      "published_at": "2027-01-01T07:04:16Z",
+      "neutral_summary": "Tensions over militia disarmament flared across the Middle East as Iraqi Prime Minister Ali al-Zaidi's push to curb Iranian influence deepened a rift with the dominant Shia alliance that backed his appointment. Separately, Hezbollah supporters blocked major roads in Beirut on New Year's Eve to protest disarmament efforts.",
+      "coverage_comparison": "Al Jazeera covers both developments, linking Baghdad's internal coalition strain and Beirut's street demonstrations to broader regional resistance against disarming Iran-aligned groups.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "headline": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
+          "angle": "Examines the political fallout in Baghdad as PM al-Zaidi's disarmament drive alienates his Shia coalition backers.",
+          "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss"
         },
         {
           "outlet": "Al Jazeera",
-          "headline": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-          "angle": "Breaks down the report's core findings, highlighting how Epstein exploited sex offender registry loopholes.",
-          "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss"
+          "headline": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+          "angle": "Reports on roadblocks and New Year's Eve demonstrations by Hezbollah supporters opposing disarmament in Lebanon.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss"
         }
       ]
     },
     {
-      "topic_headline": "U.S. Exits UNESCO, Leaving $757 Million in Unpaid Dues",
+      "topic_headline": "Tour Bus Plunges Down Slope in Turkey, Killing 23 and Injuring 25",
       "category": "World",
-      "importance_score": 79,
-      "published_at": "2026-12-31T05:07:34Z",
-      "neutral_summary": "The United States has exited UNESCO, leaving behind $757 million in unpaid financial obligations. The withdrawal occurs just three years after Washington rejoined the United Nations cultural and educational agency in an effort to counter China's influence.",
-      "coverage_comparison": "Al Jazeera frames the exit around the massive financial shortfall left behind and the reversal of Washington's recent diplomatic strategy to counterbalance China.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Inside the US exit from UNESCO and the $757m left unpaid",
-          "angle": "Emphasizes the $757 million debt and the geopolitical irony of leaving three years after rejoining to counter China.",
-          "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Turkey Expects Return to U.S. F-35 Program After S-400 Removal",
-      "category": "World",
-      "importance_score": 78,
-      "published_at": "2026-12-31T11:29:04Z",
-      "neutral_summary": "Ankara has announced that it expects the United States to lift sanctions and reinstate Turkey into the F-35 fighter jet program now that Russian S-400 air defense systems have been removed from the country. The S-400 acquisition had previously triggered U.S. defense restrictions and strained NATO ties.",
-      "coverage_comparison": "Al Jazeera provides the sole report on this diplomatic shift, presenting it from Ankara's perspective as a straightforward expectation of sanctions relief following the removal of the Russian hardware.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Turkiye expects return to F-35 programme after removal of S-400s",
-          "angle": "Focuses on Ankara's expectation that Washington will lift restrictions now that the S-400 systems have left Turkish territory.",
-          "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Tour Bus Plunges Down Slope in Turkey, Killing 23",
-      "category": "World",
-      "importance_score": 74,
+      "importance_score": 65,
       "published_at": "2026-12-31T11:08:35Z",
-      "neutral_summary": "A tour bus traveling to Georgia for New Year's celebrations crashed in Turkey, plunging 50 meters down a slope. The accident killed 23 people and left 25 others injured.",
-      "coverage_comparison": "BBC World is the only outlet in this cycle reporting the crash, delivering a concise factual account of the casualties and the passengers' holiday destination.",
+      "neutral_summary": "A tour bus traveling to Georgia for New Year's celebrations crashed in Turkey, plunging 50 meters down a slope. At least 23 people were killed and 25 others were injured in the accident.",
+      "coverage_comparison": "BBC World reports the casualty figures and notes the passengers were en route to Georgia for holiday celebrations.",
       "sources": [
         {
           "outlet": "BBC World",
           "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-          "angle": "Reports the casualty figures and notes the bus was bound for Georgia for New Year's celebrations.",
+          "angle": "Reports the 23 fatalities and 25 injuries after the Georgia-bound holiday bus fell 50 meters down a slope.",
           "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "topic_headline": "Al Jazeera Cameraman Killed in Drone Strike on Hotel in Sudan",
+      "topic_headline": "California Supreme Court Blocks Governor Newsom's Bid to Commute All Death Sentences",
       "category": "World",
-      "importance_score": 74,
-      "published_at": "2026-12-31T06:32:41Z",
-      "neutral_summary": "Al Jazeera cameraman Al-Tayeb Hassan was killed in a drone strike on a hotel in Sudan, according to the network. The fatal strike occurred amid reports of multiple explosions across the city of Gedaref.",
-      "coverage_comparison": "BBC World reports the death based on Al Jazeera's confirmation, situating the hotel strike within broader reports of explosions across Gedaref.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-          "angle": "Reports the killing of journalist Al-Tayeb Hassan and notes wider explosions in Gedaref city.",
-          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Over 30 Christians Beheaded in Mozambique Attacks, Bishop Says",
-      "category": "World",
-      "importance_score": 73,
-      "published_at": "2026-12-31T01:16:09Z",
-      "neutral_summary": "More than 30 Christians were beheaded in recent attacks in Mozambique, according to a local bishop. The killings have prompted widespread international condemnation.",
-      "coverage_comparison": "BBC World relies on the bishop's account for the casualty figure and notes the global diplomatic condemnation that followed.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "Bishop says more than 30 Christians beheaded in Mozambique",
-          "angle": "Conveys the scale of the violence via a local church leader and highlights international condemnation.",
-          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Antonio Guterres Bids Farewell as UN Secretary-General",
-      "category": "World",
-      "importance_score": 72,
-      "published_at": "2026-12-31T04:54:22Z",
-      "neutral_summary": "United Nations Secretary-General Antonio Guterres has delivered his farewell message as he concludes his tenure at the helm of the global body. His departure marks a leadership transition at the UN amid ongoing international conflicts and funding challenges.",
-      "coverage_comparison": "Al Jazeera presents Guterres's departure in a video newsfeed format, marking the end of his term.",
+      "importance_score": 64,
+      "published_at": "2027-01-01T04:47:57Z",
+      "neutral_summary": "The California Supreme Court has blocked outgoing Governor Gavin Newsom's effort to commute the death sentences of all 548 prisoners on the state's death row.",
+      "coverage_comparison": "Al Jazeera covers the court's ruling as a major legal setback to Newsom's final-days clemency push.",
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "headline": "Antonio Guterres bids farewell as the UN Secretary-General",
-          "angle": "Marks the ceremonial conclusion of Guterres's tenure as the head of the United Nations.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss"
+          "headline": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+          "angle": "Reports on the state Supreme Court halting Newsom's blanket commutation bid for 548 death row inmates.",
+          "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss"
         }
       ]
     },
     {
-      "topic_headline": "UNIFIL Peacekeeping Mandate in Lebanon Ends with Withdrawal Set for 2027",
-      "category": "World",
-      "importance_score": 71,
-      "published_at": "2026-12-31T03:03:33Z",
-      "neutral_summary": "UN Secretary-General Antonio Guterres praised the UNIFIL peacekeeping mission in Lebanon as its formal mandate came to an end. Despite the mandate's expiration, peacekeepers will complete their phased withdrawal from Lebanon by the end of 2027.",
-      "coverage_comparison": "Al Jazeera highlights Guterres's commendation of the mission while clarifying the extended 2027 timeline for full withdrawal.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
-          "angle": "Focuses on the end of UNIFIL's mandate and the logistics of its upcoming withdrawal through 2027.",
-          "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Papuan Leaders Urge Peace Talks After Riots Kill at Least 62 in Indonesia",
-      "category": "World",
-      "importance_score": 70,
-      "published_at": "2026-12-31T02:33:12Z",
-      "neutral_summary": "Papuan leaders are calling for peace negotiations after recent riots killed at least 62 people in Indonesia's Papua region. The latest outbreak of violence is rooted in a decades-long conflict dating back to the end of Dutch colonial rule.",
-      "coverage_comparison": "Al Jazeera contextualizes the 62 deaths within the long-running post-colonial struggle in Papua and amplifies calls for dialogue.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
-          "angle": "Connects the recent deadly riots to historical grievances since the end of Dutch rule and highlights calls for peace talks.",
-          "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Brazil Supreme Court Justice Rejects Bolsonaro's Sentence Reduction Bid",
-      "category": "World",
-      "importance_score": 69,
-      "published_at": "2026-12-31T02:27:02Z",
-      "neutral_summary": "Brazilian Supreme Court Justice Alexandre de Moraes has rejected former President Jair Bolsonaro's request to reduce his 27-year prison sentence. Bolsonaro had sought to lower the term to 22 years under a newly enacted law.",
-      "coverage_comparison": "Al Jazeera reports the judicial denial straightforwardly, noting the specific legal mechanism Bolsonaro's team tried to invoke.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
-          "angle": "Details Justice Alexandre de Moraes's refusal to apply a new law to shorten Bolsonaro's 27-year sentence.",
-          "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "California Postpones Rose Parade for First Time in 137-Year History Due to Storm",
-      "category": "World",
-      "importance_score": 66,
-      "published_at": "2026-12-31T02:19:56Z",
-      "neutral_summary": "California's iconic New Year's Day Rose Parade has been postponed due to a relentless storm. It marks the first weather-related postponement in the flower-float parade's 137-year history.",
-      "coverage_comparison": "BBC World emphasizes the historic nature of the weather disruption, noting the parade's unbroken 137-year streak.",
-      "sources": [
-        {
-          "outlet": "BBC World",
-          "headline": "California's Rose Parade postponed for first time ever over relentless storm",
-          "angle": "Focuses on the unprecedented weather cancellation of a 137-year-old American New Year's tradition.",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Deadly Avalanche Buries Remote Kashmir Village, Killing Dozens",
+      "topic_headline": "Deadly Avalanche in Kashmir's Gurez Valley Leaves Over 60 Dead as Rescue Efforts Continue",
       "category": "India",
-      "importance_score": 90,
-      "published_at": "2026-12-31T13:29:33Z",
-      "neutral_summary": "A massive avalanche struck a remote village in Kashmir's Gurez Valley on Thursday, burying homes and triggering ongoing search and rescue operations. While initial reports cited at least 31 fatalities with dozens missing, an Indian minister later stated that at least 65 people had been killed in the disaster.",
-      "coverage_comparison": "NPR World and Al Jazeera lead with the higher death toll of at least 65 cited by an Indian minister, whereas BBC World's report cites an earlier figure of at least 31 dead and emphasizes ongoing rescue efforts for dozens still missing.",
+      "importance_score": 92,
+      "published_at": "2027-01-01T06:52:50Z",
+      "neutral_summary": "At least 60 to 65 people have been killed after a massive avalanche buried a remote village in the Gurez area of Indian-controlled Kashmir. Eight Indian Army teams reached the site after a 10-hour trek, rescuing 107 people while at least 26 remain missing amid heavy snowfall and extreme weather that continue to hamper recovery operations.",
+      "coverage_comparison": "BBC and NPR provide concise international dispatches focusing on the rising death toll and weather-related recovery challenges cited by ministers. The Hindu offers extensive, granular local reporting on the Army's 10-hour trek, exact rescue and missing counts, Chief Minister Omar Abdullah's response, and avalanche warnings across 12 districts.",
       "sources": [
         {
           "outlet": "BBC World",
-          "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "angle": "Focuses on the active search and rescue operations and an earlier casualty count of 31 dead and dozens missing.",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+          "headline": "At least 60 dead after avalanche buries Kashmir village",
+          "angle": "Highlights the death toll and a minister's warning that extreme weather is making body recovery difficult.",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
         },
         {
           "outlet": "NPR World",
           "headline": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-          "angle": "Highlights the official statement from an Indian minister confirming a higher death toll of at least 65 in Indian-controlled Kashmir.",
+          "angle": "Reports the higher death toll of at least 65 cited by an Indian minister following the burial of the remote village.",
           "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
         },
         {
-          "outlet": "Al Jazeera",
-          "headline": "Dozens killed after avalanche buries village in Kashmir",
-          "angle": "Identifies the affected area specifically as Kashmir's Gurez Valley while reporting the at least 65 fatalities.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "India Constitutes Fifth Delimitation Commission Amid Opposition Criticism",
-      "category": "India",
-      "importance_score": 84,
-      "published_at": "2026-12-31T06:53:23Z",
-      "neutral_summary": "The Indian government has constituted the Fifth Delimitation Commission to redraw Lok Sabha and Assembly constituencies, chaired by retired Supreme Court judge Satish Chandra Sharma with Chief Election Commissioner Gyanesh Kumar as an ex-officio member. While government sources defended the serving CEC's inclusion as a longstanding norm, the Congress party criticized the panel as a 'pre-cooked exercise.'",
-      "coverage_comparison": "The Hindu covers both the government's procedural defense of the commission's composition and the Congress party's political objection, linking the timing to Parliament's recent approval of the 33% women's quota legislation.",
-      "sources": [
-        {
           "outlet": "The Hindu",
-          "headline": "Serving CEC on delimitation panel has been norm since Independence, say government sources",
-          "angle": "Presents the government's rationale and historical precedent for including the serving Chief Election Commissioner on the panel.",
-          "url": "https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece"
+          "headline": "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
+          "angle": "Provides real-time operational details on Army rescue teams, 107 survivors, 26 missing persons, and district-wide warnings.",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
         },
         {
           "outlet": "The Hindu",
-          "headline": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
-          "angle": "Highlights the opposition's skepticism toward the commission's independence and notes its connection to the 2029 women's quota rollout.",
-          "url": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece"
+          "headline": "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J&K CM",
+          "angle": "Centers on Jammu and Kashmir Chief Minister Omar Abdullah's statements regarding rescue logistics and medical evacuations.",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/gurez-avalanche-jammu-and-kashmir-chief-minister-omar-abdullah-rescue-operations/article71879349.ece"
         }
       ]
     },
     {
-      "topic_headline": "JNU Student Murdered in Hostel Room; Roommate Arrested and Confesses",
+      "topic_headline": "Indian Government Seeks Public Input on Potential Statutory Framework for Online Safety",
       "category": "India",
-      "importance_score": 72,
-      "published_at": "2026-12-31T07:03:15Z",
-      "neutral_summary": "A third-year B.Tech student from Andhra Pradesh, Ravi Teja, was found murdered with a head injury inside his room at Jawaharlal Nehru University's Barak Hostel. Police subsequently arrested his 20-year-old roommate, who confessed to killing him with dumbbells following a month of frequent arguments and physical altercations.",
-      "coverage_comparison": "The Hindu's initial report focused on the mystery of no weapon being recovered, silent corridors, and ABVP student protests, while its follow-up details the roommate's arrest, confession, and the alleged dispute over room access.",
+      "importance_score": 70,
+      "published_at": "2027-01-01T07:07:50Z",
+      "neutral_summary": "The Indian government has invited citizens to weigh in on whether the country needs a dedicated statutory framework to address online safety. The consultation paper calls for deliberation on evolving digital harms stemming from both individual offender behavior and platform design.",
+      "coverage_comparison": "The Hindu provides an explanatory breakdown focusing on the regulatory scope of the government's consultation paper regarding platform design and individual online harms.",
       "sources": [
         {
           "outlet": "The Hindu",
-          "headline": "JNU hostel murder: Roommate arrested; confesses to killing Andhra student with dumbbells after month of fights",
-          "angle": "Details the police breakthrough, the accused roommate's confession, and the history of altercations leading to the attack.",
-          "url": "https://www.thehindu.com/news/cities/Delhi/jnu-murder-roommate-confesses-to-killing-btech-student-with-dumbbells-after-month-of-frequent-fights/article71875148.ece"
-        },
-        {
-          "outlet": "The Hindu",
-          "headline": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
-          "angle": "Covers the initial discovery of the body, the lack of witnesses along the corridor, and ABVP demands for a time-bound inquiry.",
-          "url": "https://www.thehindu.com/news/cities/Delhi/jnu-student-found-dead-with-head-injury-at-barak-hostel-police-probe-under-way/article71872087.ece"
+          "headline": "Why is the government seeking citizens’ inputs on online safety? | Explained",
+          "angle": "Explains the rationale behind the government's consultation paper on creating a dedicated statutory law for online harms.",
+          "url": "https://www.thehindu.com/sci-tech/technology/why-is-the-government-seeking-citizens-inputs-on-online-safety-explained/article71879375.ece"
         }
       ]
     },
     {
-      "topic_headline": "Aspiring Teachers Protest in Prayagraj Over Alleged AI-Generated Exam Paper",
+      "topic_headline": "Dewatering Resumes at West Bengal Mine Blast Site After Methane Gas Halt",
       "category": "India",
-      "importance_score": 68,
-      "published_at": "2026-12-31T13:28:29Z",
-      "neutral_summary": "Hundreds of aspiring teachers have staged protests in the Indian city of Prayagraj over allegations that their examination question papers were generated by artificial intelligence. The demonstrations highlight growing friction over the use of automated tools in public recruitment testing.",
-      "coverage_comparison": "Al Jazeera highlights the story via a video newsfeed focusing on the scale of the student demonstrations and the novel AI angle, which is not covered by the other outlets in this batch.",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "headline": "Protests rock Indian city over ‘AI-generated exam paper’",
-          "angle": "Spotlights the intersection of public sector job protests in India and grievances over AI-generated testing materials.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Madurai Central Prison Normalcy Restored After Riot as Political Criticism Mounts",
-      "category": "India",
-      "importance_score": 68,
-      "published_at": "2026-12-31T06:51:17Z",
-      "neutral_summary": "Order has been restored at Madurai Central Prison, with remand block cells unlocked under police reinforcement following recent inmate riots. In the political fallout, BJP leader Nainar Nagenthran accused the TVK-led Tamil Nadu government of administrative failure and demanded Chief Minister C. Joseph Vijay's resignation.",
-      "coverage_comparison": "The Hindu separates the operational update on police reinforcements and cell reopenings from the sharp partisan attack by opposition leader Nainar Nagenthran.",
+      "importance_score": 62,
+      "published_at": "2027-01-01T06:54:15Z",
+      "neutral_summary": "Dewatering operations have resumed at the site of a December 13 mine explosion in West Bengal after being temporarily halted due to methane gas build-up. Officials said 320 rescue team deployments have been conducted so far, with two teams currently working underground.",
+      "coverage_comparison": "The Hindu provides ongoing operational updates on the hazardous underground conditions and cumulative rescue deployments.",
       "sources": [
         {
           "outlet": "The Hindu",
-          "headline": "Madurai Central Prison riot: Normality returns, cells unlocked in remand blocks",
-          "angle": "Provides an administrative and security update on the return to normalcy inside the prison.",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/madurai-central-prison-riot-normality-returns-cells-unlocked-in-remand-blocks/article71875151.ece"
-        },
-        {
-          "outlet": "The Hindu",
-          "headline": "Madurai Central Prison riots expose TVK-led government’s administrative failure: Nainar Nagenthran",
-          "angle": "Highlights opposition demands for the Chief Minister's resignation over perceived law-and-order failures.",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/madurai-central-prison-riots-expose-tvk-led-governments-administrative-failure-nainar-nagenthran/article71875244.ece"
+          "headline": "Bengal mine blast: Dewatering exercise resumes after halt over methane gas build-up",
+          "angle": "Details the resumption of dewatering after methane delays and notes 320 rescue deployments since December 13.",
+          "url": "https://www.thehindu.com/news/national/west-bengal/wb-mine-blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-exercise-halted/article71879033.ece"
         }
       ]
     },
     {
-      "topic_headline": "Madhya Pradesh Leads India with 65 Tiger Deaths in 2026",
-      "category": "India",
-      "importance_score": 65,
-      "published_at": "2026-12-31T07:01:42Z",
-      "neutral_summary": "Madhya Pradesh recorded 65 tiger deaths in 2026, the highest of any Indian state, followed by Maharashtra and Tamil Nadu. According to National Tiger Conservation Authority data, however, nationwide tiger fatalities in 2026 remain lower than the 174 deaths recorded in 2025.",
-      "coverage_comparison": "The Hindu balances the state-level concern in Madhya Pradesh against the broader national trend showing a year-over-year decline in tiger mortality.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "headline": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
-          "angle": "Cites NTCA figures to highlight Madhya Pradesh's top ranking while noting a national decrease compared to 2025.",
-          "url": "https://www.thehindu.com/news/national//article71875600.ece"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Analysts and Investors Forecast Rising AI Spending and Shifting Economics in 2027",
+      "topic_headline": "Tech Sector Enters 2027 Amid AI Unicorn Boom, Internal Setbacks, and Automation Fears",
       "category": "Technology",
-      "importance_score": 78,
-      "published_at": "2026-12-31T05:52:50Z",
-      "neutral_summary": "Experts, investors, and investment banks predict that artificial intelligence spending will continue to surge in 2027 alongside wider workplace deployment of AI agents. Industry observers also anticipate that AI will become cheaper for end-users while infrastructure consolidation and rising development costs put pricing pressure on frontier labs.",
-      "coverage_comparison": "Al Jazeera focuses on macroeconomic spending forecasts, workplace agent adoption, and heightened security threats, whereas TechCrunch examines the divergence between falling inference prices for users and escalating build costs for AI labs.",
+      "importance_score": 80,
+      "published_at": "2027-01-01T05:17:12Z",
+      "neutral_summary": "The artificial intelligence sector closed 2026 with stark contrasts, minting nearly 190 new unicorns even as major initiatives stumbled, including delayed Apple AI features, OpenAI app setbacks, and private skepticism from Meta's chief AI officer. Meanwhile, Tesla's showcase of humanoid robots has renewed public anxiety over AI-driven job displacement.",
+      "coverage_comparison": "TechCrunch examines the financial and operational realities of the AI boom—balancing unicorn creation against failed projects and executive candor—while Al Jazeera focuses on the labor market impact of robotics and automation.",
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "headline": "AI in 2027: What experts and investment banks predict",
-          "angle": "Summarizes investment bank and expert projections on surging AI capital expenditure, workplace agents, and security risks.",
-          "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss"
+          "headline": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+          "angle": "Frames Tesla's humanoid robot showcase around growing public anxiety over AI-induced unemployment.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss"
         },
         {
           "outlet": "TechCrunch",
-          "headline": "AI will get cheaper to use, and pricier to build, in 2027",
-          "angle": "Focuses on venture and founder perspectives regarding infrastructure consolidation and margin pressure on frontier AI labs.",
-          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Meta AI Chief Apologizes After Leaked Audio Reveals Slur and Critical Remarks",
-      "category": "Technology",
-      "importance_score": 76,
-      "published_at": "2026-12-30T15:32:19Z",
-      "neutral_summary": "Meta's chief AI officer Alexandr Wang apologized after leaked audio captured him using a slur and calling humans 'stupid.' Wang stated that his remarks were taken out of context, though the leak exposed a sharp contrast between Meta's optimistic public messaging on AI and private executive assessments.",
-      "coverage_comparison": "BBC World leads with Wang's apology and his claim that the audio was taken out of context, while TechCrunch contrasts his private cynicism with Meta's sunny public narrative about AI.",
-      "sources": [
+          "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "angle": "Catalogs high-profile AI disappointments and shutdowns, including delayed Apple Siri upgrades and OpenAI's super app.",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+        },
         {
-          "outlet": "BBC World",
-          "headline": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-          "angle": "Focuses on the specific offensive language in the leak and Wang's subsequent public apology.",
-          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+          "outlet": "TechCrunch",
+          "headline": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "angle": "Highlights the massive venture capital frenzy driven by AI that created nearly 190 billion-dollar startups in 2026.",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
         },
         {
           "outlet": "TechCrunch",
           "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-          "angle": "Frames the leak as a credibility gap between Meta's public AI optimism and internal executive candor.",
+          "angle": "Exposes the gap between Meta's optimistic public AI messaging and private assessments by its AI leadership.",
           "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
         }
       ]
     },
     {
-      "topic_headline": "Snapchat Owner Agrees to Up to $500 Million U.S. Child Safety Settlement",
+      "topic_headline": "Woolworths Reports $647 Million Loss as 2026 Closes with Major Cyberattacks",
       "category": "Technology",
-      "importance_score": 75,
-      "published_at": "2026-12-30T18:02:06Z",
-      "neutral_summary": "Snapchat's parent company has agreed to pay up to $500 million to settle U.S. child safety claims. As part of the agreement, the platform will roll out new protections, including daily screen-time limits for teenagers in certain U.S. states.",
-      "coverage_comparison": "BBC World pairs the financial size of the settlement with the concrete product changes, such as teen screen-time limits, mandated by the agreement.",
+      "importance_score": 76,
+      "published_at": "2026-12-31T01:52:39Z",
+      "neutral_summary": "Australian supermarket giant Woolworths disclosed that a recent cyberattack forcing the shutdown of its website cost the company $647 million. The incident underscores a tumultuous year for cybersecurity marked by major breaches affecting federal agencies and critical infrastructure.",
+      "coverage_comparison": "BBC focuses on the specific financial toll of the Woolworths breach, while TechCrunch provides a broader year-end retrospective on the most damaging public and private sector hacks of 2026.",
       "sources": [
         {
           "outlet": "BBC World",
-          "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-          "angle": "Details both the up to $500 million settlement figure and the new teen screen-time restrictions.",
-          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+          "headline": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+          "angle": "Details the $647 million financial impact and website shutdown suffered by the Australian retailer after hackers breached its systems.",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "TechCrunch",
+          "headline": "The worst hacks, breaches, and cyberattacks of 2026",
+          "angle": "Reviews the year's most severe security incidents, including breaches of federal agencies and critical infrastructure.",
+          "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
         }
       ]
     },
     {
-      "topic_headline": "Prediction Market Kalshi Faces Scrutiny Over Alleged Edge for Select Players",
+      "topic_headline": "Fusion and Geothermal Startups Target Commercial Grid Breakthroughs in 2027",
       "category": "Technology",
-      "importance_score": 65,
-      "published_at": "2026-12-30T18:49:46Z",
-      "neutral_summary": "Prediction market platform Kalshi is facing scrutiny following a Wall Street Journal investigation suggesting that some participants hold a significant trading advantage over ordinary users. Kalshi maintains that its platform offers a fair playing field for all participants.",
-      "coverage_comparison": "TechCrunch summarizes the Wall Street Journal's findings with a consumer-focused tech lens, questioning whether the rapidly growing prediction market truly treats retail users fairly.",
+      "importance_score": 68,
+      "published_at": "2026-12-31T16:10:00Z",
+      "neutral_summary": "Next-generation clean energy startups are entering 2027 with ambitious timelines, as fusion companies leverage AI to pursue cheaper and faster commercial power plants. Meanwhile, geothermal energy developers are poised to begin reshaping electrical grids following significant technological strides over the past year.",
+      "coverage_comparison": "TechCrunch highlights both emerging energy sectors as key 2027 clean-tech themes, distinguishing fusion's AI-assisted R&D promise from geothermal's nearer-term grid deployment.",
       "sources": [
         {
           "outlet": "TechCrunch",
-          "headline": "Is Kalshi stacked against the little guy?",
-          "angle": "Contrasts Kalshi's assurances of fairness with investigative reporting that certain players enjoy a major edge.",
-          "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
-        }
-      ]
-    },
-    {
-      "topic_headline": "XPeng CEO Predicts Humanoid Robots Will Outpace Car Profits Within Four Years",
-      "category": "Technology",
-      "importance_score": 64,
-      "published_at": "2026-12-29T20:15:00Z",
-      "neutral_summary": "XPeng founder and CEO He Xiaopeng stated that he expects the company's humanoid robotics division to generate more profit than its automotive business within three to four years. The projection underscores growing commercial ambition among electric vehicle makers pivoting toward embodied AI.",
-      "coverage_comparison": "TechCrunch draws on an exclusive interview with XPeng's CEO to spotlight how EV manufacturers are positioning robotics as a primary profit driver.",
-      "sources": [
+          "headline": "The next wave of fusion power startups promises to do it cheaper and faster",
+          "angle": "Focuses on how AI is accelerating development timelines and lowering costs for commercial fusion startups.",
+          "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+        },
         {
           "outlet": "TechCrunch",
-          "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
-          "angle": "Highlights He Xiaopeng's bold financial timeline for humanoid robotics overtaking XPeng's core car business.",
-          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+          "headline": "Geothermal promises to start reshaping the grid in 2027",
+          "angle": "Outlines how recent advances have positioned geothermal energy for significant grid impact in 2027.",
+          "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"
         }
       ]
     },
     {
-      "topic_headline": "Trump Signs Legislation Banning Chinese Vehicles from U.S. Market",
+      "topic_headline": "US Escalates Auto Trade Actions with Higher Tariffs on Canada and Ban on Chinese Vehicles",
       "category": "Economy",
-      "importance_score": 88,
-      "published_at": "2026-12-31T05:26:06Z",
-      "neutral_summary": "U.S. President Donald Trump has signed legislation banning Chinese cars from the American market. The measure marks one of Washington's most significant interventions in the automotive sector in decades, driven by national security and domestic employment concerns.",
-      "coverage_comparison": "Covered solely by BBC World in this cycle, the report frames the ban as a historic trade and industrial policy shift aimed at protecting U.S. jobs and national security.",
+      "importance_score": 86,
+      "published_at": "2027-01-01T04:10:27Z",
+      "neutral_summary": "President Donald Trump escalated North American trade tensions by raising US automotive tariffs on Canada, a move experts warn could disrupt the world's second-largest auto sector. This follows Trump signing legislation a day earlier to ban Chinese-made cars from the US market over national security and domestic employment concerns.",
+      "coverage_comparison": "BBC is the sole outlet in this cycle covering both actions, framing the Canadian tariffs around supply-chain disruption risks while presenting the Chinese vehicle ban as a landmark national security and industrial protection measure.",
       "sources": [
+        {
+          "outlet": "BBC World",
+          "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "angle": "Highlights expert warnings that increased levies could severely disrupt the integrated North American automotive industry.",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
         {
           "outlet": "BBC World",
           "headline": "Trump signs legislation to ban Chinese cars from US market",
-          "angle": "Highlights the historic scale of the automotive ban and attributes it to Washington's national security and labor concerns.",
+          "angle": "Describes the ban as one of Washington's most significant auto industry interventions in decades, driven by security and job concerns.",
           "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "topic_headline": "Woolworths Reports $647 Million Financial Hit from Cyberattack",
+      "topic_headline": "FAA Gains Option for 10% Equity Stake in AI Air Traffic Startup",
       "category": "Economy",
-      "importance_score": 76,
-      "published_at": "2026-12-31T01:52:39Z",
-      "neutral_summary": "Australian supermarket giant Woolworths disclosed that a recent cyberattack cost the company $647 million. The retailer was forced to shut down its website earlier this month after hackers breached its systems.",
-      "coverage_comparison": "BBC World reports the financial toll straight from the retailer's disclosure, underscoring the operational disruption caused by the website shutdown.",
+      "importance_score": 66,
+      "published_at": "2027-01-01T00:27:13Z",
+      "neutral_summary": "Before the close of 2026, the US Federal Aviation Administration secured an arrangement giving the government the option to take up to a 10% ownership stake in an AI startup it is already paying to help manage air traffic.",
+      "coverage_comparison": "TechCrunch frames the deal as a notable example of the US government taking direct equity positions in private technology vendors.",
       "sources": [
         {
-          "outlet": "BBC World",
-          "headline": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-          "angle": "Highlights the massive $647 million financial loss and earlier website shutdown resulting from the breach.",
-          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "topic_headline": "Indian Cotton Traders and Ginning Mills Plan Nationwide Strike Over GST Rules",
-      "category": "Economy",
-      "importance_score": 70,
-      "published_at": "2026-12-31T15:24:05Z",
-      "neutral_summary": "Cotton traders and ginning mills across India are preparing for a four-day nationwide strike beginning January 1. The industry groups are protesting a proposed self e-invoicing system under new Goods and Services Tax (GST) Reverse Charge Mechanism regulations, warning it will increase compliance burdens and operational hurdles.",
-      "coverage_comparison": "The Hindu provides dedicated domestic economic coverage, detailing the specific tax mechanism behind the dispute and the operational concerns raised by industry stakeholders.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "headline": "Cotton traders, ginning mills gear up for four-day nationwide strike from January 1",
-          "angle": "Explains the industry's opposition to the new GST Reverse Charge Mechanism e-invoicing rules.",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/cotton-traders-ginning-mills-gear-up-for-four-day-nationwide-strike-from-january-1/article71877187.ece"
+          "outlet": "TechCrunch",
+          "headline": "The government squeezes in one more startup stake before 2027",
+          "angle": "Highlights the unusual public-private arrangement allowing the FAA to acquire up to 10% equity in an AI air traffic contractor.",
+          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
         }
       ]
     }
